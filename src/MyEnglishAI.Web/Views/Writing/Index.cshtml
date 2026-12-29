@@ -1,0 +1,58 @@
+@model WritingViewModel
+@using MyEnglishAI.Application.Writing
+@{ ViewData["Title"] = "Luyện viết AI"; }
+<h1>Luyện viết AI</h1>
+<p class="muted">Viết email, báo cáo hoặc câu trả lời phỏng vấn. AI chấm điểm, sửa lỗi và giải thích bằng tiếng Việt.</p>
+
+@if (Model.Error is not null)
+{
+    <div class="alert alert-danger" role="alert">@Model.Error</div>
+}
+<section class="panel">
+    <p>Gợi ý đề bài:</p>
+    <ul>
+        <li>Giới thiệu bản thân cho vị trí IT Manager</li>
+        <li>Email thông báo bảo trì hệ thống cuối tuần</li>
+        <li>Email xin lỗi khách hàng vì sự cố mạng</li>
+        <li>Kể về cuối tuần vừa rồi của bạn</li>
+    </ul>
+    <form asp-action="Submit" method="post" data-busy="AI đang chấm bài...">
+        <label for="text">Bài viết của bạn</label>
+        <textarea id="text" name="text" class="form-control" lang="en" rows="8" maxlength="@WritingService.MaxLength" spellcheck="false" required>@Model.Text</textarea>
+        <button class="btn btn-primary mt-3">Chấm bài</button>
+    </form>
+</section>
+
+@if (Model.Current is { } r)
+{
+    <section class="panel">
+        <h2>Kết quả: @r.Score/100</h2>
+        <p>@r.SummaryVi</p>
+        <h3>Bài gốc</h3>
+        <p class="original" lang="en">@r.OriginalText</p>
+        <h3>Bản viết lại <partial name="_Speak" model="new SpeakModel(r.CorrectedText)" /></h3>
+        <p class="corrected" lang="en">@r.CorrectedText</p>
+        @if (r.Corrections.Count > 0)
+        {
+            <h3>Các lỗi đáng chú ý</h3>
+            @foreach (var c in r.Corrections)
+            {
+                <div class="fix">
+                    <del lang="en">@c.Original</del> → <ins lang="en">@c.Corrected</ins>
+                    <div class="muted">@c.ExplanationVi</div>
+                </div>
+            }
+        }
+    </section>
+}
+
+@if (Model.Recent.Count > 0)
+{
+    <h2>Bài viết gần đây</h2>
+    <ul class="recent">
+        @foreach (var w in Model.Recent)
+        {
+            <li><a asp-action="Index" asp-route-id="@w.Id">@(w.OriginalText.Length <= 60 ? w.OriginalText : w.OriginalText[..60] + "...")</a> <span class="muted">@w.Score/100, @w.CreatedAtUtc.ToLocal()</span></li>
+        }
+    </ul>
+}

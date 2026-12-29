@@ -1,0 +1,17 @@
+@model QuizResultViewModel
+@{ ViewData["Title"] = "Kết quả kiểm tra"; }
+<h1>Kết quả kiểm tra</h1>
+<section class="panel empty">
+    <h2>Bạn đúng @Model.Correct/@Model.Total câu</h2>
+    @if (Model.Wrong.Count > 0)
+    {
+        <p>Các từ nên xem lại:</p>
+        <ul class="wrong-list">
+            @foreach (var item in Model.Wrong)
+            {
+                <li><strong lang="en">@item.Word</strong> <partial name="_Speak" model="new SpeakModel(item.Word)" /> <span class="ipa">@item.Ipa</span> @item.MeaningVi</li>
+            }
+        </ul>
+    }
+    <div><a class="btn btn-primary" asp-action="Index">Làm bài khác</a></div>
+</section>

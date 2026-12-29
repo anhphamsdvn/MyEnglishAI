@@ -1,0 +1,43 @@
+@model List<WordForm>
+@{ ViewData["Title"] = "Thêm từ"; }
+<a asp-action="Index">← Từ vựng</a>
+<h1>Thêm từ</h1>
+
+@if (Model.Count == 0)
+{
+    <p>Không có từ mới nào để thêm.</p>
+}
+else
+{
+    <form asp-action="Create" method="post">
+        @for (var i = 0; i < Model.Count; i++)
+        {
+            <section class="panel">
+                @if (Model[i].Error is { } error)
+                {
+                    <div class="alert alert-danger" role="alert">@error</div>
+                }
+                @if (Model.Count > 1)
+                {
+                    <label><input type="checkbox" asp-for="@Model[i].Include" /> Lưu từ này</label>
+                }
+                <div class="draft-grid">
+                    <label>Từ vựng<input class="form-control" lang="en" maxlength="100" asp-for="@Model[i].Word" /></label>
+                    <label>Chủ đề<select class="form-select" name="[@i].Topic"><partial name="_TopicOptions" model="Model[i].Topic" /></select></label>
+                    <label>Từ loại<input class="form-control" maxlength="50" placeholder="noun, verb..." asp-for="@Model[i].PartOfSpeech" /></label>
+                    <label>Nghĩa tiếng Việt<input class="form-control" maxlength="300" asp-for="@Model[i].MeaningVi" /></label>
+                    <label>IPA (Mỹ)<input class="form-control" maxlength="150" asp-for="@Model[i].Ipa" /></label>
+                    <label>Gợi ý phát âm<input class="form-control" maxlength="150" asp-for="@Model[i].PronunciationHintVi" /></label>
+                    <label class="wide">Collocation (mỗi dòng một cụm)<textarea class="form-control" lang="en" rows="3" maxlength="1000" asp-for="@Model[i].Collocations"></textarea></label>
+                    @for (var e = 0; e < Model[i].Examples.Count; e++)
+                    {
+                        <label>Câu ví dụ<textarea class="form-control" lang="en" rows="2" maxlength="500" asp-for="@Model[i].Examples[e].English"></textarea></label>
+                        <label>Bản dịch<textarea class="form-control" rows="2" maxlength="500" asp-for="@Model[i].Examples[e].Vietnamese"></textarea></label>
+                    }
+                </div>
+            </section>
+        }
+        <button class="btn btn-primary">Lưu</button>
+        <a class="btn btn-outline-secondary" asp-action="Index">Hủy</a>
+    </form>
+}

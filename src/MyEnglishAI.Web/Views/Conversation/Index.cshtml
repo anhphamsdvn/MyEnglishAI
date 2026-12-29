@@ -1,0 +1,32 @@
+@model IReadOnlyList<ConversationSession>
+@using MyEnglishAI.Application.Conversations
+@{ ViewData["Title"] = "Hội thoại AI"; }
+<h1>Hội thoại AI</h1>
+<p class="muted">Chọn một tình huống. AI đóng vai người đối diện và góp ý từng câu bạn viết.</p>
+
+<form asp-action="Start" method="post">
+    @foreach (var group in ConversationScenarios.All.GroupBy(s => s.Topic))
+    {
+        <h2>@group.Key.Vi()</h2>
+        <div class="scenarios">
+            @foreach (var scenario in group)
+            {
+                <button class="panel scenario" name="scenarioId" value="@scenario.Id">
+                    <strong>@scenario.TitleVi</strong>
+                    <span class="muted">@scenario.DescriptionVi</span>
+                </button>
+            }
+        </div>
+    }
+</form>
+
+@if (Model.Count > 0)
+{
+    <h2>Hội thoại gần đây</h2>
+    <ul class="recent">
+        @foreach (var session in Model)
+        {
+            <li><a asp-action="Details" asp-route-id="@session.Id">@(ConversationScenarios.Find(session.ScenarioId)?.TitleVi ?? "Hội thoại")</a> <span class="muted">@session.StartedAtUtc.ToLocal()</span></li>
+        }
+    </ul>
+}

@@ -1,0 +1,78 @@
+@model VocabularyIndexViewModel
+@{ ViewData["Title"] = "Từ vựng"; }
+<h1>Từ vựng</h1>
+
+@if (TempData["ImportErrors"] is string[] importErrors)
+{
+    <div class="alert alert-warning" role="alert">
+        <p>Các dòng chưa nhập được:</p>
+        <ul>
+            @foreach (var importError in importErrors)
+            {
+                <li>@importError</li>
+            }
+        </ul>
+    </div>
+}
+
+<section class="panel">
+    <h2>Thêm từ mới</h2>
+    <form class="form-row" asp-action="Create" method="get">
+        <div>
+            <label for="new-topic">Chủ đề</label>
+            <select id="new-topic" name="topic" class="form-select"><partial name="_TopicOptions" model="Topic.OfficeEnglish" /></select>
+        </div>
+        <div class="grow">
+            <label for="new-word">Từ hoặc cụm từ</label>
+            <input id="new-word" name="word" class="form-control" lang="en" maxlength="100" placeholder="ví dụ: firewall" />
+        </div>
+        <button class="btn btn-primary">Nhập chi tiết</button>
+        @if (Model.AiEnabled)
+        {
+            @Html.AntiForgeryToken()
+            <button class="btn btn-outline-primary" asp-action="Describe" formmethod="post">AI soạn từ này</button>
+            <button class="btn btn-outline-primary" asp-action="Suggest" formmethod="post">AI gợi ý 5 từ</button>
+        }
+    </form>
+    <details class="import">
+        <summary>Nhập nhiều từ từ file CSV (Excel)</summary>
+        <p>Tải <a href="~/mau-tu-vung.csv" download>file mẫu</a>, điền bằng Excel, rồi lưu dạng <strong>CSV UTF-8</strong>. Cột topic nhận daily, office hoặc interview; các collocation cách nhau bằng dấu |.</p>
+        <form class="form-row" asp-action="Import" method="post" enctype="multipart/form-data">
+            <input class="form-control grow" type="file" name="file" accept=".csv" required aria-label="File CSV từ vựng" />
+            <button class="btn btn-primary">Nhập file</button>
+        </form>
+    </details>
+</section>
+
+<form class="form-row filters" asp-action="Index" method="get">
+    <div class="grow">
+        <label for="search">Tìm từ hoặc nghĩa</label>
+        <input id="search" name="search" class="form-control" type="search" maxlength="100" value="@Model.Search" />
+    </div>
+    <div>
+        <label for="filter-topic">Lọc chủ đề</label>
+        <select id="filter-topic" name="topic" class="form-select">
+            <option value="">Tất cả chủ đề</option>
+            <partial name="_TopicOptions" model="Model.Topic" />
+        </select>
+    </div>
+    <button class="btn btn-outline-primary">Tìm</button>
+</form>
+
+<p class="muted">@Model.Items.Count từ</p>
+@foreach (var item in Model.Items)
+{
+    <details class="panel word-row">
+        <summary>
+            <strong lang="en">@item.Word</strong> <partial name="_Speak" model="new SpeakModel(item.Word)" />
+            <span class="ipa">@item.Ipa</span>
+            <span class="row-meaning">@item.MeaningVi</span>
+        </summary>
+        <p class="muted">@item.PartOfSpeech, @item.Topic.Vi(), @(item.Card.IsNew ? "chưa học" : $"ôn lại ngày {item.Card.DueOn:dd/MM/yyyy}")</p>
+        <partial name="_WordDetails" model="item" />
+        <form asp-action="Delete" method="post" data-confirm="Xóa từ này cùng tiến độ ôn tập của nó?">
+            <input type="hidden" name="id" value="@item.Id" />
+            <button class="btn btn-outline-danger btn-sm">Xóa từ</button>
+        </form>
+    </details>
+}

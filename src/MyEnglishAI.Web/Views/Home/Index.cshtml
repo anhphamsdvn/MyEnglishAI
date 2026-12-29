@@ -1,0 +1,54 @@
+@model MyEnglishAI.Application.Dashboard.DashboardSummary
+@{
+    ViewData["Title"] = "Tổng quan";
+    static string DayName(DateOnly date) => date.DayOfWeek == DayOfWeek.Sunday ? "CN" : $"T{(int)date.DayOfWeek + 1}";
+}
+<h1>Tổng quan</h1>
+
+<section class="panel today">
+    @if (Model.CardsToday > 0)
+    {
+        <div>
+            <h2>Hôm nay có @Model.CardsToday từ cần học</h2>
+            <p class="muted">Ôn từ đến hạn trước, sau đó học từ mới.</p>
+        </div>
+        <a class="btn btn-primary" asp-controller="Review" asp-action="Index">Bắt đầu học</a>
+    }
+    else
+    {
+        <div>
+            <h2>Đã học xong từ vựng hôm nay</h2>
+            <p class="muted">Làm một bài kiểm tra để nhớ lâu hơn.</p>
+        </div>
+        <a class="btn btn-primary" asp-controller="Quiz" asp-action="Index">Làm bài kiểm tra</a>
+    }
+</section>
+
+<section class="stats">
+    <div class="panel"><strong>@Model.StreakDays</strong><span>ngày học liên tiếp</span></div>
+    <div class="panel"><strong>@Model.MasteredWords/@Model.TotalWords</strong><span>từ đã thuộc</span></div>
+    <div class="panel"><strong>@(Model.QuizAccuracyPercent is { } p ? $"{p}%" : "Chưa có")</strong><span>tỉ lệ đúng khi kiểm tra (30 ngày)</span></div>
+</section>
+
+<section class="panel">
+    <h2>7 ngày gần đây</h2>
+    <ol class="week">
+        @foreach (var day in Model.LastSevenDays)
+        {
+            <li class="@(day.Count > 0 ? "active" : null)"><span>@DayName(day.Date)</span><strong>@day.Count</strong></li>
+        }
+    </ol>
+    <p class="muted">Số hoạt động học trong mỗi ngày.</p>
+</section>
+
+<section class="panel">
+    <h2>Tiến độ theo chủ đề</h2>
+    @foreach (var topic in Model.Topics)
+    {
+        <div class="topic-row">
+            <div><span>@topic.Topic.Vi()</span><span class="muted">đã học @topic.Started/@topic.Total, thuộc @topic.Mastered</span></div>
+            <progress value="@topic.Started" max="@Math.Max(1, topic.Total)" aria-label="@topic.Topic.Vi()"></progress>
+        </div>
+    }
+    <p class="muted">Một từ được tính là thuộc khi khoảng cách ôn đạt @ReviewCard.MasteredIntervalDays ngày.</p>
+</section>

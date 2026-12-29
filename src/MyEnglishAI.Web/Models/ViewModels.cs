@@ -1,0 +1,86 @@
+using MyEnglishAI.Application.Quizzes;
+using MyEnglishAI.Application.Vocabulary;
+using MyEnglishAI.Domain;
+
+namespace MyEnglishAI.Web.Models;
+
+public record ReviewViewModel(VocabularyItem? Current, int Remaining);
+
+public record VocabularyIndexViewModel(IReadOnlyList<VocabularyItem> Items, string? Search, Topic? Topic, bool AiEnabled);
+
+/// <summary>A speaker button; Slow adds a second button that reads slowly.</summary>
+public record SpeakModel(string Text, bool Slow = false);
+
+/// <summary>One word on the add form. Validation happens in the Application layer.</summary>
+public class WordForm
+{
+    public bool Include { get; set; } = true;
+    public Topic Topic { get; set; }
+    public string? Word { get; set; }
+    public string? PartOfSpeech { get; set; }
+    public string? Ipa { get; set; }
+    public string? MeaningVi { get; set; }
+    public string? PronunciationHintVi { get; set; }
+    public string? Collocations { get; set; }
+    public List<ExampleForm> Examples { get; set; } = [new()];
+
+    /// <summary>Why saving this word failed; set by the server only.</summary>
+    public string? Error { get; internal set; }
+
+    public static WordForm From(VocabularyDraft draft) => new()
+    {
+        Topic = draft.Topic,
+        Word = draft.Word,
+        PartOfSpeech = draft.PartOfSpeech,
+        Ipa = draft.Ipa,
+        MeaningVi = draft.MeaningVi,
+        PronunciationHintVi = draft.PronunciationHintVi,
+        Collocations = string.Join('\n', draft.Collocations),
+        Examples = draft.Examples.Select(e => new ExampleForm { English = e.English, Vietnamese = e.Vietnamese }).ToList(),
+    };
+
+    public VocabularyDraft ToDraft() => new()
+    {
+        Topic = Topic,
+        Word = Word ?? "",
+        PartOfSpeech = PartOfSpeech ?? "",
+        Ipa = Ipa ?? "",
+        MeaningVi = MeaningVi ?? "",
+        PronunciationHintVi = PronunciationHintVi ?? "",
+        Collocations = [.. (Collocations ?? "").Split('\n', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)],
+        Examples = Examples.Select(e => new ExampleSentence { English = e.English ?? "", Vietnamese = e.Vietnamese ?? "" }).ToList(),
+    };
+}
+
+public class ExampleForm
+{
+    public string? English { get; set; }
+    public string? Vietnamese { get; set; }
+}
+
+/// <summary>A quiz in progress, kept in the session.</summary>
+public class QuizState
+{
+    public List<QuizStep> Steps { get; set; } = [];
+    public int Index { get; set; }
+
+    /// <summary>The learner's answer to the current question, once given.</summary>
+    public string? Response { get; set; }
+
+    public List<int> WrongIds { get; set; } = [];
+}
+
+public record QuizStep(int ItemId, QuestionKind Kind, IReadOnlyList<string> Choices);
+
+public record QuizQuestionViewModel(QuizQuestion Question, int Number, int Total, string? Response)
+{
+    public bool Answered => Response is not null;
+    public bool Correct => Question.IsCorrect(Response);
+}
+
+public record QuizResultViewModel(int Total, int Correct, IReadOnlyList<VocabularyItem> Wrong);
+
+public record ConversationViewModel(ConversationSession Session, string? Text = null, string? Error = null);
+
+public record WritingViewModel(
+    IReadOnlyList<WritingSubmission> Recent, WritingSubmission? Current = null, string? Text = null, string? Error = null);

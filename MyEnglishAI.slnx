@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyEnglishAI.Application/MyEnglishAI.Application.csproj" />
+    <Project Path="src/MyEnglishAI.Domain/MyEnglishAI.Domain.csproj" />
+    <Project Path="src/MyEnglishAI.Infrastructure/MyEnglishAI.Infrastructure.csproj" />
+    <Project Path="src/MyEnglishAI.Web/MyEnglishAI.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MyEnglishAI.Tests/MyEnglishAI.Tests.csproj" />
+  </Folder>
+</Solution>

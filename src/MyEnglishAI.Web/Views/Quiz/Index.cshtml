@@ -1,0 +1,17 @@
+@using MyEnglishAI.Application.Quizzes
+@{ ViewData["Title"] = "Kiểm tra"; }
+<h1>Kiểm tra</h1>
+<section class="panel">
+    <h2>Bài kiểm tra tối đa @QuizService.QuestionsPerQuiz câu</h2>
+    <p class="muted">Gồm chọn nghĩa, chọn từ và gõ lại từ tiếng Anh.</p>
+    <form class="form-row" asp-action="Start" method="post">
+        <div>
+            <label for="topic">Chủ đề</label>
+            <select id="topic" name="topic" class="form-select">
+                <option value="">Tất cả chủ đề</option>
+                <partial name="_TopicOptions" model="null" />
+            </select>
+        </div>
+        <button class="btn btn-primary">Bắt đầu</button>
+    </form>
+</section>

@@ -1,0 +1,23 @@
+@model VocabularyItem
+<div class="word-details">
+    <p class="meaning">@Model.MeaningVi</p>
+    <p class="muted">Gợi ý phát âm: <strong>@Model.PronunciationHintVi</strong></p>
+    @if (Model.Collocations.Count > 0)
+    {
+        <h3>Collocation</h3>
+        <ul class="chips">
+            @foreach (var collocation in Model.Collocations)
+            {
+                <li lang="en">@collocation</li>
+            }
+        </ul>
+    }
+    <h3>Ví dụ</h3>
+    @foreach (var example in Model.Examples)
+    {
+        <div class="example">
+            <div><span lang="en">@example.English</span> <partial name="_Speak" model="new SpeakModel(example.English)" /></div>
+            <div class="muted">@example.Vietnamese</div>
+        </div>
+    }
+</div>

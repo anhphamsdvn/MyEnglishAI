@@ -1,0 +1,42 @@
+@model ConversationViewModel
+@using MyEnglishAI.Application.Conversations
+@{
+    var title = ConversationScenarios.Find(Model.Session.ScenarioId)?.TitleVi ?? "Hội thoại";
+    ViewData["Title"] = title;
+}
+<a asp-action="Index">← Tất cả tình huống</a>
+<h1>@title</h1>
+
+<div class="chat">
+    @foreach (var message in Model.Session.Messages)
+    {
+        var fromCoach = message.Role == MessageRole.Coach;
+        <div class="bubble @(fromCoach ? "coach" : "learner")">
+            <span lang="en">@message.Text</span>
+            @if (fromCoach)
+            {
+                <partial name="_Speak" model="new SpeakModel(message.Text, true)" />
+            }
+        </div>
+        @if (message.BetterVersion is not null || message.FeedbackVi is not null)
+        {
+            <div class="correction">
+                @if (message.BetterVersion is { } better)
+                {
+                    <div>Tự nhiên hơn: <strong lang="en">@better</strong> <partial name="_Speak" model="new SpeakModel(better)" /></div>
+                }
+                <div>@message.FeedbackVi</div>
+            </div>
+        }
+    }
+</div>
+
+@if (Model.Error is not null)
+{
+    <div class="alert alert-danger" role="alert">@Model.Error</div>
+}
+<form class="form-row" asp-action="Send" asp-route-id="@Model.Session.Id" method="post" data-busy="Đang trả lời...">
+    <input class="form-control grow" name="text" lang="en" autocomplete="off" maxlength="@ConversationService.MaxMessageLength" required autofocus
+           placeholder="Viết câu trả lời bằng tiếng Anh" aria-label="Câu trả lời" value="@Model.Text" />
+    <button class="btn btn-primary">Gửi</button>
+</form>

@@ -1,0 +1,12 @@
+.dotnet/
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.db
+*.db-shm
+*.db-wal
+TestResults/
+appsettings.*.local.json
+.env

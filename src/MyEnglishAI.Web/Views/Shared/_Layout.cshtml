@@ -1,0 +1,45 @@
+@using MyEnglishAI.Application.Abstractions
+@inject IEnglishCoach Coach
+@{
+    var here = (string?)ViewContext.RouteData.Values["controller"];
+    string? Active(string controller) => here == controller ? "active" : null;
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MyEnglishAI</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/app.css" />
+    <link rel="icon" type="image/png" href="~/favicon.png" />
+</head>
+<body>
+    <div class="shell">
+        <nav class="side-nav" aria-label="Menu chính">
+            <a class="brand" href="~/">MyEnglish<span>AI</span></a>
+            <a class="@Active("Home")" asp-controller="Home" asp-action="Index">Tổng quan</a>
+            <a class="@Active("Review")" asp-controller="Review" asp-action="Index">Ôn tập</a>
+            <a class="@Active("Vocabulary")" asp-controller="Vocabulary" asp-action="Index">Từ vựng</a>
+            <a class="@Active("Quiz")" asp-controller="Quiz" asp-action="Index">Kiểm tra</a>
+            @if (Coach.IsEnabled)
+            {
+                <a class="@Active("Conversation")" asp-controller="Conversation" asp-action="Index">Hội thoại AI</a>
+                <a class="@Active("Writing")" asp-controller="Writing" asp-action="Index">Luyện viết AI</a>
+            }
+        </nav>
+        <main class="content">
+            @if (TempData["Error"] is string error)
+            {
+                <div class="alert alert-danger" role="alert">@error</div>
+            }
+            @if (TempData["Notice"] is string notice)
+            {
+                <div class="alert alert-success" role="status">@notice</div>
+            }
+            @RenderBody()
+        </main>
+    </div>
+    <script src="~/site.js"></script>
+</body>
+</html>

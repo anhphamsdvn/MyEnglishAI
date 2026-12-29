@@ -1,0 +1,50 @@
+@model ReviewViewModel
+@using MyEnglishAI.Application.Reviews
+@{
+    ViewData["Title"] = "Ôn tập";
+    (ReviewRating Rating, string Label, string Css)[] ratings =
+    [
+        (ReviewRating.Again, "Quên", "btn-outline-danger"),
+        (ReviewRating.Hard, "Khó", "btn-outline-secondary"),
+        (ReviewRating.Good, "Nhớ", "btn-outline-primary"),
+        (ReviewRating.Easy, "Dễ", "btn-outline-success"),
+    ];
+}
+<h1>Ôn tập</h1>
+
+@if (Model.Current is { } item)
+{
+    <p class="muted">Còn @Model.Remaining từ</p>
+    <section class="panel flashcard">
+        <div class="tags">
+            <span>@item.Topic.Vi()</span>
+            @if (item.Card.IsNew)
+            {
+                <span class="new">Từ mới</span>
+            }
+        </div>
+        <p class="word" lang="en">@item.Word <partial name="_Speak" model="new SpeakModel(item.Word, true)" /></p>
+        <p class="ipa">@item.Ipa <em>@item.PartOfSpeech</em></p>
+        <details class="reveal">
+            <summary class="btn btn-primary btn-lg">Xem nghĩa</summary>
+            <partial name="_WordDetails" model="item" />
+            <p class="muted">Bạn nhớ từ này ở mức nào?</p>
+            <form class="ratings" asp-action="Rate" method="post">
+                <input type="hidden" name="id" value="@item.Id" />
+                @foreach (var r in ratings)
+                {
+                    <button class="btn @r.Css" name="rating" value="@r.Rating">@r.Label<small>@Labels.Interval(item.Card.NextIntervalDays(r.Rating))</small></button>
+                }
+            </form>
+        </details>
+    </section>
+}
+else
+{
+    <section class="panel empty">
+        <h2>Hôm nay không còn từ nào cần ôn</h2>
+        <p class="muted">Mỗi ngày có tối đa @ReviewService.NewCardsPerDay từ mới để bạn nhớ lâu hơn.</p>
+        <a class="btn btn-primary" asp-controller="Quiz" asp-action="Index">Làm bài kiểm tra</a>
+        <a class="btn btn-outline-secondary" asp-controller="Vocabulary" asp-action="Index">Xem từ vựng</a>
+    </section>
+}

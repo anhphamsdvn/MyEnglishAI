@@ -1,0 +1,1382 @@
+[
+  {
+    "word": "schedule",
+    "partOfSpeech": "noun",
+    "ipa": "ˈskɛdʒul",
+    "meaningVi": "lịch trình, thời gian biểu",
+    "pronunciationHintVi": "XKE-jul",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "a busy schedule",
+      "on schedule",
+      "check my schedule"
+    ],
+    "examples": [
+      {
+        "english": "Let me check my schedule.",
+        "vietnamese": "Để tôi xem lại lịch của mình."
+      },
+      {
+        "english": "I have a busy schedule this week.",
+        "vietnamese": "Tuần này lịch của tôi rất bận."
+      }
+    ]
+  },
+  {
+    "word": "look forward to",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌlʊk ˈfɔrwərd tu",
+    "meaningVi": "mong chờ",
+    "pronunciationHintVi": "lúc-PHO-quợt-tu",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "look forward to seeing you",
+      "look forward to the weekend",
+      "really look forward to"
+    ],
+    "examples": [
+      {
+        "english": "I'm looking forward to seeing you.",
+        "vietnamese": "Tôi rất mong được gặp bạn."
+      },
+      {
+        "english": "She's looking forward to the trip.",
+        "vietnamese": "Cô ấy đang mong chờ chuyến đi."
+      }
+    ]
+  },
+  {
+    "word": "afford",
+    "partOfSpeech": "verb",
+    "ipa": "əˈfɔrd",
+    "meaningVi": "đủ tiền, đủ khả năng chi trả",
+    "pronunciationHintVi": "ờ-PHO(RD)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "can't afford",
+      "afford to buy",
+      "afford the rent"
+    ],
+    "examples": [
+      {
+        "english": "I can't afford a new car right now.",
+        "vietnamese": "Hiện giờ tôi chưa đủ tiền mua xe mới."
+      },
+      {
+        "english": "Can we afford to eat out tonight?",
+        "vietnamese": "Tối nay mình có đủ tiền đi ăn ngoài không?"
+      }
+    ]
+  },
+  {
+    "word": "comfortable",
+    "partOfSpeech": "adjective",
+    "ipa": "ˈkʌmftərbəl",
+    "meaningVi": "thoải mái",
+    "pronunciationHintVi": "CĂM(PH)-tờ-bồ",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "feel comfortable",
+      "comfortable shoes",
+      "make yourself comfortable"
+    ],
+    "examples": [
+      {
+        "english": "Please make yourself comfortable.",
+        "vietnamese": "Xin cứ tự nhiên như ở nhà."
+      },
+      {
+        "english": "These shoes are really comfortable.",
+        "vietnamese": "Đôi giày này rất thoải mái."
+      }
+    ]
+  },
+  {
+    "word": "pick up",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌpɪk ˈʌp",
+    "meaningVi": "đón; lấy đồ",
+    "pronunciationHintVi": "píc-CẮP",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "pick up the kids",
+      "pick someone up at the airport",
+      "pick up a package"
+    ],
+    "examples": [
+      {
+        "english": "Can you pick me up at the airport?",
+        "vietnamese": "Bạn đón tôi ở sân bay được không?"
+      },
+      {
+        "english": "I need to pick up a package.",
+        "vietnamese": "Tôi cần đi lấy một gói hàng."
+      }
+    ]
+  },
+  {
+    "word": "traffic",
+    "partOfSpeech": "noun",
+    "ipa": "ˈtræfɪk",
+    "meaningVi": "giao thông, tình trạng xe cộ",
+    "pronunciationHintVi": "TRA-phích",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "heavy traffic",
+      "stuck in traffic",
+      "traffic jam"
+    ],
+    "examples": [
+      {
+        "english": "I'm stuck in traffic.",
+        "vietnamese": "Tôi đang bị kẹt xe."
+      },
+      {
+        "english": "Traffic is always heavy at five o'clock.",
+        "vietnamese": "Lúc năm giờ đường luôn đông xe."
+      }
+    ]
+  },
+  {
+    "word": "receipt",
+    "partOfSpeech": "noun",
+    "ipa": "rɪˈsit",
+    "meaningVi": "biên lai, hóa đơn",
+    "pronunciationHintVi": "ri-XÍ(T)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "keep the receipt",
+      "ask for a receipt",
+      "an email receipt"
+    ],
+    "examples": [
+      {
+        "english": "Could I have a receipt, please?",
+        "vietnamese": "Cho tôi xin biên lai được không?"
+      },
+      {
+        "english": "Keep the receipt in case you want to return it.",
+        "vietnamese": "Hãy giữ biên lai phòng khi bạn muốn trả hàng."
+      }
+    ]
+  },
+  {
+    "word": "hang out",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌhæŋ ˈaʊt",
+    "meaningVi": "đi chơi, tụ tập",
+    "pronunciationHintVi": "heng-AO(T)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "hang out with friends",
+      "hang out at home",
+      "a place to hang out"
+    ],
+    "examples": [
+      {
+        "english": "We usually hang out on Sundays.",
+        "vietnamese": "Chúng tôi thường tụ tập vào Chủ nhật."
+      },
+      {
+        "english": "Do you want to hang out this weekend?",
+        "vietnamese": "Cuối tuần này bạn muốn đi chơi không?"
+      }
+    ]
+  },
+  {
+    "word": "directions",
+    "partOfSpeech": "noun",
+    "ipa": "dəˈrɛkʃənz",
+    "meaningVi": "chỉ dẫn đường đi",
+    "pronunciationHintVi": "đờ-RÉC-sần(z)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "ask for directions",
+      "give directions",
+      "follow the directions"
+    ],
+    "examples": [
+      {
+        "english": "Can you give me directions to the station?",
+        "vietnamese": "Bạn chỉ đường đến nhà ga giúp tôi được không?"
+      },
+      {
+        "english": "I got lost and had to ask for directions.",
+        "vietnamese": "Tôi bị lạc và phải hỏi đường."
+      }
+    ]
+  },
+  {
+    "word": "prescription",
+    "partOfSpeech": "noun",
+    "ipa": "prɪˈskrɪpʃən",
+    "meaningVi": "đơn thuốc",
+    "pronunciationHintVi": "pri-XKRÍP-sần",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "fill a prescription",
+      "write a prescription",
+      "prescription medicine"
+    ],
+    "examples": [
+      {
+        "english": "I need to fill this prescription.",
+        "vietnamese": "Tôi cần mua thuốc theo đơn này."
+      },
+      {
+        "english": "You can't buy it without a prescription.",
+        "vietnamese": "Bạn không thể mua thuốc này nếu không có đơn."
+      }
+    ]
+  },
+  {
+    "word": "exhausted",
+    "partOfSpeech": "adjective",
+    "ipa": "ɪɡˈzɔstɪd",
+    "meaningVi": "kiệt sức, rất mệt",
+    "pronunciationHintVi": "ịch-ZÓT-xtịt",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "completely exhausted",
+      "feel exhausted",
+      "exhausted from work"
+    ],
+    "examples": [
+      {
+        "english": "I'm exhausted after that long flight.",
+        "vietnamese": "Tôi kiệt sức sau chuyến bay dài đó."
+      },
+      {
+        "english": "You look exhausted. Did you sleep well?",
+        "vietnamese": "Trông bạn rất mệt. Bạn ngủ có ngon không?"
+      }
+    ]
+  },
+  {
+    "word": "borrow",
+    "partOfSpeech": "verb",
+    "ipa": "ˈbɑroʊ",
+    "meaningVi": "mượn",
+    "pronunciationHintVi": "BA-râu",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "borrow money",
+      "borrow something from",
+      "borrow a pen"
+    ],
+    "examples": [
+      {
+        "english": "Can I borrow your charger?",
+        "vietnamese": "Tôi mượn sạc của bạn được không?"
+      },
+      {
+        "english": "I borrowed this book from a friend.",
+        "vietnamese": "Tôi mượn cuốn sách này của một người bạn."
+      }
+    ]
+  },
+  {
+    "word": "weather forecast",
+    "partOfSpeech": "noun",
+    "ipa": "ˈwɛðər ˌfɔrkæst",
+    "meaningVi": "dự báo thời tiết",
+    "pronunciationHintVi": "QUE-đờ-pho-ca(xt)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "check the weather forecast",
+      "according to the weather forecast",
+      "tomorrow's weather forecast"
+    ],
+    "examples": [
+      {
+        "english": "The weather forecast says it will rain.",
+        "vietnamese": "Dự báo thời tiết nói trời sẽ mưa."
+      },
+      {
+        "english": "Check the weather forecast before you leave.",
+        "vietnamese": "Hãy xem dự báo thời tiết trước khi đi."
+      }
+    ]
+  },
+  {
+    "word": "allergic",
+    "partOfSpeech": "adjective",
+    "ipa": "əˈlɝdʒɪk",
+    "meaningVi": "bị dị ứng",
+    "pronunciationHintVi": "ờ-LƠ-jích",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "allergic to peanuts",
+      "allergic reaction",
+      "be allergic to"
+    ],
+    "examples": [
+      {
+        "english": "I'm allergic to shrimp.",
+        "vietnamese": "Tôi bị dị ứng tôm."
+      },
+      {
+        "english": "Are you allergic to any medicine?",
+        "vietnamese": "Bạn có bị dị ứng thuốc nào không?"
+      }
+    ]
+  },
+  {
+    "word": "split the bill",
+    "partOfSpeech": "phrase",
+    "ipa": "ˌsplɪt ðə ˈbɪl",
+    "meaningVi": "chia tiền hóa đơn",
+    "pronunciationHintVi": "xplít-đờ-BIU",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "split the bill evenly",
+      "offer to split the bill",
+      "split the bill with"
+    ],
+    "examples": [
+      {
+        "english": "Let's split the bill.",
+        "vietnamese": "Mình chia tiền nhé."
+      },
+      {
+        "english": "Can we split the bill three ways?",
+        "vietnamese": "Chúng tôi chia hóa đơn làm ba phần được không?"
+      }
+    ]
+  },
+  {
+    "word": "give someone a ride",
+    "partOfSpeech": "phrase",
+    "ipa": "ˌɡɪv ˌsʌmwʌn ə ˈraɪd",
+    "meaningVi": "chở ai đó đi",
+    "pronunciationHintVi": "ghi(v)-xăm-quần-ờ-RAI(D)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "give me a ride",
+      "need a ride",
+      "offer someone a ride"
+    ],
+    "examples": [
+      {
+        "english": "Could you give me a ride home?",
+        "vietnamese": "Bạn chở tôi về nhà được không?"
+      },
+      {
+        "english": "My brother gave us a ride to the airport.",
+        "vietnamese": "Anh tôi đã chở chúng tôi ra sân bay."
+      }
+    ]
+  },
+  {
+    "word": "reservation",
+    "partOfSpeech": "noun",
+    "ipa": "ˌrɛzərˈveɪʃən",
+    "meaningVi": "việc đặt chỗ trước",
+    "pronunciationHintVi": "re-zờ-VÊI-sần",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "make a reservation",
+      "a dinner reservation",
+      "cancel a reservation"
+    ],
+    "examples": [
+      {
+        "english": "I have a reservation under Nam.",
+        "vietnamese": "Tôi đã đặt chỗ với tên Nam."
+      },
+      {
+        "english": "We made a reservation for four people.",
+        "vietnamese": "Chúng tôi đã đặt chỗ cho bốn người."
+      }
+    ]
+  },
+  {
+    "word": "get along",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌɡɛt əˈlɔŋ",
+    "meaningVi": "hòa thuận, hợp nhau",
+    "pronunciationHintVi": "ghét-ờ-LOONG",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "get along with",
+      "get along well",
+      "get along fine"
+    ],
+    "examples": [
+      {
+        "english": "I get along well with my neighbors.",
+        "vietnamese": "Tôi rất hòa thuận với hàng xóm."
+      },
+      {
+        "english": "Do your kids get along?",
+        "vietnamese": "Các con của bạn có hòa thuận không?"
+      }
+    ]
+  },
+  {
+    "word": "errand",
+    "partOfSpeech": "noun",
+    "ipa": "ˈɛrənd",
+    "meaningVi": "việc vặt phải ra ngoài làm",
+    "pronunciationHintVi": "E-rần(d)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "run errands",
+      "a quick errand",
+      "a few errands"
+    ],
+    "examples": [
+      {
+        "english": "I have to run a few errands this morning.",
+        "vietnamese": "Sáng nay tôi phải đi làm vài việc vặt."
+      },
+      {
+        "english": "He's out running errands.",
+        "vietnamese": "Anh ấy đang ra ngoài làm mấy việc vặt."
+      }
+    ]
+  },
+  {
+    "word": "definitely",
+    "partOfSpeech": "adverb",
+    "ipa": "ˈdɛfənətli",
+    "meaningVi": "chắc chắn, nhất định",
+    "pronunciationHintVi": "ĐE-phờ-nịt-li",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "definitely not",
+      "definitely worth it",
+      "will definitely"
+    ],
+    "examples": [
+      {
+        "english": "I'll definitely call you tomorrow.",
+        "vietnamese": "Ngày mai tôi nhất định sẽ gọi cho bạn."
+      },
+      {
+        "english": "It's definitely worth the price.",
+        "vietnamese": "Nó chắc chắn đáng giá tiền."
+      }
+    ]
+  },
+  {
+    "word": "deploy",
+    "partOfSpeech": "verb",
+    "ipa": "dɪˈplɔɪ",
+    "meaningVi": "triển khai",
+    "pronunciationHintVi": "đi-PLOI",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "deploy an update",
+      "deploy to production",
+      "deploy a new system"
+    ],
+    "examples": [
+      {
+        "english": "We'll deploy the update tonight.",
+        "vietnamese": "Tối nay chúng tôi sẽ triển khai bản cập nhật."
+      },
+      {
+        "english": "The new system was deployed last month.",
+        "vietnamese": "Hệ thống mới đã được triển khai tháng trước."
+      }
+    ]
+  },
+  {
+    "word": "troubleshoot",
+    "partOfSpeech": "verb",
+    "ipa": "ˈtrʌbəlˌʃut",
+    "meaningVi": "xử lý sự cố, tìm lỗi",
+    "pronunciationHintVi": "TRĂ-bồ-su(t)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "troubleshoot a problem",
+      "troubleshoot network issues",
+      "help troubleshoot"
+    ],
+    "examples": [
+      {
+        "english": "I'm troubleshooting a network issue.",
+        "vietnamese": "Tôi đang xử lý một sự cố mạng."
+      },
+      {
+        "english": "Can you help me troubleshoot this error?",
+        "vietnamese": "Bạn giúp tôi tìm nguyên nhân lỗi này được không?"
+      }
+    ]
+  },
+  {
+    "word": "update",
+    "partOfSpeech": "noun",
+    "ipa": "ˈʌpˌdeɪt",
+    "meaningVi": "thông tin cập nhật; bản cập nhật",
+    "pronunciationHintVi": "ẮP-đêi(t)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "a quick update",
+      "a status update",
+      "a software update"
+    ],
+    "examples": [
+      {
+        "english": "Here's a quick update on the project.",
+        "vietnamese": "Đây là cập nhật nhanh về dự án."
+      },
+      {
+        "english": "Please send me a status update by noon.",
+        "vietnamese": "Vui lòng gửi tôi cập nhật tình hình trước buổi trưa."
+      }
+    ]
+  },
+  {
+    "word": "attach",
+    "partOfSpeech": "verb",
+    "ipa": "əˈtætʃ",
+    "meaningVi": "đính kèm",
+    "pronunciationHintVi": "ờ-TA(CH)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "attach a file",
+      "please find attached",
+      "attach a document"
+    ],
+    "examples": [
+      {
+        "english": "I've attached the report to this email.",
+        "vietnamese": "Tôi đã đính kèm báo cáo vào email này."
+      },
+      {
+        "english": "You forgot to attach the file.",
+        "vietnamese": "Bạn quên đính kèm file rồi."
+      }
+    ]
+  },
+  {
+    "word": "requirement",
+    "partOfSpeech": "noun",
+    "ipa": "rɪˈkwaɪərmənt",
+    "meaningVi": "yêu cầu",
+    "pronunciationHintVi": "ri-QUAI-ờ-mần(t)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "meet the requirements",
+      "business requirements",
+      "gather requirements"
+    ],
+    "examples": [
+      {
+        "english": "We need to gather the business requirements first.",
+        "vietnamese": "Trước hết chúng ta cần thu thập yêu cầu nghiệp vụ."
+      },
+      {
+        "english": "This version doesn't meet our requirements.",
+        "vietnamese": "Phiên bản này chưa đáp ứng yêu cầu của chúng tôi."
+      }
+    ]
+  },
+  {
+    "word": "postpone",
+    "partOfSpeech": "verb",
+    "ipa": "poʊstˈpoʊn",
+    "meaningVi": "hoãn lại",
+    "pronunciationHintVi": "pâu(xt)-PÂU(N)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "postpone a meeting",
+      "postpone until",
+      "be postponed indefinitely"
+    ],
+    "examples": [
+      {
+        "english": "The meeting has been postponed until Thursday.",
+        "vietnamese": "Cuộc họp đã được hoãn đến thứ Năm."
+      },
+      {
+        "english": "We had to postpone the launch.",
+        "vietnamese": "Chúng tôi phải hoãn việc ra mắt."
+      }
+    ]
+  },
+  {
+    "word": "in charge of",
+    "partOfSpeech": "phrase",
+    "ipa": "ɪn ˈtʃɑrdʒ əv",
+    "meaningVi": "phụ trách",
+    "pronunciationHintVi": "in-CHA(J)-ờ(v)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "be in charge of",
+      "put someone in charge of",
+      "the person in charge of"
+    ],
+    "examples": [
+      {
+        "english": "Who is in charge of this project?",
+        "vietnamese": "Ai phụ trách dự án này?"
+      },
+      {
+        "english": "I'm in charge of the help desk team.",
+        "vietnamese": "Tôi phụ trách nhóm hỗ trợ kỹ thuật."
+      }
+    ]
+  },
+  {
+    "word": "maintenance",
+    "partOfSpeech": "noun",
+    "ipa": "ˈmeɪntənəns",
+    "meaningVi": "việc bảo trì",
+    "pronunciationHintVi": "MÊIN-tờ-nần(x)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "scheduled maintenance",
+      "maintenance window",
+      "routine maintenance"
+    ],
+    "examples": [
+      {
+        "english": "The server will be down for maintenance.",
+        "vietnamese": "Máy chủ sẽ tạm dừng để bảo trì."
+      },
+      {
+        "english": "We scheduled maintenance for Saturday night.",
+        "vietnamese": "Chúng tôi đã lên lịch bảo trì vào tối thứ Bảy."
+      }
+    ]
+  },
+  {
+    "word": "colleague",
+    "partOfSpeech": "noun",
+    "ipa": "ˈkɑliɡ",
+    "meaningVi": "đồng nghiệp",
+    "pronunciationHintVi": "CA-li(g)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "a former colleague",
+      "work with colleagues",
+      "a close colleague"
+    ],
+    "examples": [
+      {
+        "english": "One of my colleagues will help you.",
+        "vietnamese": "Một đồng nghiệp của tôi sẽ hỗ trợ bạn."
+      },
+      {
+        "english": "I discussed it with my colleagues.",
+        "vietnamese": "Tôi đã trao đổi việc này với đồng nghiệp."
+      }
+    ]
+  },
+  {
+    "word": "take over",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌteɪk ˈoʊvər",
+    "meaningVi": "tiếp quản, nhận bàn giao",
+    "pronunciationHintVi": "têic-ÂU-vờ",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "take over a project",
+      "take over from",
+      "take over responsibility"
+    ],
+    "examples": [
+      {
+        "english": "Linh will take over the project next week.",
+        "vietnamese": "Tuần sau Linh sẽ tiếp quản dự án."
+      },
+      {
+        "english": "I took over from the previous manager.",
+        "vietnamese": "Tôi nhận bàn giao từ người quản lý trước."
+      }
+    ]
+  },
+  {
+    "word": "bottleneck",
+    "partOfSpeech": "noun",
+    "ipa": "ˈbɑtəlˌnɛk",
+    "meaningVi": "điểm nghẽn",
+    "pronunciationHintVi": "BA-tồ-néc",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "identify a bottleneck",
+      "a performance bottleneck",
+      "remove a bottleneck"
+    ],
+    "examples": [
+      {
+        "english": "The database is the main bottleneck.",
+        "vietnamese": "Cơ sở dữ liệu là điểm nghẽn chính."
+      },
+      {
+        "english": "We need to remove this bottleneck.",
+        "vietnamese": "Chúng ta cần loại bỏ điểm nghẽn này."
+      }
+    ]
+  },
+  {
+    "word": "clarify",
+    "partOfSpeech": "verb",
+    "ipa": "ˈklɛrəˌfaɪ",
+    "meaningVi": "làm rõ",
+    "pronunciationHintVi": "KLE-rờ-phai",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "clarify a point",
+      "clarify the requirements",
+      "could you clarify"
+    ],
+    "examples": [
+      {
+        "english": "Could you clarify what you mean?",
+        "vietnamese": "Bạn làm rõ ý của mình được không?"
+      },
+      {
+        "english": "I'd like to clarify one point.",
+        "vietnamese": "Tôi muốn làm rõ một điểm."
+      }
+    ]
+  },
+  {
+    "word": "sign off on",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌsaɪn ˈɔf ɑn",
+    "meaningVi": "chính thức phê duyệt",
+    "pronunciationHintVi": "xai-NÓP-an",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "sign off on a budget",
+      "sign off on a design",
+      "get someone to sign off on"
+    ],
+    "examples": [
+      {
+        "english": "The director has to sign off on the budget.",
+        "vietnamese": "Giám đốc phải phê duyệt ngân sách."
+      },
+      {
+        "english": "Has the client signed off on the design?",
+        "vietnamese": "Khách hàng đã duyệt thiết kế chưa?"
+      }
+    ]
+  },
+  {
+    "word": "backup",
+    "partOfSpeech": "noun",
+    "ipa": "ˈbækˌʌp",
+    "meaningVi": "bản sao lưu; phương án dự phòng",
+    "pronunciationHintVi": "BÁC-ắp",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "a daily backup",
+      "restore from a backup",
+      "a backup plan"
+    ],
+    "examples": [
+      {
+        "english": "We restored the data from a backup.",
+        "vietnamese": "Chúng tôi đã khôi phục dữ liệu từ bản sao lưu."
+      },
+      {
+        "english": "Do we have a backup plan?",
+        "vietnamese": "Chúng ta có phương án dự phòng không?"
+      }
+    ]
+  },
+  {
+    "word": "onboarding",
+    "partOfSpeech": "noun",
+    "ipa": "ˈɑnˌbɔrdɪŋ",
+    "meaningVi": "quá trình tiếp nhận nhân viên mới",
+    "pronunciationHintVi": "AN-bo-đing",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "the onboarding process",
+      "employee onboarding",
+      "onboarding checklist"
+    ],
+    "examples": [
+      {
+        "english": "IT prepares laptops during onboarding.",
+        "vietnamese": "Bộ phận IT chuẩn bị laptop khi tiếp nhận nhân viên mới."
+      },
+      {
+        "english": "Our onboarding process takes one week.",
+        "vietnamese": "Quy trình tiếp nhận của chúng tôi kéo dài một tuần."
+      }
+    ]
+  },
+  {
+    "word": "wrap up",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌræp ˈʌp",
+    "meaningVi": "kết thúc, hoàn tất",
+    "pronunciationHintVi": "ráp-ẮP",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "wrap up a meeting",
+      "wrap up a project",
+      "wrap things up"
+    ],
+    "examples": [
+      {
+        "english": "Let's wrap up the meeting.",
+        "vietnamese": "Chúng ta kết thúc cuộc họp nhé."
+      },
+      {
+        "english": "We plan to wrap up the project in June.",
+        "vietnamese": "Chúng tôi dự định hoàn tất dự án vào tháng Sáu."
+      }
+    ]
+  },
+  {
+    "word": "permission",
+    "partOfSpeech": "noun",
+    "ipa": "pərˈmɪʃən",
+    "meaningVi": "quyền, sự cho phép",
+    "pronunciationHintVi": "pờ-MI-sần",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "access permission",
+      "ask for permission",
+      "have permission to"
+    ],
+    "examples": [
+      {
+        "english": "You don't have permission to open this folder.",
+        "vietnamese": "Bạn không có quyền mở thư mục này."
+      },
+      {
+        "english": "I need my manager's permission first.",
+        "vietnamese": "Tôi cần quản lý cho phép trước."
+      }
+    ]
+  },
+  {
+    "word": "estimate",
+    "partOfSpeech": "noun",
+    "ipa": "ˈɛstəmət",
+    "meaningVi": "ước tính",
+    "pronunciationHintVi": "ÉT-xtờ-mịt",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "a rough estimate",
+      "a cost estimate",
+      "give an estimate"
+    ],
+    "examples": [
+      {
+        "english": "Can you give me a rough estimate?",
+        "vietnamese": "Bạn cho tôi một ước tính sơ bộ được không?"
+      },
+      {
+        "english": "The cost estimate was too low.",
+        "vietnamese": "Ước tính chi phí đã quá thấp."
+      }
+    ]
+  },
+  {
+    "word": "keep someone in the loop",
+    "partOfSpeech": "idiom",
+    "ipa": "ˌkip ˌsʌmwʌn ɪn ðə ˈlup",
+    "meaningVi": "cập nhật thông tin thường xuyên cho ai",
+    "pronunciationHintVi": "kíp-xăm-quần-in-đờ-LÚP",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "keep me in the loop",
+      "stay in the loop",
+      "out of the loop"
+    ],
+    "examples": [
+      {
+        "english": "Please keep me in the loop.",
+        "vietnamese": "Vui lòng cập nhật thông tin cho tôi thường xuyên."
+      },
+      {
+        "english": "I'll keep the whole team in the loop.",
+        "vietnamese": "Tôi sẽ cập nhật thông tin cho cả nhóm."
+      }
+    ]
+  },
+  {
+    "word": "downtime",
+    "partOfSpeech": "noun",
+    "ipa": "ˈdaʊnˌtaɪm",
+    "meaningVi": "thời gian hệ thống ngừng hoạt động",
+    "pronunciationHintVi": "ĐAO(N)-tai(m)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "reduce downtime",
+      "planned downtime",
+      "minimize downtime"
+    ],
+    "examples": [
+      {
+        "english": "We need to minimize downtime.",
+        "vietnamese": "Chúng ta cần giảm tối đa thời gian ngừng hệ thống."
+      },
+      {
+        "english": "The upgrade requires two hours of downtime.",
+        "vietnamese": "Việc nâng cấp cần ngừng hệ thống hai giờ."
+      }
+    ]
+  },
+  {
+    "word": "responsible for",
+    "partOfSpeech": "phrase",
+    "ipa": "rɪˈspɑnsəbəl fər",
+    "meaningVi": "chịu trách nhiệm về",
+    "pronunciationHintVi": "ri-XPAN-xờ-bồ-phờ",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "be responsible for",
+      "directly responsible for",
+      "responsible for managing"
+    ],
+    "examples": [
+      {
+        "english": "I'm responsible for a team of eight.",
+        "vietnamese": "Tôi chịu trách nhiệm quản lý một nhóm tám người."
+      },
+      {
+        "english": "I was responsible for managing all IT vendors.",
+        "vietnamese": "Tôi từng chịu trách nhiệm quản lý mọi nhà cung cấp IT."
+      }
+    ]
+  },
+  {
+    "word": "experience",
+    "partOfSpeech": "noun",
+    "ipa": "ɪkˈspɪriəns",
+    "meaningVi": "kinh nghiệm",
+    "pronunciationHintVi": "ịch-XPIA-ri-ần(x)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "years of experience",
+      "hands-on experience",
+      "management experience"
+    ],
+    "examples": [
+      {
+        "english": "I have ten years of experience in IT.",
+        "vietnamese": "Tôi có mười năm kinh nghiệm trong ngành IT."
+      },
+      {
+        "english": "I have hands-on experience with cloud systems.",
+        "vietnamese": "Tôi có kinh nghiệm thực tế với các hệ thống đám mây."
+      }
+    ]
+  },
+  {
+    "word": "challenge",
+    "partOfSpeech": "noun",
+    "ipa": "ˈtʃæləndʒ",
+    "meaningVi": "thử thách, khó khăn",
+    "pronunciationHintVi": "CHA-lần(j)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "face a challenge",
+      "the biggest challenge",
+      "overcome a challenge"
+    ],
+    "examples": [
+      {
+        "english": "The biggest challenge was the short timeline.",
+        "vietnamese": "Khó khăn lớn nhất là thời gian quá ngắn."
+      },
+      {
+        "english": "How did you overcome that challenge?",
+        "vietnamese": "Bạn đã vượt qua thử thách đó như thế nào?"
+      }
+    ]
+  },
+  {
+    "word": "delegate",
+    "partOfSpeech": "verb",
+    "ipa": "ˈdɛləˌɡeɪt",
+    "meaningVi": "giao việc, ủy quyền",
+    "pronunciationHintVi": "ĐE-lờ-ghêi(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "delegate tasks",
+      "delegate responsibility",
+      "learn to delegate"
+    ],
+    "examples": [
+      {
+        "english": "I delegate tasks based on each person's strengths.",
+        "vietnamese": "Tôi giao việc dựa trên điểm mạnh của từng người."
+      },
+      {
+        "english": "Good managers know when to delegate.",
+        "vietnamese": "Người quản lý giỏi biết khi nào nên giao việc."
+      }
+    ]
+  },
+  {
+    "word": "resolve a conflict",
+    "partOfSpeech": "phrase",
+    "ipa": "rɪˌzɑlv ə ˈkɑnflɪkt",
+    "meaningVi": "giải quyết mâu thuẫn",
+    "pronunciationHintVi": "ri-ZAO(V)-ờ-CAN-phlịch(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "resolve a team conflict",
+      "help resolve a conflict",
+      "resolve a conflict quickly"
+    ],
+    "examples": [
+      {
+        "english": "I resolved the conflict by listening to both sides.",
+        "vietnamese": "Tôi giải quyết mâu thuẫn bằng cách lắng nghe cả hai bên."
+      },
+      {
+        "english": "Tell me how you resolve a conflict at work.",
+        "vietnamese": "Hãy cho tôi biết bạn giải quyết mâu thuẫn ở nơi làm việc thế nào."
+      }
+    ]
+  },
+  {
+    "word": "cost-effective",
+    "partOfSpeech": "adjective",
+    "ipa": "ˌkɔst ɪˈfɛktɪv",
+    "meaningVi": "hiệu quả về chi phí",
+    "pronunciationHintVi": "cót-xti-PHÉC-tịv",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "a cost-effective solution",
+      "highly cost-effective",
+      "more cost-effective than"
+    ],
+    "examples": [
+      {
+        "english": "We chose the most cost-effective solution.",
+        "vietnamese": "Chúng tôi chọn giải pháp hiệu quả nhất về chi phí."
+      },
+      {
+        "english": "Moving to the cloud was more cost-effective.",
+        "vietnamese": "Chuyển lên đám mây hiệu quả hơn về chi phí."
+      }
+    ]
+  },
+  {
+    "word": "implement",
+    "partOfSpeech": "verb",
+    "ipa": "ˈɪmpləˌmɛnt",
+    "meaningVi": "triển khai, thực hiện",
+    "pronunciationHintVi": "IM-plờ-men(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "implement a system",
+      "implement a policy",
+      "successfully implement"
+    ],
+    "examples": [
+      {
+        "english": "I implemented a new ticketing system.",
+        "vietnamese": "Tôi đã triển khai một hệ thống ticket mới."
+      },
+      {
+        "english": "We implemented a stronger password policy.",
+        "vietnamese": "Chúng tôi đã áp dụng chính sách mật khẩu chặt chẽ hơn."
+      }
+    ]
+  },
+  {
+    "word": "migration",
+    "partOfSpeech": "noun",
+    "ipa": "maɪˈɡreɪʃən",
+    "meaningVi": "việc chuyển đổi hệ thống, dữ liệu",
+    "pronunciationHintVi": "mai-GRÊI-sần",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "a cloud migration",
+      "data migration",
+      "a migration plan"
+    ],
+    "examples": [
+      {
+        "english": "I led our cloud migration last year.",
+        "vietnamese": "Năm ngoái tôi dẫn dắt việc chuyển hệ thống lên đám mây."
+      },
+      {
+        "english": "The data migration took three weekends.",
+        "vietnamese": "Việc chuyển dữ liệu mất ba cuối tuần."
+      }
+    ]
+  },
+  {
+    "word": "compliance",
+    "partOfSpeech": "noun",
+    "ipa": "kəmˈplaɪəns",
+    "meaningVi": "sự tuân thủ",
+    "pronunciationHintVi": "cầm-PLAI-ần(x)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "security compliance",
+      "ensure compliance with",
+      "a compliance audit"
+    ],
+    "examples": [
+      {
+        "english": "I make sure we stay in compliance with the law.",
+        "vietnamese": "Tôi đảm bảo chúng tôi luôn tuân thủ pháp luật."
+      },
+      {
+        "english": "We passed the compliance audit.",
+        "vietnamese": "Chúng tôi đã vượt qua đợt kiểm tra tuân thủ."
+      }
+    ]
+  },
+  {
+    "word": "vulnerability",
+    "partOfSpeech": "noun",
+    "ipa": "ˌvʌlnərəˈbɪləti",
+    "meaningVi": "lỗ hổng bảo mật",
+    "pronunciationHintVi": "văn-nờ-rờ-BI-lờ-ti",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "a security vulnerability",
+      "fix a vulnerability",
+      "a critical vulnerability"
+    ],
+    "examples": [
+      {
+        "english": "We patched a critical vulnerability within a day.",
+        "vietnamese": "Chúng tôi vá một lỗ hổng nghiêm trọng trong vòng một ngày."
+      },
+      {
+        "english": "The scan found several vulnerabilities.",
+        "vietnamese": "Lần quét phát hiện một số lỗ hổng."
+      }
+    ]
+  },
+  {
+    "word": "negotiate",
+    "partOfSpeech": "verb",
+    "ipa": "nəˈɡoʊʃiˌeɪt",
+    "meaningVi": "đàm phán",
+    "pronunciationHintVi": "nờ-GÂU-si-êi(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "negotiate a contract",
+      "negotiate with vendors",
+      "negotiate a better price"
+    ],
+    "examples": [
+      {
+        "english": "I negotiated a better price with our vendor.",
+        "vietnamese": "Tôi đã đàm phán được giá tốt hơn với nhà cung cấp."
+      },
+      {
+        "english": "Have you negotiated large contracts before?",
+        "vietnamese": "Bạn đã từng đàm phán hợp đồng lớn chưa?"
+      }
+    ]
+  },
+  {
+    "word": "motivate",
+    "partOfSpeech": "verb",
+    "ipa": "ˈmoʊtəˌveɪt",
+    "meaningVi": "tạo động lực",
+    "pronunciationHintVi": "MÂU-tờ-vêi(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "motivate a team",
+      "stay motivated",
+      "highly motivated"
+    ],
+    "examples": [
+      {
+        "english": "How do you motivate your team?",
+        "vietnamese": "Bạn tạo động lực cho nhóm thế nào?"
+      },
+      {
+        "english": "I motivate people by giving them ownership.",
+        "vietnamese": "Tôi tạo động lực bằng cách trao quyền làm chủ công việc."
+      }
+    ]
+  },
+  {
+    "word": "weakness",
+    "partOfSpeech": "noun",
+    "ipa": "ˈwiknəs",
+    "meaningVi": "điểm yếu",
+    "pronunciationHintVi": "QUÍC-nợt",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "my biggest weakness",
+      "work on a weakness",
+      "strengths and weaknesses"
+    ],
+    "examples": [
+      {
+        "english": "My weakness was public speaking, so I took a course.",
+        "vietnamese": "Điểm yếu của tôi là nói trước đám đông, nên tôi đã đi học."
+      },
+      {
+        "english": "I'm working on this weakness.",
+        "vietnamese": "Tôi đang khắc phục điểm yếu này."
+      }
+    ]
+  },
+  {
+    "word": "return on investment",
+    "partOfSpeech": "noun",
+    "ipa": "rɪˌtɝn ɑn ɪnˈvɛstmənt",
+    "meaningVi": "lợi tức đầu tư (ROI)",
+    "pronunciationHintVi": "ri-tơ(n)-an-in-VÉT-mần(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "a high return on investment",
+      "measure return on investment",
+      "show a return on investment"
+    ],
+    "examples": [
+      {
+        "english": "The project showed a clear return on investment.",
+        "vietnamese": "Dự án cho thấy lợi tức đầu tư rõ ràng."
+      },
+      {
+        "english": "How do you measure return on investment?",
+        "vietnamese": "Bạn đo lường lợi tức đầu tư như thế nào?"
+      }
+    ]
+  },
+  {
+    "word": "decision-making",
+    "partOfSpeech": "noun",
+    "ipa": "dɪˈsɪʒən ˌmeɪkɪŋ",
+    "meaningVi": "việc ra quyết định",
+    "pronunciationHintVi": "đi-XI-zhần-mêi-king",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "decision-making process",
+      "decision-making skills",
+      "data-driven decision-making"
+    ],
+    "examples": [
+      {
+        "english": "I use data to support my decision-making.",
+        "vietnamese": "Tôi dùng dữ liệu để hỗ trợ việc ra quyết định."
+      },
+      {
+        "english": "I involve the team in the decision-making process.",
+        "vietnamese": "Tôi để nhóm cùng tham gia vào quá trình ra quyết định."
+      }
+    ]
+  },
+  {
+    "word": "streamline",
+    "partOfSpeech": "verb",
+    "ipa": "ˈstrimˌlaɪn",
+    "meaningVi": "tinh gọn, tối ưu quy trình",
+    "pronunciationHintVi": "XTRIM-lai(n)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "streamline a process",
+      "streamline operations",
+      "help streamline"
+    ],
+    "examples": [
+      {
+        "english": "I streamlined the support process.",
+        "vietnamese": "Tôi đã tinh gọn quy trình hỗ trợ."
+      },
+      {
+        "english": "Automation helped us streamline operations.",
+        "vietnamese": "Tự động hóa giúp chúng tôi tinh gọn vận hành."
+      }
+    ]
+  },
+  {
+    "word": "under pressure",
+    "partOfSpeech": "phrase",
+    "ipa": "ˌʌndər ˈprɛʃər",
+    "meaningVi": "dưới áp lực",
+    "pronunciationHintVi": "ăn-đờ-PRE-sờ",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "work under pressure",
+      "stay calm under pressure",
+      "perform well under pressure"
+    ],
+    "examples": [
+      {
+        "english": "I work well under pressure.",
+        "vietnamese": "Tôi làm việc tốt dưới áp lực."
+      },
+      {
+        "english": "Describe a time you worked under pressure.",
+        "vietnamese": "Hãy kể về một lần bạn làm việc dưới áp lực."
+      }
+    ]
+  },
+  {
+    "word": "long-term goal",
+    "partOfSpeech": "noun",
+    "ipa": "ˌlɔŋ tɝm ˈɡoʊl",
+    "meaningVi": "mục tiêu dài hạn",
+    "pronunciationHintVi": "loong-tơ(m)-GÂU",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "set a long-term goal",
+      "achieve a long-term goal",
+      "my long-term goal"
+    ],
+    "examples": [
+      {
+        "english": "My long-term goal is to become a CIO.",
+        "vietnamese": "Mục tiêu dài hạn của tôi là trở thành CIO."
+      },
+      {
+        "english": "What are your long-term goals?",
+        "vietnamese": "Các mục tiêu dài hạn của bạn là gì?"
+      }
+    ]
+  },
+  {
+    "word": "root cause",
+    "partOfSpeech": "noun",
+    "ipa": "ˌrut ˈkɔz",
+    "meaningVi": "nguyên nhân gốc rễ",
+    "pronunciationHintVi": "rút-CO(Z)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "find the root cause",
+      "root cause analysis",
+      "address the root cause"
+    ],
+    "examples": [
+      {
+        "english": "We found the root cause within an hour.",
+        "vietnamese": "Chúng tôi tìm ra nguyên nhân gốc trong vòng một giờ."
+      },
+      {
+        "english": "I always do a root cause analysis after an incident.",
+        "vietnamese": "Tôi luôn phân tích nguyên nhân gốc sau mỗi sự cố."
+      }
+    ]
+  },
+  {
+    "word": "track record",
+    "partOfSpeech": "noun",
+    "ipa": "ˈtræk ˌrɛkərd",
+    "meaningVi": "thành tích đã được chứng minh",
+    "pronunciationHintVi": "TRÁC-re-cợt",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "a proven track record",
+      "a strong track record",
+      "a track record of success"
+    ],
+    "examples": [
+      {
+        "english": "I have a strong track record of delivering projects on time.",
+        "vietnamese": "Tôi có thành tích tốt trong việc hoàn thành dự án đúng hạn."
+      },
+      {
+        "english": "She has a proven track record in IT management.",
+        "vietnamese": "Cô ấy có thành tích đã được chứng minh trong quản lý IT."
+      }
+    ]
+  }
+]

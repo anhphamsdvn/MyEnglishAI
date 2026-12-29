@@ -1,0 +1,5 @@
+@model Topic?
+@foreach (var topic in Enum.GetValues<Topic>())
+{
+    <option value="@topic" selected="@(topic == Model)">@topic.Vi()</option>
+}

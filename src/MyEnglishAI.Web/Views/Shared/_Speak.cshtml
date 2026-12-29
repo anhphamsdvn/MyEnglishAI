@@ -1,0 +1,6 @@
+@model SpeakModel
+<button type="button" class="speak" data-speak="@Model.Text" title="Nghe phát âm" aria-label="Nghe: @Model.Text">🔊</button>
+@if (Model.Slow)
+{
+    <button type="button" class="speak" data-speak="@Model.Text" data-rate="0.55" title="Nghe chậm" aria-label="Nghe chậm: @Model.Text">🐢</button>
+}

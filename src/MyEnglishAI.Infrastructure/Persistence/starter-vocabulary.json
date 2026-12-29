@@ -1,0 +1,692 @@
+[
+  {
+    "word": "appointment",
+    "partOfSpeech": "noun",
+    "ipa": "əˈpɔɪntmənt",
+    "meaningVi": "cuộc hẹn, lịch hẹn",
+    "pronunciationHintVi": "ờ-POI-mần(t)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "make an appointment",
+      "cancel an appointment",
+      "a doctor's appointment"
+    ],
+    "examples": [
+      {
+        "english": "I'd like to make an appointment for Friday.",
+        "vietnamese": "Tôi muốn đặt lịch hẹn vào thứ Sáu."
+      },
+      {
+        "english": "Sorry, I have to reschedule our appointment.",
+        "vietnamese": "Xin lỗi, tôi phải dời lịch hẹn của chúng ta."
+      }
+    ]
+  },
+  {
+    "word": "recommend",
+    "partOfSpeech": "verb",
+    "ipa": "ˌrɛkəˈmɛnd",
+    "meaningVi": "giới thiệu, đề xuất",
+    "pronunciationHintVi": "re-cờ-MEN(D)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "highly recommend",
+      "recommend a restaurant",
+      "recommend doing something"
+    ],
+    "examples": [
+      {
+        "english": "Can you recommend a good place to eat?",
+        "vietnamese": "Bạn giới thiệu giúp tôi một chỗ ăn ngon được không?"
+      },
+      {
+        "english": "I highly recommend trying the seafood.",
+        "vietnamese": "Tôi rất khuyên bạn nên thử món hải sản."
+      }
+    ]
+  },
+  {
+    "word": "available",
+    "partOfSpeech": "adjective",
+    "ipa": "əˈveɪləbəl",
+    "meaningVi": "rảnh; có sẵn",
+    "pronunciationHintVi": "ờ-VÊI-lờ-bồ",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "be available for",
+      "readily available",
+      "make yourself available"
+    ],
+    "examples": [
+      {
+        "english": "Are you available this afternoon?",
+        "vietnamese": "Chiều nay bạn có rảnh không?"
+      },
+      {
+        "english": "Is this shirt available in a larger size?",
+        "vietnamese": "Áo này có cỡ lớn hơn không?"
+      }
+    ]
+  },
+  {
+    "word": "grab a bite",
+    "partOfSpeech": "idiom",
+    "ipa": "ˌɡræb ə ˈbaɪt",
+    "meaningVi": "ăn nhanh, ăn tạm gì đó",
+    "pronunciationHintVi": "grab-ờ-BAI(T)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "grab a bite to eat",
+      "grab a quick bite",
+      "grab a bite together"
+    ],
+    "examples": [
+      {
+        "english": "Do you want to grab a bite after work?",
+        "vietnamese": "Bạn muốn đi ăn gì đó sau giờ làm không?"
+      },
+      {
+        "english": "Let's grab a quick bite before the movie.",
+        "vietnamese": "Mình ăn tạm gì đó trước khi xem phim nhé."
+      }
+    ]
+  },
+  {
+    "word": "catch up",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌkætʃ ˈʌp",
+    "meaningVi": "trò chuyện hỏi thăm sau thời gian không gặp; bắt kịp",
+    "pronunciationHintVi": "ca(ch)-ẮP",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "catch up with friends",
+      "catch up on sleep",
+      "catch up over coffee"
+    ],
+    "examples": [
+      {
+        "english": "Let's catch up over coffee this weekend.",
+        "vietnamese": "Cuối tuần này mình đi cà phê hàn huyên nhé."
+      },
+      {
+        "english": "I need to catch up on some sleep.",
+        "vietnamese": "Tôi cần ngủ bù một chút."
+      }
+    ]
+  },
+  {
+    "word": "convenient",
+    "partOfSpeech": "adjective",
+    "ipa": "kənˈvinjənt",
+    "meaningVi": "thuận tiện",
+    "pronunciationHintVi": "cần-VI-ni-ần(t)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "convenient location",
+      "convenient time",
+      "convenient for someone"
+    ],
+    "examples": [
+      {
+        "english": "What time is convenient for you?",
+        "vietnamese": "Mấy giờ thì tiện cho bạn?"
+      },
+      {
+        "english": "The hotel is in a convenient location.",
+        "vietnamese": "Khách sạn nằm ở vị trí thuận tiện."
+      }
+    ]
+  },
+  {
+    "word": "figure out",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌfɪɡjər ˈaʊt",
+    "meaningVi": "tìm ra, hiểu ra",
+    "pronunciationHintVi": "phi-ghiờ-AO(T)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "figure out a solution",
+      "figure out how to",
+      "try to figure out"
+    ],
+    "examples": [
+      {
+        "english": "I can't figure out how to use this app.",
+        "vietnamese": "Tôi không biết dùng ứng dụng này thế nào."
+      },
+      {
+        "english": "We'll figure out a solution together.",
+        "vietnamese": "Chúng ta sẽ cùng tìm ra giải pháp."
+      }
+    ]
+  },
+  {
+    "word": "run late",
+    "partOfSpeech": "phrase",
+    "ipa": "ˌrʌn ˈleɪt",
+    "meaningVi": "bị trễ, bị muộn",
+    "pronunciationHintVi": "răn-LÊI(T)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "be running late",
+      "run a few minutes late",
+      "run late for a meeting"
+    ],
+    "examples": [
+      {
+        "english": "I'm running about ten minutes late.",
+        "vietnamese": "Tôi đang bị trễ khoảng mười phút."
+      },
+      {
+        "english": "Sorry, my last meeting ran late.",
+        "vietnamese": "Xin lỗi, cuộc họp trước của tôi kết thúc muộn."
+      }
+    ]
+  },
+  {
+    "word": "neighborhood",
+    "partOfSpeech": "noun",
+    "ipa": "ˈneɪbərˌhʊd",
+    "meaningVi": "khu phố, khu dân cư",
+    "pronunciationHintVi": "NÊI-bờ-hu(d)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "a quiet neighborhood",
+      "a safe neighborhood",
+      "around the neighborhood"
+    ],
+    "examples": [
+      {
+        "english": "We live in a quiet neighborhood.",
+        "vietnamese": "Chúng tôi sống ở một khu phố yên tĩnh."
+      },
+      {
+        "english": "Is there a pharmacy in this neighborhood?",
+        "vietnamese": "Khu này có nhà thuốc nào không?"
+      }
+    ]
+  },
+  {
+    "word": "refund",
+    "partOfSpeech": "noun",
+    "ipa": "ˈriˌfʌnd",
+    "meaningVi": "khoản tiền hoàn lại",
+    "pronunciationHintVi": "RI-phăn(d)",
+    "topic": "DailyCommunication",
+    "collocations": [
+      "get a refund",
+      "a full refund",
+      "request a refund"
+    ],
+    "examples": [
+      {
+        "english": "Can I get a refund for this ticket?",
+        "vietnamese": "Tôi có thể được hoàn tiền vé này không?"
+      },
+      {
+        "english": "They gave me a full refund.",
+        "vietnamese": "Họ đã hoàn lại toàn bộ tiền cho tôi."
+      }
+    ]
+  },
+  {
+    "word": "deadline",
+    "partOfSpeech": "noun",
+    "ipa": "ˈdɛdˌlaɪn",
+    "meaningVi": "hạn chót",
+    "pronunciationHintVi": "ĐÉT-lai(n)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "meet a deadline",
+      "miss a deadline",
+      "a tight deadline"
+    ],
+    "examples": [
+      {
+        "english": "We need to meet the deadline on Friday.",
+        "vietnamese": "Chúng ta cần hoàn thành đúng hạn vào thứ Sáu."
+      },
+      {
+        "english": "Can we extend the deadline by two days?",
+        "vietnamese": "Chúng ta có thể lùi hạn thêm hai ngày không?"
+      }
+    ]
+  },
+  {
+    "word": "follow up",
+    "partOfSpeech": "phrasal verb",
+    "ipa": "ˌfɑloʊ ˈʌp",
+    "meaningVi": "theo dõi tiếp, liên hệ lại",
+    "pronunciationHintVi": "pha-lâu-ẮP",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "follow up on an email",
+      "follow up with a client",
+      "follow up by phone"
+    ],
+    "examples": [
+      {
+        "english": "I'm writing to follow up on our last meeting.",
+        "vietnamese": "Tôi viết thư này để trao đổi tiếp về cuộc họp vừa rồi."
+      },
+      {
+        "english": "I'll follow up with the vendor tomorrow.",
+        "vietnamese": "Ngày mai tôi sẽ liên hệ lại với nhà cung cấp."
+      }
+    ]
+  },
+  {
+    "word": "agenda",
+    "partOfSpeech": "noun",
+    "ipa": "əˈdʒɛndə",
+    "meaningVi": "chương trình họp",
+    "pronunciationHintVi": "ờ-JEN-đờ",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "set the agenda",
+      "on the agenda",
+      "a meeting agenda"
+    ],
+    "examples": [
+      {
+        "english": "What's on the agenda for today's meeting?",
+        "vietnamese": "Cuộc họp hôm nay có những nội dung gì?"
+      },
+      {
+        "english": "Please send me the agenda in advance.",
+        "vietnamese": "Vui lòng gửi trước chương trình họp cho tôi."
+      }
+    ]
+  },
+  {
+    "word": "outage",
+    "partOfSpeech": "noun",
+    "ipa": "ˈaʊtɪdʒ",
+    "meaningVi": "sự cố ngừng hoạt động hệ thống",
+    "pronunciationHintVi": "AO-ti(j)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "a network outage",
+      "a power outage",
+      "experience an outage"
+    ],
+    "examples": [
+      {
+        "english": "We had a network outage this morning.",
+        "vietnamese": "Sáng nay chúng tôi bị sự cố mất mạng."
+      },
+      {
+        "english": "The outage lasted about thirty minutes.",
+        "vietnamese": "Sự cố kéo dài khoảng ba mươi phút."
+      }
+    ]
+  },
+  {
+    "word": "workaround",
+    "partOfSpeech": "noun",
+    "ipa": "ˈwɜrkəˌraʊnd",
+    "meaningVi": "giải pháp tạm thời",
+    "pronunciationHintVi": "QUỚC-ờ-rao(nd)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "a temporary workaround",
+      "find a workaround",
+      "use a workaround"
+    ],
+    "examples": [
+      {
+        "english": "We found a temporary workaround.",
+        "vietnamese": "Chúng tôi đã tìm được giải pháp tạm thời."
+      },
+      {
+        "english": "This workaround will help until the patch is ready.",
+        "vietnamese": "Cách tạm này sẽ dùng được cho đến khi có bản vá."
+      }
+    ]
+  },
+  {
+    "word": "on the same page",
+    "partOfSpeech": "idiom",
+    "ipa": "ɑn ðə ˌseɪm ˈpeɪdʒ",
+    "meaningVi": "cùng cách hiểu, thống nhất ý kiến",
+    "pronunciationHintVi": "an-đờ-sêim-PÊI(J)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "get on the same page",
+      "be on the same page about",
+      "make sure we're on the same page"
+    ],
+    "examples": [
+      {
+        "english": "Let's make sure we're on the same page.",
+        "vietnamese": "Hãy chắc chắn rằng chúng ta hiểu giống nhau."
+      },
+      {
+        "english": "The two teams aren't on the same page about the scope.",
+        "vietnamese": "Hai nhóm chưa thống nhất về phạm vi công việc."
+      }
+    ]
+  },
+  {
+    "word": "escalate",
+    "partOfSpeech": "verb",
+    "ipa": "ˈɛskəˌleɪt",
+    "meaningVi": "chuyển lên cấp cao hơn xử lý",
+    "pronunciationHintVi": "ÉT-cờ-lêi(t)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "escalate an issue",
+      "escalate to management",
+      "escalate a ticket"
+    ],
+    "examples": [
+      {
+        "english": "Please escalate this issue to the network team.",
+        "vietnamese": "Vui lòng chuyển vấn đề này lên nhóm mạng."
+      },
+      {
+        "english": "If it isn't fixed by noon, we'll escalate it.",
+        "vietnamese": "Nếu đến trưa chưa xong, chúng tôi sẽ báo lên cấp trên."
+      }
+    ]
+  },
+  {
+    "word": "feedback",
+    "partOfSpeech": "noun",
+    "ipa": "ˈfidˌbæk",
+    "meaningVi": "ý kiến phản hồi",
+    "pronunciationHintVi": "PHÍT-bác",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "give feedback",
+      "constructive feedback",
+      "feedback on something"
+    ],
+    "examples": [
+      {
+        "english": "Could you give me some feedback on my report?",
+        "vietnamese": "Anh/chị góp ý giúp tôi về bản báo cáo được không?"
+      },
+      {
+        "english": "We received positive feedback from users.",
+        "vietnamese": "Chúng tôi nhận được phản hồi tích cực từ người dùng."
+      }
+    ]
+  },
+  {
+    "word": "approve",
+    "partOfSpeech": "verb",
+    "ipa": "əˈpruv",
+    "meaningVi": "phê duyệt",
+    "pronunciationHintVi": "ờ-PRU(V)",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "approve a request",
+      "approve a budget",
+      "be approved by"
+    ],
+    "examples": [
+      {
+        "english": "My manager approved the request yesterday.",
+        "vietnamese": "Quản lý của tôi đã duyệt yêu cầu hôm qua."
+      },
+      {
+        "english": "The budget hasn't been approved yet.",
+        "vietnamese": "Ngân sách vẫn chưa được duyệt."
+      }
+    ]
+  },
+  {
+    "word": "reschedule",
+    "partOfSpeech": "verb",
+    "ipa": "riˈskɛdʒul",
+    "meaningVi": "dời lịch",
+    "pronunciationHintVi": "ri-XKE-jul",
+    "topic": "OfficeEnglish",
+    "collocations": [
+      "reschedule a meeting",
+      "reschedule for next week",
+      "need to reschedule"
+    ],
+    "examples": [
+      {
+        "english": "Can we reschedule the meeting for Monday?",
+        "vietnamese": "Chúng ta dời cuộc họp sang thứ Hai được không?"
+      },
+      {
+        "english": "The maintenance was rescheduled for Sunday night.",
+        "vietnamese": "Việc bảo trì đã được dời sang tối Chủ nhật."
+      }
+    ]
+  },
+  {
+    "word": "leadership",
+    "partOfSpeech": "noun",
+    "ipa": "ˈlidərˌʃɪp",
+    "meaningVi": "khả năng lãnh đạo",
+    "pronunciationHintVi": "LI-đờ-ship",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "leadership skills",
+      "leadership style",
+      "demonstrate leadership"
+    ],
+    "examples": [
+      {
+        "english": "How would you describe your leadership style?",
+        "vietnamese": "Bạn mô tả phong cách lãnh đạo của mình thế nào?"
+      },
+      {
+        "english": "I developed my leadership skills by running a team of ten.",
+        "vietnamese": "Tôi rèn kỹ năng lãnh đạo qua việc quản lý một nhóm mười người."
+      }
+    ]
+  },
+  {
+    "word": "prioritize",
+    "partOfSpeech": "verb",
+    "ipa": "praɪˈɔrəˌtaɪz",
+    "meaningVi": "sắp xếp thứ tự ưu tiên",
+    "pronunciationHintVi": "prai-O-rờ-tai(z)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "prioritize tasks",
+      "prioritize projects",
+      "prioritize based on"
+    ],
+    "examples": [
+      {
+        "english": "I prioritize projects based on business impact.",
+        "vietnamese": "Tôi xếp ưu tiên dự án theo mức ảnh hưởng đến kinh doanh."
+      },
+      {
+        "english": "We had to prioritize security over new features.",
+        "vietnamese": "Chúng tôi phải ưu tiên bảo mật hơn tính năng mới."
+      }
+    ]
+  },
+  {
+    "word": "stakeholder",
+    "partOfSpeech": "noun",
+    "ipa": "ˈsteɪkˌhoʊldər",
+    "meaningVi": "bên liên quan",
+    "pronunciationHintVi": "XTÊIK-hâu-đờ",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "key stakeholders",
+      "manage stakeholders",
+      "stakeholder expectations"
+    ],
+    "examples": [
+      {
+        "english": "I keep key stakeholders informed every week.",
+        "vietnamese": "Tôi cập nhật thông tin cho các bên liên quan chính hằng tuần."
+      },
+      {
+        "english": "Managing stakeholder expectations is part of my job.",
+        "vietnamese": "Quản lý kỳ vọng của các bên liên quan là một phần công việc của tôi."
+      }
+    ]
+  },
+  {
+    "word": "budget",
+    "partOfSpeech": "noun",
+    "ipa": "ˈbʌdʒɪt",
+    "meaningVi": "ngân sách",
+    "pronunciationHintVi": "BĂ-ji(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "manage a budget",
+      "within budget",
+      "an annual budget"
+    ],
+    "examples": [
+      {
+        "english": "I managed an annual IT budget of $500,000.",
+        "vietnamese": "Tôi quản lý ngân sách IT hằng năm 500.000 đô la."
+      },
+      {
+        "english": "We delivered the project within budget.",
+        "vietnamese": "Chúng tôi hoàn thành dự án trong phạm vi ngân sách."
+      }
+    ]
+  },
+  {
+    "word": "infrastructure",
+    "partOfSpeech": "noun",
+    "ipa": "ˈɪnfrəˌstrʌktʃər",
+    "meaningVi": "cơ sở hạ tầng",
+    "pronunciationHintVi": "IN-phrờ-xtrắc-chờ",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "IT infrastructure",
+      "cloud infrastructure",
+      "upgrade the infrastructure"
+    ],
+    "examples": [
+      {
+        "english": "I'm responsible for the company's IT infrastructure.",
+        "vietnamese": "Tôi chịu trách nhiệm về hạ tầng IT của công ty."
+      },
+      {
+        "english": "We moved our infrastructure to the cloud.",
+        "vietnamese": "Chúng tôi đã chuyển hạ tầng lên đám mây."
+      }
+    ]
+  },
+  {
+    "word": "achievement",
+    "partOfSpeech": "noun",
+    "ipa": "əˈtʃivmənt",
+    "meaningVi": "thành tựu",
+    "pronunciationHintVi": "ờ-CHI(V)-mần(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "a major achievement",
+      "my greatest achievement",
+      "a sense of achievement"
+    ],
+    "examples": [
+      {
+        "english": "My greatest achievement was reducing downtime by 40%.",
+        "vietnamese": "Thành tựu lớn nhất của tôi là giảm 40% thời gian ngừng hệ thống."
+      },
+      {
+        "english": "Tell me about an achievement you're proud of.",
+        "vietnamese": "Hãy kể về một thành tựu bạn tự hào."
+      }
+    ]
+  },
+  {
+    "word": "strength",
+    "partOfSpeech": "noun",
+    "ipa": "strɛŋθ",
+    "meaningVi": "điểm mạnh",
+    "pronunciationHintVi": "XTRENG(TH)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "strengths and weaknesses",
+      "a key strength",
+      "play to your strengths"
+    ],
+    "examples": [
+      {
+        "english": "One of my strengths is staying calm under pressure.",
+        "vietnamese": "Một điểm mạnh của tôi là giữ bình tĩnh khi chịu áp lực."
+      },
+      {
+        "english": "What are your strengths and weaknesses?",
+        "vietnamese": "Điểm mạnh và điểm yếu của bạn là gì?"
+      }
+    ]
+  },
+  {
+    "word": "mentor",
+    "partOfSpeech": "verb",
+    "ipa": "ˈmɛnˌtɔr",
+    "meaningVi": "hướng dẫn, dìu dắt",
+    "pronunciationHintVi": "MEN-to(r)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "mentor junior staff",
+      "mentor a team",
+      "mentor new hires"
+    ],
+    "examples": [
+      {
+        "english": "I mentor two junior engineers on my team.",
+        "vietnamese": "Tôi hướng dẫn hai kỹ sư mới trong nhóm."
+      },
+      {
+        "english": "I enjoy mentoring people and helping them grow.",
+        "vietnamese": "Tôi thích dìu dắt mọi người và giúp họ phát triển."
+      }
+    ]
+  },
+  {
+    "word": "risk assessment",
+    "partOfSpeech": "noun",
+    "ipa": "ˈrɪsk əˌsɛsmənt",
+    "meaningVi": "đánh giá rủi ro",
+    "pronunciationHintVi": "RÍT-xcờ-xét-mần(t)",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "conduct a risk assessment",
+      "a security risk assessment",
+      "based on a risk assessment"
+    ],
+    "examples": [
+      {
+        "english": "We conduct a risk assessment before every migration.",
+        "vietnamese": "Chúng tôi đánh giá rủi ro trước mỗi lần chuyển đổi hệ thống."
+      },
+      {
+        "english": "The risk assessment showed a gap in our backups.",
+        "vietnamese": "Kết quả đánh giá rủi ro cho thấy lỗ hổng trong việc sao lưu."
+      }
+    ]
+  },
+  {
+    "word": "disaster recovery",
+    "partOfSpeech": "noun",
+    "ipa": "dɪˌzæstər rɪˈkʌvəri",
+    "meaningVi": "khôi phục sau thảm họa",
+    "pronunciationHintVi": "đi-ze-xtờ-ri-CẮ-vờ-ri",
+    "topic": "ItManagerInterview",
+    "collocations": [
+      "a disaster recovery plan",
+      "disaster recovery testing",
+      "disaster recovery site"
+    ],
+    "examples": [
+      {
+        "english": "I built the company's disaster recovery plan.",
+        "vietnamese": "Tôi đã xây dựng kế hoạch khôi phục sau thảm họa của công ty."
+      },
+      {
+        "english": "We test our disaster recovery process twice a year.",
+        "vietnamese": "Chúng tôi kiểm thử quy trình khôi phục hai lần mỗi năm."
+      }
+    ]
+  }
+]
