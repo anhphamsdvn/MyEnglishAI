@@ -1,0 +1,801 @@
+{
+  "guides": [
+    {
+      "title": "Âm th: /θ/ và /ð/",
+      "guideVi": "Khẩu hình: đưa đầu lưỡi ra giữa hai hàm răng rồi thổi hơi; /θ/ không rung, /ð/ có rung. Tay: đưa một ngón tay sát trước miệng, đầu lưỡi phải gần chạm được vào ngón tay."
+    },
+    {
+      "title": "/i/ dài và /ɪ/ ngắn",
+      "guideVi": "Khẩu hình: với /i/, căng môi như đang cười; với /ɪ/, thả lỏng môi và hạ hàm một chút. Tay: kéo dài hai tay sang hai bên khi đọc /i/, chụm nhanh lại khi đọc /ɪ/."
+    },
+    {
+      "title": "Âm r và l",
+      "guideVi": "Khẩu hình: với /r/, cong lưỡi về sau, tròn môi nhẹ, lưỡi không chạm đâu cả; với /l/, ấn đầu lưỡi vào lợi trên. Tay: cuộn bàn tay lại khi đọc /r/, chỉ ngón tay thẳng lên khi đọc /l/."
+    },
+    {
+      "title": "Giữ âm cuối",
+      "guideVi": "Khẩu hình: đặt lưỡi và môi đúng vị trí âm cuối rồi bật nhẹ hơi ra, không thêm \"ờ\". Tay: búng ngón tay đúng lúc bật âm cuối."
+    },
+    {
+      "title": "Nối âm",
+      "guideVi": "Khẩu hình: không khép miệng hay ngắt hơi giữa hai từ được nối. Tay: vẽ một đường cong liền trong không khí từ từ trước sang từ sau."
+    }
+  ],
+  "drills": [
+    {
+      "kind": "Sound",
+      "title": "Âm /ʃ/ và /s/",
+      "focusVi": "Phân biệt she và see, show và so.",
+      "guideVi": "Khẩu hình: với /ʃ/, chu tròn môi ra trước và kéo lưỡi lùi về sau; với /s/, kéo môi sang hai bên, đầu lưỡi gần lợi trên. Tay: đưa ngón trỏ lên môi như ra hiệu \"suỵt\" khi đọc /ʃ/, kéo ngang tay khi đọc /s/.",
+      "sentences": [
+        {
+          "marked": "*She sells* software in *Seattle*.",
+          "vietnamese": "Cô ấy bán phần mềm ở Seattle."
+        },
+        {
+          "marked": "*Should* we *share* the *screen*?",
+          "vietnamese": "Chúng ta có nên chia sẻ màn hình không?"
+        },
+        {
+          "marked": "I'm *sure* the *system* is *safe*.",
+          "vietnamese": "Tôi chắc chắn hệ thống an toàn."
+        },
+        {
+          "marked": "*Show* me the *same section*.",
+          "vietnamese": "Cho tôi xem đúng phần đó."
+        },
+        {
+          "marked": "The *shop shuts* at *six*.",
+          "vietnamese": "Cửa hàng đóng cửa lúc sáu giờ."
+        },
+        {
+          "marked": "*Finish* this *session first*.",
+          "vietnamese": "Hãy làm xong phiên này trước."
+        }
+      ]
+    },
+    {
+      "kind": "Sound",
+      "title": "Âm /tʃ/ và /dʒ/",
+      "focusVi": "Hai âm bật mạnh: /tʃ/ không rung, /dʒ/ có rung cổ họng.",
+      "guideVi": "Khẩu hình: chu môi, đầu lưỡi chạm lợi trên rồi bật ra. Tay: đặt một tay lên cổ, chỉ thấy rung khi đọc /dʒ/; tay kia bung các ngón ra đúng lúc bật âm.",
+      "sentences": [
+        {
+          "marked": "*Check* the *changes*, *John*.",
+          "vietnamese": "John, kiểm tra các thay đổi đi."
+        },
+        {
+          "marked": "*George* is in *charge* of the *project*.",
+          "vietnamese": "George phụ trách dự án."
+        },
+        {
+          "marked": "We *just changed* the *budget*.",
+          "vietnamese": "Chúng tôi vừa thay đổi ngân sách."
+        },
+        {
+          "marked": "*Which manager* has the *charger*?",
+          "vietnamese": "Người quản lý nào đang giữ bộ sạc?"
+        },
+        {
+          "marked": "It's a *huge challenge*.",
+          "vietnamese": "Đó là một thử thách rất lớn."
+        },
+        {
+          "marked": "*Join* us for *lunch* in *June*.",
+          "vietnamese": "Hãy ăn trưa cùng chúng tôi vào tháng Sáu."
+        }
+      ]
+    },
+    {
+      "kind": "Sound",
+      "title": "Âm /v/ và /w/",
+      "focusVi": "Đừng đọc very thành \"wery\" hay well thành \"vell\".",
+      "guideVi": "Khẩu hình: với /v/, răng trên chạm nhẹ môi dưới và rung; với /w/, tròn môi như sắp huýt sáo, răng không chạm môi. Tay: chạm ngón trỏ vào môi dưới khi đọc /v/, khum tròn bàn tay khi đọc /w/.",
+      "sentences": [
+        {
+          "marked": "*Very well*, *we* will *wait*.",
+          "vietnamese": "Được thôi, chúng tôi sẽ đợi."
+        },
+        {
+          "marked": "The *video* was *worth watching*.",
+          "vietnamese": "Video đó đáng xem."
+        },
+        {
+          "marked": "*We've* got *twelve wide* desks.",
+          "vietnamese": "Chúng tôi có mười hai cái bàn rộng."
+        },
+        {
+          "marked": "*Where* is the *visitor*?",
+          "vietnamese": "Khách đang ở đâu?"
+        },
+        {
+          "marked": "*Vivian works* every *weekend*.",
+          "vietnamese": "Vivian làm việc mỗi cuối tuần."
+        },
+        {
+          "marked": "*What* a *wonderful view*!",
+          "vietnamese": "Cảnh đẹp tuyệt vời!"
+        }
+      ]
+    },
+    {
+      "kind": "Sound",
+      "title": "Âm /æ/ và /ɛ/",
+      "focusVi": "Phân biệt bad và bed, man và men.",
+      "guideVi": "Khẩu hình: với /æ/, hạ hàm thấp và kéo mép sang hai bên; với /ɛ/, miệng chỉ mở vừa như \"e\" tiếng Việt. Tay: đặt tay dưới cằm, cằm phải hạ rõ khi đọc /æ/.",
+      "sentences": [
+        {
+          "marked": "That's a *bad bet*.",
+          "vietnamese": "Đó là một lựa chọn rủi ro."
+        },
+        {
+          "marked": "The *man* met ten *men*.",
+          "vietnamese": "Người đàn ông đã gặp mười người khác."
+        },
+        {
+          "marked": "*Dan* has a *plan* for the *next exam*.",
+          "vietnamese": "Dan có kế hoạch cho kỳ thi tới."
+        },
+        {
+          "marked": "*Send* the *app* to *Ben*.",
+          "vietnamese": "Gửi ứng dụng cho Ben."
+        },
+        {
+          "marked": "I *had* a *headache yesterday*.",
+          "vietnamese": "Hôm qua tôi bị đau đầu."
+        },
+        {
+          "marked": "*Ask* them to *check* the *password*.",
+          "vietnamese": "Nhờ họ kiểm tra mật khẩu."
+        }
+      ]
+    },
+    {
+      "kind": "Sound",
+      "title": "Âm /z/ và /s/",
+      "focusVi": "Chữ s ở cuối từ thường đọc /z/. Đừng bỏ mất âm này.",
+      "guideVi": "Khẩu hình: hai âm đặt lưỡi và môi giống nhau; /z/ có rung cổ họng, /s/ chỉ có hơi. Tay: đặt tay lên cổ, đọc \"sssss\" rồi chuyển sang \"zzzzz\" để cảm nhận rung.",
+      "sentences": [
+        {
+          "marked": "*His keys* are on the *stairs*.",
+          "vietnamese": "Chìa khóa của anh ấy ở trên cầu thang."
+        },
+        {
+          "marked": "She *always loses* her *glasses*.",
+          "vietnamese": "Cô ấy lúc nào cũng làm mất kính."
+        },
+        {
+          "marked": "*These files* are *ours*.",
+          "vietnamese": "Những tệp này là của chúng tôi."
+        },
+        {
+          "marked": "The *prices* are *rising again*.",
+          "vietnamese": "Giá lại đang tăng."
+        },
+        {
+          "marked": "*Please use* the *second zone*.",
+          "vietnamese": "Vui lòng dùng khu vực thứ hai."
+        },
+        {
+          "marked": "*Does Susan* have *six phones*?",
+          "vietnamese": "Susan có sáu cái điện thoại à?"
+        }
+      ]
+    },
+    {
+      "kind": "Sound",
+      "title": "Âm /ʌ/ và /ɑ/",
+      "focusVi": "Phân biệt cut và cot, luck và lock.",
+      "guideVi": "Khẩu hình: với /ʌ/, miệng mở nhẹ, thả lỏng và đọc ngắn; với /ɑ/, hạ hàm hết cỡ như khi bác sĩ khám họng. Tay: gõ nhẹ xuống bàn khi đọc /ʌ/, mở rộng bàn tay khi đọc /ɑ/.",
+      "sentences": [
+        {
+          "marked": "*Lock* the *front* door.",
+          "vietnamese": "Khóa cửa trước lại."
+        },
+        {
+          "marked": "My *boss* wants *one* more *copy*.",
+          "vietnamese": "Sếp tôi muốn thêm một bản nữa."
+        },
+        {
+          "marked": "We *got stuck* in *London*.",
+          "vietnamese": "Chúng tôi bị kẹt lại ở London."
+        },
+        {
+          "marked": "*Stop* and *come* back on *Monday*.",
+          "vietnamese": "Dừng lại và quay lại vào thứ Hai."
+        },
+        {
+          "marked": "The *job* was *not* much *fun*.",
+          "vietnamese": "Công việc đó không vui lắm."
+        },
+        {
+          "marked": "*Nothing* is *wrong* with the *monitor*.",
+          "vietnamese": "Màn hình không bị làm sao cả."
+        }
+      ]
+    },
+    {
+      "kind": "Sound",
+      "title": "Âm /p/ và /b/",
+      "focusVi": "Tiếng Việt không có /p/ bật hơi ở đầu từ nên rất dễ đọc nhầm thành /b/.",
+      "guideVi": "Khẩu hình: mím chặt môi rồi bật ra; /p/ có luồng hơi mạnh, /b/ thì rung cổ họng và ít hơi. Tay: cầm tờ giấy trước miệng, giấy phải bay khi đọc /p/ và gần như đứng yên khi đọc /b/.",
+      "sentences": [
+        {
+          "marked": "*Peter* bought a *better printer*.",
+          "vietnamese": "Peter đã mua một máy in tốt hơn."
+        },
+        {
+          "marked": "*Please park* in the *back*.",
+          "vietnamese": "Vui lòng đỗ xe ở phía sau."
+        },
+        {
+          "marked": "The *price* is a *big problem*.",
+          "vietnamese": "Giá là một vấn đề lớn."
+        },
+        {
+          "marked": "*Paul* broke his *backpack*.",
+          "vietnamese": "Paul làm hỏng ba lô."
+        },
+        {
+          "marked": "*Put* the *paper* in the *box*.",
+          "vietnamese": "Để giấy vào hộp."
+        },
+        {
+          "marked": "*Bob* is *proud* of his *people*.",
+          "vietnamese": "Bob tự hào về nhân viên của mình."
+        }
+      ]
+    },
+    {
+      "kind": "Sound",
+      "title": "Đuôi -ed ở thì quá khứ",
+      "focusVi": "Ba cách đọc: /t/ (worked), /d/ (called), /ɪd/ (needed).",
+      "guideVi": "Khẩu hình: bật nhẹ đầu lưỡi ở cuối từ, không thêm nguyên âm trừ khi động từ kết thúc bằng t hoặc d. Tay: búng ngón tay một cái cho /t/ và /d/, vỗ thêm một nhịp cho /ɪd/.",
+      "sentences": [
+        {
+          "marked": "I *called* and *asked* for *help*.",
+          "vietnamese": "Tôi đã gọi và nhờ giúp đỡ."
+        },
+        {
+          "marked": "We *planned* it and *finished* it.",
+          "vietnamese": "Chúng tôi đã lên kế hoạch và hoàn thành nó."
+        },
+        {
+          "marked": "She *needed* it, so I *waited*.",
+          "vietnamese": "Cô ấy cần nó nên tôi đã đợi."
+        },
+        {
+          "marked": "They *tested* and *fixed* the *code*.",
+          "vietnamese": "Họ đã kiểm thử và sửa mã nguồn."
+        },
+        {
+          "marked": "He *opened* the *file* and *closed* it.",
+          "vietnamese": "Anh ấy mở tệp rồi đóng lại."
+        },
+        {
+          "marked": "We *started late* but *stopped early*.",
+          "vietnamese": "Chúng tôi bắt đầu muộn nhưng dừng sớm."
+        }
+      ]
+    },
+    {
+      "kind": "Sentence",
+      "title": "Gọi điện thoại",
+      "focusVi": "Nói chậm hơn bình thường vì người nghe không thấy mặt bạn.",
+      "sentences": [
+        {
+          "marked": "*Hi*, this is *Nam* from *IT*.",
+          "vietnamese": "Chào, tôi là Nam ở bộ phận IT."
+        },
+        {
+          "marked": "*May* I *speak* to *Lisa*, please?",
+          "vietnamese": "Cho tôi nói chuyện với Lisa được không?"
+        },
+        {
+          "marked": "*Could* you *speak up* a *little*?",
+          "vietnamese": "Bạn nói to hơn một chút được không?"
+        },
+        {
+          "marked": "You're *breaking up*.",
+          "vietnamese": "Tiếng của bạn bị ngắt quãng."
+        },
+        {
+          "marked": "Can I *call* you *back* in *ten minutes*?",
+          "vietnamese": "Mười phút nữa tôi gọi lại cho bạn được không?"
+        },
+        {
+          "marked": "*Thanks* for *calling*. *Bye*!",
+          "vietnamese": "Cảm ơn bạn đã gọi. Tạm biệt!"
+        }
+      ]
+    },
+    {
+      "kind": "Sentence",
+      "title": "Trò chuyện ngắn ở công ty",
+      "focusVi": "Giọng thoải mái, lên xuống rõ ràng để nghe thân thiện.",
+      "sentences": [
+        {
+          "marked": "*How* was your *weekend*?",
+          "vietnamese": "Cuối tuần của bạn thế nào?"
+        },
+        {
+          "marked": "*Pretty good*. How about *yours*?",
+          "vietnamese": "Khá ổn. Còn bạn thì sao?"
+        },
+        {
+          "marked": "*Any plans* for *tonight*?",
+          "vietnamese": "Tối nay bạn có kế hoạch gì không?"
+        },
+        {
+          "marked": "It's *been* a *long day*.",
+          "vietnamese": "Hôm nay thật là dài."
+        },
+        {
+          "marked": "*Do* you *want* to *grab* some *coffee*?",
+          "vietnamese": "Bạn muốn đi uống cà phê không?"
+        },
+        {
+          "marked": "*Have* a *great evening*!",
+          "vietnamese": "Chúc bạn buổi tối vui vẻ!"
+        }
+      ]
+    },
+    {
+      "kind": "Sentence",
+      "title": "Ăn uống và mua sắm",
+      "focusVi": "Thêm please và nhấn đúng món bạn cần.",
+      "sentences": [
+        {
+          "marked": "*Can* I *see* the *menu*, please?",
+          "vietnamese": "Cho tôi xem thực đơn được không?"
+        },
+        {
+          "marked": "I'll *have* the *chicken salad*.",
+          "vietnamese": "Cho tôi món salad gà."
+        },
+        {
+          "marked": "*Could* we *get* the *check*, please?",
+          "vietnamese": "Cho chúng tôi thanh toán nhé?"
+        },
+        {
+          "marked": "*How much* is *this*?",
+          "vietnamese": "Cái này bao nhiêu tiền?"
+        },
+        {
+          "marked": "Do you *have* it in a *smaller size*?",
+          "vietnamese": "Cái này có cỡ nhỏ hơn không?"
+        },
+        {
+          "marked": "I'm *just looking*, *thanks*.",
+          "vietnamese": "Tôi chỉ xem thôi, cảm ơn."
+        }
+      ]
+    },
+    {
+      "kind": "Sentence",
+      "title": "Đi công tác",
+      "focusVi": "Nhấn vào địa điểm, thời gian và con số.",
+      "sentences": [
+        {
+          "marked": "I *have* a *reservation* under *Pham*.",
+          "vietnamese": "Tôi có đặt chỗ dưới tên Phạm."
+        },
+        {
+          "marked": "*What time* is *check-out*?",
+          "vietnamese": "Mấy giờ phải trả phòng?"
+        },
+        {
+          "marked": "*Where* can I *get* a *taxi*?",
+          "vietnamese": "Tôi có thể bắt taxi ở đâu?"
+        },
+        {
+          "marked": "My *flight* was *delayed* for *two hours*.",
+          "vietnamese": "Chuyến bay của tôi bị trễ hai tiếng."
+        },
+        {
+          "marked": "*Is* there a *bank* near *here*?",
+          "vietnamese": "Gần đây có ngân hàng nào không?"
+        },
+        {
+          "marked": "I'm *here* on *business*.",
+          "vietnamese": "Tôi đến đây công tác."
+        }
+      ]
+    },
+    {
+      "kind": "Sentence",
+      "title": "Báo cáo tiến độ",
+      "focusVi": "Nói kết quả trước, giải thích sau.",
+      "sentences": [
+        {
+          "marked": "We're *on track* for *Friday*.",
+          "vietnamese": "Chúng tôi đang đúng tiến độ cho thứ Sáu."
+        },
+        {
+          "marked": "We're *running* a *little behind*.",
+          "vietnamese": "Chúng tôi đang hơi chậm tiến độ."
+        },
+        {
+          "marked": "I'll *finish* it by the *end* of the *day*.",
+          "vietnamese": "Tôi sẽ làm xong trước cuối ngày."
+        },
+        {
+          "marked": "*Two tasks* are *still open*.",
+          "vietnamese": "Vẫn còn hai việc chưa xong."
+        },
+        {
+          "marked": "I *need* your *approval* to *continue*.",
+          "vietnamese": "Tôi cần bạn duyệt để tiếp tục."
+        },
+        {
+          "marked": "I'll *keep* you *posted*.",
+          "vietnamese": "Tôi sẽ cập nhật cho bạn."
+        }
+      ]
+    },
+    {
+      "kind": "Sentence",
+      "title": "Nêu ý kiến và thương lượng",
+      "focusVi": "Nói bình tĩnh, hạ giọng ở cuối câu để nghe chắc chắn.",
+      "sentences": [
+        {
+          "marked": "In *my opinion*, we should *wait*.",
+          "vietnamese": "Theo tôi, chúng ta nên đợi."
+        },
+        {
+          "marked": "That's a *good point*, *however*...",
+          "vietnamese": "Ý đó hay, tuy nhiên..."
+        },
+        {
+          "marked": "*What* if we *split* the *cost*?",
+          "vietnamese": "Nếu chúng ta chia đôi chi phí thì sao?"
+        },
+        {
+          "marked": "Is that your *best price*?",
+          "vietnamese": "Đó là giá tốt nhất của bạn rồi à?"
+        },
+        {
+          "marked": "We *can't accept* that *deadline*.",
+          "vietnamese": "Chúng tôi không thể chấp nhận thời hạn đó."
+        },
+        {
+          "marked": "*Let's meet* in the *middle*.",
+          "vietnamese": "Mỗi bên nhường một chút nhé."
+        }
+      ]
+    },
+    {
+      "kind": "Sentence",
+      "title": "Phỏng vấn IT Manager nâng cao",
+      "focusVi": "Trả lời thẳng vào câu hỏi rồi nêu một kết quả cụ thể.",
+      "sentences": [
+        {
+          "marked": "I *believe* in *leading* by *example*.",
+          "vietnamese": "Tôi tin vào việc lãnh đạo bằng cách làm gương."
+        },
+        {
+          "marked": "We *cut downtime* by *forty percent*.",
+          "vietnamese": "Chúng tôi đã giảm bốn mươi phần trăm thời gian ngừng hệ thống."
+        },
+        {
+          "marked": "I *set clear goals* and *follow up weekly*.",
+          "vietnamese": "Tôi đặt mục tiêu rõ ràng và theo dõi hằng tuần."
+        },
+        {
+          "marked": "I *learned* a *lot* from that *mistake*.",
+          "vietnamese": "Tôi học được nhiều từ sai lầm đó."
+        },
+        {
+          "marked": "*Security* is *always* my *first priority*.",
+          "vietnamese": "Bảo mật luôn là ưu tiên hàng đầu của tôi."
+        },
+        {
+          "marked": "*What* does *success look like* in this *role*?",
+          "vietnamese": "Thế nào là thành công ở vị trí này?"
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Giới thiệu bản thân",
+      "focusVi": "Dùng khi gặp đồng nghiệp hoặc đối tác mới. Hãy thay tên và chi tiết bằng của bạn.",
+      "sentences": [
+        {
+          "marked": "*Hello everyone*, my name is *Nam*.",
+          "vietnamese": "Xin chào mọi người, tôi tên là Nam."
+        },
+        {
+          "marked": "I'm from *Vietnam*, and I *work* in *IT*.",
+          "vietnamese": "Tôi đến từ Việt Nam và làm trong ngành IT."
+        },
+        {
+          "marked": "I *enjoy solving problems* and *helping people*.",
+          "vietnamese": "Tôi thích giải quyết vấn đề và giúp đỡ mọi người."
+        },
+        {
+          "marked": "In my *free time*, I *read* and *play soccer*.",
+          "vietnamese": "Lúc rảnh, tôi đọc sách và chơi bóng đá."
+        },
+        {
+          "marked": "I'm *learning English* to *work* with *people* around the *world*.",
+          "vietnamese": "Tôi đang học tiếng Anh để làm việc với mọi người khắp thế giới."
+        },
+        {
+          "marked": "It's *great* to *meet* you *all*.",
+          "vietnamese": "Rất vui được gặp tất cả các bạn."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Phỏng vấn: Tell me about yourself",
+      "focusVi": "Đi theo thứ tự hiện tại, quá khứ, tương lai. Hãy thay số liệu bằng của bạn.",
+      "sentences": [
+        {
+          "marked": "I'm an *IT manager* with *ten years* of *experience*.",
+          "vietnamese": "Tôi là quản lý IT với mười năm kinh nghiệm."
+        },
+        {
+          "marked": "*Currently*, I *lead* a *team* of *eight engineers*.",
+          "vietnamese": "Hiện tại, tôi dẫn dắt một nhóm tám kỹ sư."
+        },
+        {
+          "marked": "We *support* about *five hundred users* in *three offices*.",
+          "vietnamese": "Chúng tôi hỗ trợ khoảng năm trăm người dùng ở ba văn phòng."
+        },
+        {
+          "marked": "*Before* that, I *worked* as a *system administrator*.",
+          "vietnamese": "Trước đó, tôi làm quản trị hệ thống."
+        },
+        {
+          "marked": "My *strengths* are *planning*, *security*, and *clear communication*.",
+          "vietnamese": "Điểm mạnh của tôi là lập kế hoạch, bảo mật và giao tiếp rõ ràng."
+        },
+        {
+          "marked": "*Now* I'm *ready* for a *bigger challenge*.",
+          "vietnamese": "Giờ tôi đã sẵn sàng cho một thử thách lớn hơn."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Phỏng vấn: Thành tích lớn nhất",
+      "focusVi": "Kể theo thứ tự tình huống, hành động, kết quả. Hãy thay bằng câu chuyện thật của bạn.",
+      "sentences": [
+        {
+          "marked": "*Two years ago*, our *servers* were *old* and *slow*.",
+          "vietnamese": "Hai năm trước, máy chủ của chúng tôi cũ và chậm."
+        },
+        {
+          "marked": "I was *asked* to *move everything* to the *cloud*.",
+          "vietnamese": "Tôi được giao chuyển mọi thứ lên đám mây."
+        },
+        {
+          "marked": "*First*, I *made* a *plan* and *trained* the *team*.",
+          "vietnamese": "Đầu tiên, tôi lập kế hoạch và đào tạo đội."
+        },
+        {
+          "marked": "*Then* we *moved one system* at a *time*.",
+          "vietnamese": "Sau đó chúng tôi chuyển từng hệ thống một."
+        },
+        {
+          "marked": "We *finished* in *six months* without *losing* any *data*.",
+          "vietnamese": "Chúng tôi hoàn thành trong sáu tháng mà không mất dữ liệu nào."
+        },
+        {
+          "marked": "*Costs* went *down* by *twenty percent*.",
+          "vietnamese": "Chi phí giảm hai mươi phần trăm."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Phỏng vấn: Xử lý một sự cố lớn",
+      "focusVi": "Giữ giọng bình tĩnh, nhấn vào các bước đã làm.",
+      "sentences": [
+        {
+          "marked": "One *Monday morning*, our *email system* went *down*.",
+          "vietnamese": "Một sáng thứ Hai, hệ thống email của chúng tôi ngừng hoạt động."
+        },
+        {
+          "marked": "I *stayed calm* and *called* the *team together*.",
+          "vietnamese": "Tôi giữ bình tĩnh và triệu tập cả đội."
+        },
+        {
+          "marked": "One *person checked* the *logs* while *another updated* the *users*.",
+          "vietnamese": "Một người kiểm tra nhật ký, trong khi người khác cập nhật cho người dùng."
+        },
+        {
+          "marked": "We *found* the *cause* in *thirty minutes*.",
+          "vietnamese": "Chúng tôi tìm ra nguyên nhân trong ba mươi phút."
+        },
+        {
+          "marked": "The *service* was *back* within an *hour*.",
+          "vietnamese": "Dịch vụ hoạt động lại trong vòng một giờ."
+        },
+        {
+          "marked": "*Afterward*, we *wrote* a *report* and *added* better *monitoring*.",
+          "vietnamese": "Sau đó, chúng tôi viết báo cáo và bổ sung giám sát tốt hơn."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Phỏng vấn: Phong cách lãnh đạo",
+      "focusVi": "Nói chậm, nhìn thẳng, dừng nhẹ sau mỗi câu.",
+      "sentences": [
+        {
+          "marked": "I *trust* my *team* and give them *clear goals*.",
+          "vietnamese": "Tôi tin tưởng đội của mình và giao mục tiêu rõ ràng."
+        },
+        {
+          "marked": "I *listen* before I *make* a *decision*.",
+          "vietnamese": "Tôi lắng nghe trước khi ra quyết định."
+        },
+        {
+          "marked": "When *someone makes* a *mistake*, we *fix* it and *learn* from it.",
+          "vietnamese": "Khi ai đó mắc lỗi, chúng tôi sửa và rút kinh nghiệm."
+        },
+        {
+          "marked": "I *meet* each *person* every *two weeks*.",
+          "vietnamese": "Tôi gặp riêng từng người hai tuần một lần."
+        },
+        {
+          "marked": "I want *everyone* to *grow*, not just *work*.",
+          "vietnamese": "Tôi muốn mọi người phát triển, không chỉ làm việc."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Phỏng vấn: Vì sao bạn muốn làm ở đây?",
+      "focusVi": "Tỏ ra nhiệt tình. Hãy thay lý do cho đúng với công ty bạn ứng tuyển.",
+      "sentences": [
+        {
+          "marked": "I've *followed* your *company* for a *long time*.",
+          "vietnamese": "Tôi đã theo dõi công ty của bạn từ lâu."
+        },
+        {
+          "marked": "You're *growing fast*, and *technology* is a *big part* of that.",
+          "vietnamese": "Công ty đang phát triển nhanh và công nghệ đóng vai trò lớn trong đó."
+        },
+        {
+          "marked": "My *experience* with *infrastructure* and *security fits* this *role*.",
+          "vietnamese": "Kinh nghiệm của tôi về hạ tầng và bảo mật phù hợp với vị trí này."
+        },
+        {
+          "marked": "I also *like* your *focus* on *people*.",
+          "vietnamese": "Tôi cũng thích việc công ty chú trọng đến con người."
+        },
+        {
+          "marked": "I'm *sure* I can *help* your *team succeed*.",
+          "vietnamese": "Tôi tin mình có thể giúp đội của bạn thành công."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Mở đầu cuộc họp",
+      "focusVi": "Nói to, rõ, nhấn vào mục tiêu và thời gian.",
+      "sentences": [
+        {
+          "marked": "*Good morning everyone*, and *thanks* for *joining*.",
+          "vietnamese": "Chào buổi sáng mọi người, cảm ơn đã tham gia."
+        },
+        {
+          "marked": "*Today* we'll *talk* about the *new website*.",
+          "vietnamese": "Hôm nay chúng ta sẽ nói về trang web mới."
+        },
+        {
+          "marked": "We have *three items* on the *agenda*.",
+          "vietnamese": "Chương trình họp có ba mục."
+        },
+        {
+          "marked": "The *meeting* will take about *thirty minutes*.",
+          "vietnamese": "Cuộc họp sẽ mất khoảng ba mươi phút."
+        },
+        {
+          "marked": "*Please ask questions* at *any time*.",
+          "vietnamese": "Mọi người cứ đặt câu hỏi bất cứ lúc nào."
+        },
+        {
+          "marked": "*Let's start* with the *first item*.",
+          "vietnamese": "Hãy bắt đầu với mục đầu tiên."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Báo cáo dự án",
+      "focusVi": "Nêu tình trạng, rủi ro, rồi bước tiếp theo.",
+      "sentences": [
+        {
+          "marked": "Here's a *quick update* on the *project*.",
+          "vietnamese": "Sau đây là cập nhật nhanh về dự án."
+        },
+        {
+          "marked": "We've *finished* the *design* and *started testing*.",
+          "vietnamese": "Chúng tôi đã xong phần thiết kế và bắt đầu kiểm thử."
+        },
+        {
+          "marked": "*Overall*, we're *on schedule* and *within budget*.",
+          "vietnamese": "Nhìn chung, chúng tôi đúng tiến độ và trong ngân sách."
+        },
+        {
+          "marked": "There is *one risk*: the *new equipment* may *arrive late*.",
+          "vietnamese": "Có một rủi ro: thiết bị mới có thể đến muộn."
+        },
+        {
+          "marked": "We're *talking* to a *second supplier*, just in *case*.",
+          "vietnamese": "Chúng tôi đang trao đổi với nhà cung cấp thứ hai để dự phòng."
+        },
+        {
+          "marked": "The *next step* is *user training* in *March*.",
+          "vietnamese": "Bước tiếp theo là đào tạo người dùng vào tháng Ba."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Một ngày của tôi",
+      "focusVi": "Dùng thì hiện tại đơn, giữ rõ âm s cuối từ.",
+      "sentences": [
+        {
+          "marked": "I *wake up* at *six* and *drink* some *water*.",
+          "vietnamese": "Tôi thức dậy lúc sáu giờ và uống nước."
+        },
+        {
+          "marked": "I *practice English* out *loud* for *fifteen minutes*.",
+          "vietnamese": "Tôi luyện tiếng Anh thành tiếng mười lăm phút."
+        },
+        {
+          "marked": "*Then* I *take* my *kids* to *school*.",
+          "vietnamese": "Sau đó tôi đưa các con đi học."
+        },
+        {
+          "marked": "I *start work* at *eight* and *check* my *emails* first.",
+          "vietnamese": "Tôi bắt đầu làm việc lúc tám giờ và kiểm tra email trước."
+        },
+        {
+          "marked": "In the *evening*, we *cook* and *eat together*.",
+          "vietnamese": "Buổi tối, cả nhà nấu ăn và ăn cùng nhau."
+        },
+        {
+          "marked": "*Before bed*, I *review* my *new words*.",
+          "vietnamese": "Trước khi ngủ, tôi ôn lại từ mới."
+        }
+      ]
+    },
+    {
+      "kind": "Passage",
+      "title": "Tôi sẽ nói được tiếng Anh",
+      "focusVi": "Bài khởi động: đọc thật to, đứng thẳng, vai mở.",
+      "sentences": [
+        {
+          "marked": "I am *not afraid* of *making mistakes*.",
+          "vietnamese": "Tôi không sợ mắc lỗi."
+        },
+        {
+          "marked": "*Every mistake makes* me *better*.",
+          "vietnamese": "Mỗi lỗi sai giúp tôi tốt hơn."
+        },
+        {
+          "marked": "I *speak loudly*, *clearly*, and *quickly*.",
+          "vietnamese": "Tôi nói to, rõ và nhanh."
+        },
+        {
+          "marked": "I *practice* every *day*, even when I'm *tired*.",
+          "vietnamese": "Tôi luyện mỗi ngày, kể cả khi mệt."
+        },
+        {
+          "marked": "*Step* by *step*, my *English* is *growing stronger*.",
+          "vietnamese": "Từng bước một, tiếng Anh của tôi ngày càng vững hơn."
+        },
+        {
+          "marked": "*Today* I will *speak*, and the *world* will *listen*!",
+          "vietnamese": "Hôm nay tôi sẽ nói, và thế giới sẽ lắng nghe!"
+        }
+      ]
+    }
+  ]
+}

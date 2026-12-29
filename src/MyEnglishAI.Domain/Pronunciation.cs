@@ -83,6 +83,9 @@ public class FamilyMember
     public required string PronunciationHintVi { get; set; }
     public required string MeaningVi { get; set; }
     public required ExampleSentence Example { get; set; }
+
+    /// <summary>How the word is built, e.g. "inter (giữa) + net (mạng)". Set for words listed under a word part.</summary>
+    public string? Breakdown { get; set; }
 }
 
 public class RelatedWord
@@ -94,4 +97,59 @@ public class RelatedWord
 
     public required string Ipa { get; set; }
     public required string MeaningVi { get; set; }
+}
+
+public enum WordPartKind
+{
+    Prefix = 0,
+    Root = 1,
+    Suffix = 2,
+}
+
+/// <summary>A prefix, root or suffix, such as "inter-", and words that can be worked out from it.</summary>
+public class WordPart
+{
+    public int Id { get; set; }
+    public required string Part { get; set; }
+    public WordPartKind Kind { get; set; }
+    public required string MeaningVi { get; set; }
+    public required string NoteVi { get; set; }
+    public Topic Topic { get; set; }
+    public List<FamilyMember> Words { get; set; } = [];
+}
+
+public enum DrillKind
+{
+    Sentence = 0,
+    Sound = 1,
+
+    /// <summary>A short text to learn by heart.</summary>
+    Passage = 2,
+
+    /// <summary>The learner's own sentences. There is exactly one such drill.</summary>
+    Custom = 3,
+}
+
+/// <summary>Sentences to read aloud repeatedly: slowly, naturally, fast, then in one breath.</summary>
+public class SpeakingDrill
+{
+    public int Id { get; set; }
+    public required string Title { get; set; }
+    public required string FocusVi { get; set; }
+    public DrillKind Kind { get; set; }
+
+    /// <summary>Mouth position and hand gesture, for sound drills.</summary>
+    public string? GuideVi { get; set; }
+
+    public int CompletedCount { get; set; }
+    public DateOnly? LastCompletedOn { get; set; }
+    public List<DrillSentence> Sentences { get; set; } = [];
+}
+
+public class DrillSentence
+{
+    /// <summary>The sentence with its stressed words between asterisks: "*Nice* to *meet* you."</summary>
+    public required string Marked { get; set; }
+
+    public required string Vietnamese { get; set; }
 }

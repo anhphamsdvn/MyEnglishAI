@@ -18,6 +18,8 @@ public static class DependencyInjection
         .AddScoped<QuizService>()
         .AddScoped<SpellingService>()
         .AddScoped<WordFamilyService>()
+        .AddScoped<WordPartService>()
+        .AddScoped<DrillService>()
         .AddScoped<WritingService>()
         .AddScoped<ConversationService>()
         .AddScoped<DashboardService>();

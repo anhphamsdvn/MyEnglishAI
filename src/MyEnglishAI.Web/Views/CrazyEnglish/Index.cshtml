@@ -1,0 +1,58 @@
+@model IReadOnlyList<SpeakingDrill>
+@using MyEnglishAI.Application.Pronunciation
+@{
+    ViewData["Title"] = "Crazy English";
+    DrillKind[] order = [DrillKind.Custom, DrillKind.Sentence, DrillKind.Sound, DrillKind.Passage];
+    var available = Model.Where(d => d.Sentences.Count > 0).ToList();
+}
+<h1>Crazy English</h1>
+<section class="panel today">
+    <div>
+        <h2>Phản xạ Việt - Anh</h2>
+        <p class="muted">Nhìn câu tiếng Việt, nói ngay câu tiếng Anh trước khi hết giờ. @DrillService.MixedReflexCount câu ngẫu nhiên.</p>
+    </div>
+    <a class="btn btn-primary" asp-action="Reflex" asp-route-id="">Luyện phản xạ</a>
+</section>
+<details class="panel">
+    <summary>Cách luyện: đọc to, rõ và nhanh dần</summary>
+    <p>Mỗi câu lặp lại bốn vòng. Ở ba vòng đầu, bạn nghe mẫu rồi đọc theo ngay:</p>
+    <ol>
+        <li><strong>Chậm:</strong> mở miệng to, đọc rõ từng âm, kể cả âm cuối.</li>
+        <li><strong>Tự nhiên:</strong> nhấn các từ in đậm, lướt các từ còn lại.</li>
+        <li><strong>Nhanh:</strong> bám theo tốc độ mẫu, vẫn giữ rõ âm.</li>
+        <li><strong>Một hơi:</strong> tự đọc câu đó ba lần liền trong một hơi thở.</li>
+    </ol>
+    <p class="muted">Đọc to hơn bình thường nhưng đừng gào. Nếu rát họng, hãy nghỉ và uống nước.</p>
+</details>
+<p class="muted">Đã luyện @available.Count(d => d.CompletedCount > 0)/@available.Count bài</p>
+
+@foreach (var kind in order)
+{
+    <h2 class="group-title">@kind.Vi()</h2>
+    @foreach (var drill in Model.Where(d => d.Kind == kind))
+    {
+        <section class="panel today">
+            <div class="drill-info">
+                <h3>@drill.Title</h3>
+                <p class="muted">@drill.FocusVi</p>
+                <p class="@(drill.CompletedCount > 0 ? "done" : "muted")">@drill.Sentences.Count câu. @drill.Progress()</p>
+            </div>
+            <div class="drill-links">
+                @if (kind == DrillKind.Custom)
+                {
+                    <a class="btn btn-outline-primary btn-sm" asp-action="Mine">Thêm, xóa câu</a>
+                }
+                @if (kind == DrillKind.Passage)
+                {
+                    <a class="btn btn-primary btn-sm" asp-action="Passage" asp-route-id="@drill.Id" aria-label="Học thuộc: @drill.Title">Học thuộc</a>
+                }
+                @if (drill.Sentences.Count > 0)
+                {
+                    <a class="btn btn-sm @(kind == DrillKind.Passage ? "btn-outline-primary" : "btn-primary")" asp-action="Practice" asp-route-id="@drill.Id" aria-label="Đọc to: @drill.Title">Đọc to</a>
+                    <a class="btn btn-outline-primary btn-sm" asp-action="Reflex" asp-route-id="@drill.Id" aria-label="Phản xạ: @drill.Title">Phản xạ</a>
+                }
+            </div>
+        </section>
+    }
+}
+<p>Muốn luyện theo từ mới? Mở <a asp-controller="WordPart" asp-action="Index">Gốc từ</a> và chọn "Luyện đọc to".</p>

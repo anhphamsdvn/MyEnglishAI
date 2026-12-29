@@ -24,6 +24,8 @@
             <a class="@Active("Alphabet")" asp-controller="Alphabet" asp-action="Index">Bảng chữ cái</a>
             <a class="@Active("Spelling")" asp-controller="Spelling" asp-action="Index">Đánh vần</a>
             <a class="@Active("WordFamily")" asp-controller="WordFamily" asp-action="Index">Nhóm từ</a>
+            <a class="@Active("WordPart")" asp-controller="WordPart" asp-action="Index">Gốc từ</a>
+            <a class="@Active("CrazyEnglish")" asp-controller="CrazyEnglish" asp-action="Index">Crazy English</a>
             <a class="@Active("Quiz")" asp-controller="Quiz" asp-action="Index">Kiểm tra</a>
             @if (Coach.IsEnabled)
             {
@@ -44,5 +46,6 @@
         </main>
     </div>
     <script src="~/site.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

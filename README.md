@@ -20,11 +20,13 @@ Mở http://localhost:5076. Nhấn `Ctrl+C` để dừng. Script dùng .NET 10 S
 | Bảng chữ cái | Tên và âm của 26 chữ cái, công cụ đánh vần tên/email từng chữ | Không |
 | Đánh vần | 36 quy tắc ghép âm, tách từ thành từng âm, bài nghe và viết | Không |
 | Nhóm từ | 16 họ từ, từ đồng nghĩa/trái nghĩa, thêm từ vào ôn tập | Không |
+| Gốc từ | 15 tiền tố, gốc từ và hậu tố (inter-, port, -ship...), suy ra nghĩa của nhiều từ | Không |
+| Crazy English | 25 bài đọc to theo 4 vòng (chậm, tự nhiên, nhanh, một hơi), 10 đoạn văn học thuộc, phản xạ Việt - Anh, câu tự thêm, ghi âm nghe lại, tiến độ từng bài | Không |
 | Kiểm tra | Chọn nghĩa, chọn từ, gõ từ | Không |
 | Hội thoại AI | 9 tình huống nhập vai, góp ý từng câu | Có, mặc định tắt |
 | Luyện viết AI | Chấm điểm, sửa lỗi, giải thích bằng tiếng Việt | Có, mặc định tắt |
 
-Phát âm dùng giọng đọc `en-US` của trình duyệt. Microsoft Edge thường có giọng tự nhiên nhất.
+Phát âm dùng giọng đọc `en-US` của trình duyệt. Microsoft Edge thường có giọng tự nhiên nhất. Bản ghi âm ở trang Crazy English chỉ nằm trong trình duyệt, không được lưu hay gửi đi.
 
 ## Thêm từ vựng
 

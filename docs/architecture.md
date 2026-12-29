@@ -25,13 +25,15 @@ Web (ASP.NET Core MVC) ──> Application ──> Domain
 | `AlphabetLetters` | 26 chữ cái: tên chữ, các âm và từ mẫu (JSON) |
 | `SpellingPatterns` | Quy tắc đánh vần; mỗi từ lưu cụm chữ và âm tương ứng (JSON) |
 | `WordFamilies` | Họ từ và từ liên quan (JSON) |
+| `WordParts` | Tiền tố, gốc từ, hậu tố và các từ suy ra được (JSON) |
+| `SpeakingDrills` | Bài đọc to và đoạn văn học thuộc; từ cần nhấn nằm giữa hai dấu `*` (JSON); số lần đã luyện. Một dòng `Kind = Custom` chứa câu của người học |
 | `SeedBatches` | Các bộ từ và bài học có sẵn đã nạp, để từ đã xóa không xuất hiện lại |
 
 ## Quyết định chính
 
 - **AI mặc định tắt** (`Claude:Enabled = false`). Khi tắt, giao diện ẩn các chức năng AI và `ClaudeEnglishCoach` từ chối trước khi tạo kết nối.
 - **Bộ từ có sẵn** là file JSON nhúng trong Infrastructure, mỗi file nạp vào database một lần. Muốn thêm bộ mới, tạo file mới và khai báo trong `DatabaseInitializer`; đừng sửa file đã phát hành.
-- **Bài phát âm** (`pronunciation.json`) chỉ đọc. Thêm một từ trong nhóm từ sẽ sao chép nó sang `VocabularyItems` qua `VocabularyService`, nên nó được ôn tập như từ tự nhập.
+- **Bài phát âm** (`pronunciation.json`, `word-parts-and-drills.json`, `speaking-drills-2.json`) chỉ đọc, trừ tiến độ và các câu người học tự thêm. Thêm một từ trong nhóm từ hoặc gốc từ sẽ sao chép nó sang `VocabularyItems` qua `VocabularyService`, nên nó được ôn tập như từ tự nhập.
 - **Lặp lại ngắt quãng:** biến thể SM-2. Khoảng cách bắt đầu 1 rồi 3 ngày, sau đó nhân với hệ số dễ; tối đa 365 ngày. "Quên" đưa từ về đầu và ôn lại trong ngày.
 - **MVC, không dùng Blazor.** Mọi POST có antiforgery token và chuyển hướng sau khi lưu. Lỗi nhập liệu do `UserErrorFilter` hiển thị.
 - **Session** (trong bộ nhớ) chỉ giữ bài kiểm tra đang làm và thứ tự các từ vừa quên; kết quả học luôn ghi vào database.

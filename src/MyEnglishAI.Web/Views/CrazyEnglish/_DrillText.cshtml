@@ -1,0 +1,8 @@
+@model MyEnglishAI.Application.Pronunciation.DrillLine
+@foreach (var (text, stressed) in Model.Pieces)
+{
+    if (stressed)
+    {<strong>@text</strong>}
+    else
+    {<span>@text</span>}
+}

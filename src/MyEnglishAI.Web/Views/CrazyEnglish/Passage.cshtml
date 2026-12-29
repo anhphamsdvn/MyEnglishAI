@@ -1,0 +1,39 @@
+@model MyEnglishAI.Application.Pronunciation.DrillSession
+@{ ViewData["Title"] = "Học thuộc đoạn văn"; }
+<h1>@Model.Title</h1>
+<p class="muted">@Model.FocusVi</p>
+<section class="panel" id="passage">
+    <p>Đọc to cả đoạn vài lần, rồi ẩn dần các từ cho đến khi nói được cả đoạn mà chỉ nhìn tiếng Việt.</p>
+    <div class="levels" role="group" aria-label="Mức ẩn chữ">
+        <button type="button" class="btn btn-outline-primary active" data-level="full" aria-pressed="true">1. Hiện đủ</button>
+        <button type="button" class="btn btn-outline-primary" data-level="key" aria-pressed="false">2. Ẩn từ nhấn</button>
+        <button type="button" class="btn btn-outline-primary" data-level="first" aria-pressed="false">3. Chỉ chữ cái đầu</button>
+        <button type="button" class="btn btn-outline-primary" data-level="none" aria-pressed="false">4. Ẩn hết</button>
+    </div>
+    <ol class="passage">
+        @foreach (var line in Model.Lines)
+        {
+            <li data-text="@line.English">
+                <span class="passage-text" lang="en"><partial name="_DrillText" model="line" /></span>
+                <button type="button" class="btn btn-link btn-sm" data-peek hidden>Xem câu</button>
+                <div class="muted">@line.Vietnamese</div>
+            </li>
+        }
+    </ol>
+    <div class="drill">
+        <p class="drill-status" role="status"></p>
+        <div class="drill-actions">
+            <button type="button" class="btn btn-primary" data-play="0.95">Nghe cả đoạn</button>
+            <button type="button" class="btn btn-outline-primary" data-play="0.65">Nghe chậm</button>
+            <button type="button" class="btn btn-outline-secondary" data-stop>Dừng đọc</button>
+        </div>
+        <partial name="_Recorder" />
+        <partial name="_Complete" />
+    </div>
+</section>
+<p><a asp-action="Practice" asp-route-id="@Model.DrillId">Luyện từng câu của đoạn này</a></p>
+<a asp-action="Index">Chọn bài khác</a>
+@section Scripts {
+    <script src="~/recorder.js"></script>
+    <script src="~/passage.js"></script>
+}

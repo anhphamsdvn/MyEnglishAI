@@ -14,6 +14,8 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
     public DbSet<AlphabetLetter> AlphabetLetters => Set<AlphabetLetter>();
     public DbSet<SpellingPattern> SpellingPatterns => Set<SpellingPattern>();
     public DbSet<WordFamily> WordFamilies => Set<WordFamily>();
+    public DbSet<WordPart> WordParts => Set<WordPart>();
+    public DbSet<SpeakingDrill> SpeakingDrills => Set<SpeakingDrill>();
     public DbSet<SeedBatch> SeedBatches => Set<SeedBatch>();
 
     protected override void OnModelCreating(ModelBuilder model)
@@ -54,5 +56,15 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
             });
             e.OwnsMany(f => f.Related, x => x.ToJson());
         });
+        model.Entity<WordPart>(e =>
+        {
+            e.HasIndex(p => p.Part).IsUnique();
+            e.OwnsMany(p => p.Words, x =>
+            {
+                x.ToJson();
+                x.OwnsOne(m => m.Example);
+            });
+        });
+        model.Entity<SpeakingDrill>().OwnsMany(d => d.Sentences, x => x.ToJson());
     }
 }

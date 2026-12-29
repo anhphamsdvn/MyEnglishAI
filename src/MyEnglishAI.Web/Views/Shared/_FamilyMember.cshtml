@@ -1,0 +1,25 @@
+@model FamilyMemberModel
+@{ var member = Model.Member; }
+<div class="member">
+    <div>
+        <strong lang="en">@member.Word</strong> <partial name="_Speak" model="new SpeakModel(member.Word, true)" />
+        <span class="ipa">@member.Ipa <em>@member.PartOfSpeech</em></span>
+        <span class="muted">(@member.PronunciationHintVi)</span>
+        <div>@member.MeaningVi</div>
+        <div><span lang="en">@member.Example.English</span> <partial name="_Speak" model="new SpeakModel(member.Example.English)" /></div>
+        <div class="muted">@member.Example.Vietnamese</div>
+    </div>
+    @if (Model.Known)
+    {
+        <span class="muted">Đã có trong từ vựng</span>
+    }
+    else
+    {
+        <form asp-action="Add" method="post">
+            <input type="hidden" name="id" value="@Model.GroupId" />
+            <input type="hidden" name="word" value="@member.Word" />
+            <input type="hidden" name="search" value="@Model.Search" />
+            <button class="btn btn-outline-primary btn-sm" aria-label="Thêm @member.Word vào ôn tập">Thêm vào ôn tập</button>
+        </form>
+    }
+</div>

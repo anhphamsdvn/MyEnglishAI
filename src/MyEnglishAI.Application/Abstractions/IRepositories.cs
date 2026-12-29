@@ -46,7 +46,7 @@ public interface IConversationRepository
     Task AddTurnAsync(ConversationMessage learner, ConversationMessage coach, StudyLog log, CancellationToken ct = default);
 }
 
-/// <summary>Built-in pronunciation lessons. They are read-only for the learner.</summary>
+/// <summary>Built-in pronunciation lessons, plus drill progress and the learner's own drill sentences.</summary>
 public interface IPronunciationRepository
 {
     Task<IReadOnlyList<AlphabetLetter>> GetLettersAsync(CancellationToken ct = default);
@@ -54,4 +54,14 @@ public interface IPronunciationRepository
     Task<SpellingPattern?> GetPatternAsync(int id, CancellationToken ct = default);
     Task<IReadOnlyList<WordFamily>> GetFamiliesAsync(CancellationToken ct = default);
     Task<WordFamily?> GetFamilyAsync(int id, CancellationToken ct = default);
+    Task<IReadOnlyList<WordPart>> GetWordPartsAsync(CancellationToken ct = default);
+    Task<WordPart?> GetWordPartAsync(int id, CancellationToken ct = default);
+    Task<IReadOnlyList<SpeakingDrill>> GetDrillsAsync(CancellationToken ct = default);
+    Task<SpeakingDrill?> GetDrillAsync(int id, CancellationToken ct = default);
+
+    /// <summary>Counts a finished drill and logs it atomically. False if the drill does not exist.</summary>
+    Task<bool> CompleteDrillAsync(int id, StudyLog log, CancellationToken ct = default);
+
+    /// <summary>Replaces the sentences of a drill.</summary>
+    Task SaveSentencesAsync(int drillId, IReadOnlyList<DrillSentence> sentences, CancellationToken ct = default);
 }

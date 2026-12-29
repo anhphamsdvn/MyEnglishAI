@@ -1,0 +1,46 @@
+@model OwnSentencesViewModel
+@using MyEnglishAI.Application.Pronunciation
+@{ ViewData["Title"] = "Câu của tôi"; }
+<h1>Câu của tôi</h1>
+@if (Model.Error is not null)
+{
+    <div class="alert alert-danger" role="alert">@Model.Error</div>
+}
+<section class="panel">
+    <h2>Thêm câu</h2>
+    <form class="form-row" asp-action="AddMine" method="post">
+        <div class="grow">
+            <label for="english">Câu tiếng Anh</label>
+            <input id="english" name="english" class="form-control" lang="en" required maxlength="@DrillService.MaxSentenceLength" value="@Model.English" placeholder="ví dụ: The *server* needs a *restart*." />
+        </div>
+        <div class="grow">
+            <label for="vietnamese">Nghĩa tiếng Việt</label>
+            <input id="vietnamese" name="vietnamese" class="form-control" required maxlength="@DrillService.MaxSentenceLength" value="@Model.Vietnamese" />
+        </div>
+        <button class="btn btn-primary">Thêm câu</button>
+    </form>
+    <p class="muted">Đặt từ cần nhấn giữa hai dấu *. Có thể bỏ qua nếu bạn chưa chắc.</p>
+</section>
+<p class="muted">@Model.Drill.Sentences.Count câu. @Model.Drill.Progress()</p>
+@foreach (var sentence in Model.Drill.Sentences)
+{
+    var line = DrillLine.From(sentence);
+    <section class="panel today own-sentence">
+        <div>
+            <span lang="en"><partial name="_DrillText" model="line" /></span> <partial name="_Speak" model="new SpeakModel(line.English, true)" />
+            <div class="muted">@sentence.Vietnamese</div>
+        </div>
+        <form asp-action="DeleteMine" method="post" data-confirm="Xóa câu này?">
+            <input type="hidden" name="marked" value="@sentence.Marked" />
+            <button class="btn btn-outline-danger btn-sm" aria-label="Xóa: @line.English">Xóa</button>
+        </form>
+    </section>
+}
+@if (Model.Drill.Sentences.Count > 0)
+{
+    <p>
+        <a class="btn btn-primary" asp-action="Practice" asp-route-id="@Model.Drill.Id">Đọc to</a>
+        <a class="btn btn-outline-primary" asp-action="Reflex" asp-route-id="@Model.Drill.Id">Phản xạ</a>
+    </p>
+}
+<a asp-action="Index">Về Crazy English</a>

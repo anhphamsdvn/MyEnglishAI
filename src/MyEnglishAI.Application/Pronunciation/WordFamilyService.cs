@@ -39,16 +39,7 @@ public class WordFamilyService(
         var member = family?.Members.Find(m => m.Word == word)
             ?? throw new InputValidationException("Không tìm thấy từ này trong nhóm từ.");
 
-        await vocabulary.AddAsync(new VocabularyDraft
-        {
-            Word = member.Word,
-            PartOfSpeech = member.PartOfSpeech,
-            Ipa = member.Ipa,
-            MeaningVi = member.MeaningVi,
-            PronunciationHintVi = member.PronunciationHintVi,
-            Topic = family.Topic,
-            Examples = [member.Example],
-        }, ct);
+        await vocabulary.AddAsync(member.ToDraft(family.Topic), ct);
         return member.Word;
     }
 

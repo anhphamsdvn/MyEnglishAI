@@ -22,6 +22,12 @@ public record SpellingExerciseViewModel(SpellingExercise Exercise, int? Only, st
 
 public record WordFamilyViewModel(WordFamilyList List, string? Search);
 
+public record WordPartViewModel(WordPartList List, string? Search);
+
+/// <summary>A word with an "add to reviews" button, posted to the current controller's Add action.</summary>
+/// <param name="GroupId">The word family or word part that lists the word.</param>
+public record FamilyMemberModel(int GroupId, FamilyMember Member, bool Known, string? Search);
+
 /// <summary>One word on the add form. Validation happens in the Application layer.</summary>
 public class WordForm
 {
@@ -95,3 +101,6 @@ public record ConversationViewModel(ConversationSession Session, string? Text = 
 
 public record WritingViewModel(
     IReadOnlyList<WritingSubmission> Recent, WritingSubmission? Current = null, string? Text = null, string? Error = null);
+
+/// <summary>The learner's own drill sentences, with the typed text when adding one failed.</summary>
+public record OwnSentencesViewModel(SpeakingDrill Drill, string? English, string? Vietnamese, string? Error);

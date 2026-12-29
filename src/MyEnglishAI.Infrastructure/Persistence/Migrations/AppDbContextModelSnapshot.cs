@@ -131,6 +131,37 @@ namespace MyEnglishAI.Infrastructure.Persistence.Migrations
                     b.ToTable("ReviewCards");
                 });
 
+            modelBuilder.Entity("MyEnglishAI.Domain.SpeakingDrill", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("CompletedCount")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("FocusVi")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("GuideVi")
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("Kind")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateOnly?>("LastCompletedOn")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("SpeakingDrills");
+                });
+
             modelBuilder.Entity("MyEnglishAI.Domain.SpellingPattern", b =>
                 {
                     b.Property<int>("Id")
@@ -269,6 +300,38 @@ namespace MyEnglishAI.Infrastructure.Persistence.Migrations
                     b.ToTable("WordFamilies");
                 });
 
+            modelBuilder.Entity("MyEnglishAI.Domain.WordPart", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("Kind")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("MeaningVi")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("NoteVi")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Part")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("Topic")
+                        .HasColumnType("INTEGER");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Part")
+                        .IsUnique();
+
+                    b.ToTable("WordParts");
+                });
+
             modelBuilder.Entity("MyEnglishAI.Domain.WritingSubmission", b =>
                 {
                     b.Property<int>("Id")
@@ -366,6 +429,36 @@ namespace MyEnglishAI.Infrastructure.Persistence.Migrations
                         .IsRequired();
                 });
 
+            modelBuilder.Entity("MyEnglishAI.Domain.SpeakingDrill", b =>
+                {
+                    b.OwnsMany("MyEnglishAI.Domain.DrillSentence", "Sentences", b1 =>
+                        {
+                            b1.Property<int>("SpeakingDrillId");
+
+                            b1.Property<int>("__synthesizedOrdinal")
+                                .ValueGeneratedOnAddOrUpdate();
+
+                            b1.Property<string>("Marked")
+                                .IsRequired();
+
+                            b1.Property<string>("Vietnamese")
+                                .IsRequired();
+
+                            b1.HasKey("SpeakingDrillId", "__synthesizedOrdinal");
+
+                            b1.ToTable("SpeakingDrills");
+
+                            b1
+                                .ToJson("Sentences")
+                                .HasColumnType("TEXT");
+
+                            b1.WithOwner()
+                                .HasForeignKey("SpeakingDrillId");
+                        });
+
+                    b.Navigation("Sentences");
+                });
+
             modelBuilder.Entity("MyEnglishAI.Domain.SpellingPattern", b =>
                 {
                     b.OwnsMany("MyEnglishAI.Domain.SpellingWord", "Words", b1 =>
@@ -439,12 +532,45 @@ namespace MyEnglishAI.Infrastructure.Persistence.Migrations
 
             modelBuilder.Entity("MyEnglishAI.Domain.WordFamily", b =>
                 {
+                    b.OwnsMany("MyEnglishAI.Domain.RelatedWord", "Related", b1 =>
+                        {
+                            b1.Property<int>("WordFamilyId");
+
+                            b1.Property<int>("__synthesizedOrdinal")
+                                .ValueGeneratedOnAddOrUpdate();
+
+                            b1.Property<string>("Ipa")
+                                .IsRequired();
+
+                            b1.Property<string>("MeaningVi")
+                                .IsRequired();
+
+                            b1.Property<string>("RelationVi")
+                                .IsRequired();
+
+                            b1.Property<string>("Word")
+                                .IsRequired();
+
+                            b1.HasKey("WordFamilyId", "__synthesizedOrdinal");
+
+                            b1.ToTable("WordFamilies");
+
+                            b1
+                                .ToJson("Related")
+                                .HasColumnType("TEXT");
+
+                            b1.WithOwner()
+                                .HasForeignKey("WordFamilyId");
+                        });
+
                     b.OwnsMany("MyEnglishAI.Domain.FamilyMember", "Members", b1 =>
                         {
                             b1.Property<int>("WordFamilyId");
 
                             b1.Property<int>("__synthesizedOrdinal")
                                 .ValueGeneratedOnAddOrUpdate();
+
+                            b1.Property<string>("Breakdown");
 
                             b1.Property<string>("Ipa")
                                 .IsRequired();
@@ -496,12 +622,21 @@ namespace MyEnglishAI.Infrastructure.Persistence.Migrations
                                 .IsRequired();
                         });
 
-                    b.OwnsMany("MyEnglishAI.Domain.RelatedWord", "Related", b1 =>
+                    b.Navigation("Members");
+
+                    b.Navigation("Related");
+                });
+
+            modelBuilder.Entity("MyEnglishAI.Domain.WordPart", b =>
+                {
+                    b.OwnsMany("MyEnglishAI.Domain.FamilyMember", "Words", b1 =>
                         {
-                            b1.Property<int>("WordFamilyId");
+                            b1.Property<int>("WordPartId");
 
                             b1.Property<int>("__synthesizedOrdinal")
                                 .ValueGeneratedOnAddOrUpdate();
+
+                            b1.Property<string>("Breakdown");
 
                             b1.Property<string>("Ipa")
                                 .IsRequired();
@@ -509,27 +644,51 @@ namespace MyEnglishAI.Infrastructure.Persistence.Migrations
                             b1.Property<string>("MeaningVi")
                                 .IsRequired();
 
-                            b1.Property<string>("RelationVi")
+                            b1.Property<string>("PartOfSpeech")
+                                .IsRequired();
+
+                            b1.Property<string>("PronunciationHintVi")
                                 .IsRequired();
 
                             b1.Property<string>("Word")
                                 .IsRequired();
 
-                            b1.HasKey("WordFamilyId", "__synthesizedOrdinal");
+                            b1.HasKey("WordPartId", "__synthesizedOrdinal");
 
-                            b1.ToTable("WordFamilies");
+                            b1.ToTable("WordParts");
 
                             b1
-                                .ToJson("Related")
+                                .ToJson("Words")
                                 .HasColumnType("TEXT");
 
                             b1.WithOwner()
-                                .HasForeignKey("WordFamilyId");
+                                .HasForeignKey("WordPartId");
+
+                            b1.OwnsOne("MyEnglishAI.Domain.ExampleSentence", "Example", b2 =>
+                                {
+                                    b2.Property<int>("FamilyMemberWordPartId");
+
+                                    b2.Property<int>("FamilyMember__synthesizedOrdinal");
+
+                                    b2.Property<string>("English")
+                                        .IsRequired();
+
+                                    b2.Property<string>("Vietnamese")
+                                        .IsRequired();
+
+                                    b2.HasKey("FamilyMemberWordPartId", "FamilyMember__synthesizedOrdinal");
+
+                                    b2.ToTable("WordParts");
+
+                                    b2.WithOwner()
+                                        .HasForeignKey("FamilyMemberWordPartId", "FamilyMember__synthesizedOrdinal");
+                                });
+
+                            b1.Navigation("Example")
+                                .IsRequired();
                         });
 
-                    b.Navigation("Members");
-
-                    b.Navigation("Related");
+                    b.Navigation("Words");
                 });
 
             modelBuilder.Entity("MyEnglishAI.Domain.WritingSubmission", b =>

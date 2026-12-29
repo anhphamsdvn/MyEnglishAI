@@ -1,0 +1,29 @@
+@model MyEnglishAI.Application.Pronunciation.DrillSession
+@{ ViewData["Title"] = "Phản xạ Việt - Anh"; }
+<h1>Phản xạ Việt - Anh</h1>
+<p class="muted">@Model.Title. Nói to câu tiếng Anh trước khi hết giờ. Câu chưa nói được sẽ quay lại ở cuối bài.</p>
+<section class="panel drill" id="reflex">
+    <p class="muted" data-position>@Model.Lines.Count câu</p>
+    <div data-cards hidden>
+        @foreach (var line in Model.Lines)
+        {
+            <div class="reflex-card" data-text="@line.English" hidden>
+                <p class="drill-text">@line.Vietnamese</p>
+                <p class="drill-text answer" lang="en" hidden><partial name="_DrillText" model="line" /></p>
+            </div>
+        }
+    </div>
+    <progress max="100" value="100" hidden aria-label="Thời gian còn lại"></progress>
+    <p class="drill-status" role="status">Sẵn sàng chưa? Nói càng to, càng nhanh càng tốt.</p>
+    <div class="drill-actions">
+        <button type="button" class="btn btn-primary btn-lg" data-start>Bắt đầu</button>
+        <button type="button" class="btn btn-primary btn-lg" data-reveal hidden>Xem đáp án</button>
+        <button type="button" class="btn btn-outline-danger btn-lg" data-again hidden>Chưa nói được</button>
+        <button type="button" class="btn btn-primary btn-lg" data-good hidden>Nói được</button>
+    </div>
+    <partial name="_Complete" />
+</section>
+<a asp-action="Index">Chọn bài khác</a>
+@section Scripts {
+    <script src="~/reflex.js"></script>
+}

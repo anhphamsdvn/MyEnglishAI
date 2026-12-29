@@ -15,6 +15,8 @@ public sealed class PronunciationTests : IAsyncLifetime
     private readonly VocabularyService _vocabulary;
     private readonly SpellingService _spelling;
     private readonly WordFamilyService _families;
+    private readonly WordPartService _parts;
+    private readonly DrillService _drills;
 
     public PronunciationTests()
     {
@@ -24,6 +26,8 @@ public sealed class PronunciationTests : IAsyncLifetime
         _vocabulary = new(words, new FakeCoach(), _clock);
         _spelling = new(_repository, _logs, _clock);
         _families = new(_repository, words, _vocabulary);
+        _parts = new(_repository, words, _vocabulary);
+        _drills = new(_repository, _logs, _clock);
     }
 
     public Task InitializeAsync() => new DatabaseInitializer(_db, _clock).InitializeAsync();
@@ -128,5 +132,132 @@ public sealed class PronunciationTests : IAsyncLifetime
         foreach (var family in list.Families)
             foreach (var member in family.Members.Where(m => !list.IsKnown(m.Word)))
                 await _families.AddToVocabularyAsync(family.Id, member.Word);
+    }
+
+    [Fact]
+    public async Task Built_in_word_parts_and_drills_are_complete_and_loaded_once()
+    {
+        await new DatabaseInitializer(_db, _clock).InitializeAsync();
+
+        var parts = (await _parts.SearchAsync(null)).Parts;
+        Assert.Equal(15, parts.Count);
+        Assert.All(parts, p => Assert.True(p.Words.Count >= 4, p.Part));
+        Assert.All(parts.SelectMany(p => p.Words), w => Assert.False(string.IsNullOrWhiteSpace(w.Breakdown), w.Word));
+
+        var drills = await _drills.GetDrillsAsync();
+        Assert.Equal(12, drills.Count(d => d.Kind == DrillKind.Sentence));
+        Assert.Equal(13, drills.Count(d => d.Kind == DrillKind.Sound));
+        Assert.Equal(10, drills.Count(d => d.Kind == DrillKind.Passage));
+        Assert.Empty(Assert.Single(drills, d => d.Kind == DrillKind.Custom).Sentences);
+        Assert.All(drills, d => Assert.Equal(d.Kind == DrillKind.Sound, d.GuideVi is not null));
+        Assert.Equal(150, drills.Where(d => d.Kind is DrillKind.Sentence or DrillKind.Sound).Sum(d => d.Sentences.Count));
+        Assert.All(drills.Where(d => d.Kind == DrillKind.Passage), d => Assert.InRange(d.Sentences.Count, 5, 7));
+        Assert.All(drills.SelectMany(d => d.Sentences), s => Assert.True(s.Marked.Count(c => c == '*') % 2 == 0, s.Marked));
+    }
+
+    [Theory]
+    [InlineData("inter")]
+    [InlineData("internship")]
+    [InlineData("phỏng vấn")]
+    public async Task Word_part_is_found_by_part_word_or_meaning(string search) =>
+        Assert.Contains((await _parts.SearchAsync(search)).Parts, p => p.Part == "inter-");
+
+    [Fact]
+    public async Task Every_word_part_word_can_be_added_once()
+    {
+        foreach (var part in (await _parts.SearchAsync(null)).Parts)
+            foreach (var word in part.Words)
+                if (!(await _parts.SearchAsync(null)).IsKnown(word.Word))
+                    await _parts.AddToVocabularyAsync(part.Id, word.Word);
+
+        var inter = (await _parts.SearchAsync("inter-")).Parts.First(p => p.Part == "inter-");
+        await Assert.ThrowsAsync<InputValidationException>(() => _parts.AddToVocabularyAsync(inter.Id, "internet"));
+        await Assert.ThrowsAsync<InputValidationException>(() => _parts.AddToVocabularyAsync(inter.Id, "banana"));
+    }
+
+    [Fact]
+    public async Task Drill_sentence_is_cut_into_stressed_pieces()
+    {
+        var line = (await _drills.GetSentencesAsync((await _drills.GetDrillsAsync())[0].Id)).Lines[0];
+
+        Assert.Equal("Nice to meet you.", line.English);
+        Assert.Equal([("Nice", true), (" to ", false), ("meet", true), (" you.", false)], line.Pieces);
+    }
+
+    [Fact]
+    public async Task Word_part_drill_reads_each_word_then_its_example()
+    {
+        var part = (await _parts.SearchAsync("inter-")).Parts.First(p => p.Part == "inter-");
+        var session = await _drills.GetWordPartAsync(part.Id);
+
+        Assert.Equal(part.Words.Count * 2, session.Lines.Count);
+        Assert.Equal(["international", part.Words[0].Example.English], session.Lines.Take(2).Select(l => l.English));
+    }
+
+    [Fact]
+    public async Task Finished_drill_is_logged_and_unknown_drills_are_rejected()
+    {
+        var drill = (await _drills.GetDrillsAsync())[0];
+        await _drills.CompleteAsync(drill.Id);
+        await _drills.CompleteAsync(drill.Id);
+        await _drills.CompleteAsync(null);
+
+        var logs = await _logs.GetSinceAsync(_clock.Today());
+        Assert.Equal(3, logs.Count);
+        Assert.All(logs, l => Assert.Equal(StudyActivity.Speaking, l.Activity));
+        var drills = await _drills.GetDrillsAsync();
+        Assert.Equal((2, _clock.Today()), (drills[0].CompletedCount, drills[0].LastCompletedOn));
+        Assert.All(drills.Skip(1), d => Assert.Equal(0, d.CompletedCount));
+
+        await Assert.ThrowsAsync<InputValidationException>(() => _drills.CompleteAsync(9999));
+        await Assert.ThrowsAsync<InputValidationException>(() => _drills.GetSentencesAsync(9999));
+        await Assert.ThrowsAsync<InputValidationException>(() => _drills.GetWordPartAsync(9999));
+    }
+
+    [Fact]
+    public async Task Reflex_shuffles_one_drill_or_mixes_all_but_passages()
+    {
+        var drills = await _drills.GetDrillsAsync();
+        var one = await _drills.GetReflexAsync(drills[0].Id);
+        Assert.Equal(
+            (await _drills.GetSentencesAsync(drills[0].Id)).Lines.Select(l => l.English).Order(),
+            one.Lines.Select(l => l.English).Order());
+
+        var passages = drills.Where(d => d.Kind == DrillKind.Passage)
+            .SelectMany(d => d.Sentences).Select(s => s.Marked.Replace("*", "")).ToHashSet();
+        var mixed = await _drills.GetReflexAsync(null);
+        Assert.Null(mixed.DrillId);
+        Assert.Equal(DrillService.MixedReflexCount, mixed.Lines.Count);
+        Assert.DoesNotContain(mixed.Lines, l => passages.Contains(l.English));
+    }
+
+    [Fact]
+    public async Task Own_sentences_can_be_added_practised_and_deleted()
+    {
+        var id = (await _drills.GetCustomAsync()).Id;
+        await Assert.ThrowsAsync<InputValidationException>(() => _drills.GetSentencesAsync(id));
+
+        await _drills.AddCustomSentenceAsync(" The *VPN* is down. ", "VPN bị ngắt.");
+        await _drills.AddCustomSentenceAsync("Call me later.", "Gọi tôi sau nhé.");
+        await _drills.CompleteAsync(id);
+
+        Assert.Equal(["The VPN is down.", "Call me later."], (await _drills.GetSentencesAsync(id)).Lines.Select(l => l.English));
+        await _drills.DeleteCustomSentenceAsync("The *VPN* is down.");
+        var custom = await _drills.GetCustomAsync();
+        Assert.Equal("Call me later.", Assert.Single(custom.Sentences).Marked);
+        Assert.Equal(1, custom.CompletedCount);
+    }
+
+    [Theory]
+    [InlineData("", "nghĩa")]
+    [InlineData("Hello.", " ")]
+    [InlineData("*Hello.", "lẻ dấu sao")]
+    [InlineData("**", "không có chữ")]
+    [InlineData("call ME *later*.", "trùng câu đã có")]
+    public async Task Invalid_own_sentence_is_rejected(string english, string vietnamese)
+    {
+        await _drills.AddCustomSentenceAsync("Call me later.", "Gọi tôi sau nhé.");
+        await Assert.ThrowsAsync<InputValidationException>(() => _drills.AddCustomSentenceAsync(english, vietnamese));
+        Assert.Single((await _drills.GetCustomAsync()).Sentences);
     }
 }

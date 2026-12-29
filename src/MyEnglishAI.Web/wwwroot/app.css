@@ -139,3 +139,26 @@ label { font-weight: 500; margin-bottom: .25rem; }
     .letters { grid-template-columns: minmax(0, 1fr); }
     .member { flex-direction: column; gap: .4rem; }
 }
+
+.today h2 { margin-bottom: .2rem; }
+.derived { border-top: 1px solid var(--line); padding: .6rem 0; }
+.derived summary { cursor: pointer; }
+.derived .member { border-top: 0; padding: .6rem 0 0 1.1rem; }
+.drill { text-align: center; }
+.drill-text { font-size: 1.9rem; margin-bottom: .4rem; overflow-wrap: anywhere; }
+.drill-text strong { color: var(--accent-dark); }
+.rounds { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; list-style: none; padding: 0; margin: 1.5rem 0 1rem; }
+.rounds li { background: var(--page); border-radius: 6px; padding: .5rem .25rem; color: var(--muted); }
+.rounds li.active { background: var(--accent); color: #fff; font-weight: 600; }
+.drill-status { font-size: 1.15rem; font-weight: 600; min-height: 1.8rem; }
+.drill-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.drill-info { flex: 1 1 18rem; }
+.drill-info h3 { font-size: 1.05rem; margin: 0 0 .2rem; }
+.drill-info .done { color: var(--accent-dark); }
+.drill-links, .levels { display: flex; flex-wrap: wrap; gap: .5rem; }
+.levels .btn { --bs-btn-active-color: #fff; }
+.passage { margin: 1.25rem 0; padding-left: 1.4rem; }
+.passage li { margin-bottom: .8rem; }
+.passage-text { font-size: 1.2rem; overflow-wrap: anywhere; }
+.passage-text strong, .own-sentence strong { color: var(--accent-dark); }
+.answer { border-top: 1px solid var(--line); padding-top: .75rem; }

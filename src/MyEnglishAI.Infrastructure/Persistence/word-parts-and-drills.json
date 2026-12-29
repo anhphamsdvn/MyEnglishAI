@@ -1,0 +1,1257 @@
+{
+  "wordParts": [
+    {
+      "part": "inter-",
+      "kind": "Prefix",
+      "meaningVi": "giữa, lẫn nhau",
+      "noteVi": "Thấy inter- ở đầu từ, hãy nghĩ đến \"giữa hai hay nhiều bên\". Ngoại lệ: internship không chứa inter-, mà là intern (thực tập sinh) + -ship.",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "international",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˌɪntərˈnæʃənəl/",
+          "pronunciationHintVi": "in-tờ-NA-sờ-nồ",
+          "meaningVi": "quốc tế",
+          "breakdown": "inter (giữa) + nation (quốc gia) + al (tính từ)",
+          "example": {
+            "english": "We work with an international team.",
+            "vietnamese": "Chúng tôi làm việc với một đội ngũ quốc tế."
+          }
+        },
+        {
+          "word": "internet",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɪntərˌnɛt/",
+          "pronunciationHintVi": "IN-tờ-nét",
+          "meaningVi": "mạng internet",
+          "breakdown": "inter (giữa) + net (mạng)",
+          "example": {
+            "english": "The internet is down again.",
+            "vietnamese": "Mạng internet lại bị ngắt rồi."
+          }
+        },
+        {
+          "word": "interview",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɪntərˌvju/",
+          "pronunciationHintVi": "IN-tờ-viu",
+          "meaningVi": "cuộc phỏng vấn",
+          "breakdown": "inter (lẫn nhau) + view (nhìn)",
+          "example": {
+            "english": "I have a job interview tomorrow.",
+            "vietnamese": "Ngày mai tôi có buổi phỏng vấn xin việc."
+          }
+        },
+        {
+          "word": "interact",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌɪntərˈækt/",
+          "pronunciationHintVi": "in-tờ-RÁC(T)",
+          "meaningVi": "tương tác",
+          "breakdown": "inter (lẫn nhau) + act (hành động)",
+          "example": {
+            "english": "We interact with customers every day.",
+            "vietnamese": "Chúng tôi tiếp xúc với khách hàng mỗi ngày."
+          }
+        },
+        {
+          "word": "interface",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɪntərˌfeɪs/",
+          "pronunciationHintVi": "IN-tờ-phêi(x)",
+          "meaningVi": "giao diện",
+          "breakdown": "inter (giữa) + face (bề mặt)",
+          "example": {
+            "english": "The new interface is easy to use.",
+            "vietnamese": "Giao diện mới rất dễ dùng."
+          }
+        },
+        {
+          "word": "internship",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɪntɝnˌʃɪp/",
+          "pronunciationHintVi": "IN-tơn-síp",
+          "meaningVi": "kỳ thực tập",
+          "breakdown": "intern (thực tập sinh) + ship (vị trí, giai đoạn); không phải inter-",
+          "example": {
+            "english": "She got an internship at a bank.",
+            "vietnamese": "Cô ấy được nhận vào thực tập tại một ngân hàng."
+          }
+        }
+      ]
+    },
+    {
+      "part": "re-",
+      "kind": "Prefix",
+      "meaningVi": "lại, trở lại",
+      "noteVi": "Đặt re- trước nhiều động từ để tạo nghĩa \"làm lại\".",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "restart",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌriˈstɑrt/",
+          "pronunciationHintVi": "ri-XTA(R-T)",
+          "meaningVi": "khởi động lại",
+          "breakdown": "re (lại) + start (bắt đầu)",
+          "example": {
+            "english": "Please restart your computer.",
+            "vietnamese": "Vui lòng khởi động lại máy tính."
+          }
+        },
+        {
+          "word": "reset",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌriˈsɛt/",
+          "pronunciationHintVi": "ri-XÉT",
+          "meaningVi": "đặt lại",
+          "breakdown": "re (lại) + set (đặt)",
+          "example": {
+            "english": "I need to reset my password.",
+            "vietnamese": "Tôi cần đặt lại mật khẩu."
+          }
+        },
+        {
+          "word": "rebuild",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌriˈbɪld/",
+          "pronunciationHintVi": "ri-BIU(Đ)",
+          "meaningVi": "xây dựng lại",
+          "breakdown": "re (lại) + build (xây)",
+          "example": {
+            "english": "We had to rebuild the server.",
+            "vietnamese": "Chúng tôi đã phải dựng lại máy chủ."
+          }
+        },
+        {
+          "word": "reuse",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌriˈjuz/",
+          "pronunciationHintVi": "ri-IU(Z)",
+          "meaningVi": "dùng lại",
+          "breakdown": "re (lại) + use (dùng)",
+          "example": {
+            "english": "You can reuse this template.",
+            "vietnamese": "Bạn có thể dùng lại mẫu này."
+          }
+        },
+        {
+          "word": "rewrite",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌriˈraɪt/",
+          "pronunciationHintVi": "ri-RAI(T)",
+          "meaningVi": "viết lại",
+          "breakdown": "re (lại) + write (viết)",
+          "example": {
+            "english": "I rewrote the email twice.",
+            "vietnamese": "Tôi đã viết lại email hai lần."
+          }
+        }
+      ]
+    },
+    {
+      "part": "un-",
+      "kind": "Prefix",
+      "meaningVi": "không; làm ngược lại",
+      "noteVi": "Trước tính từ, un- nghĩa là \"không\". Trước động từ, nó nghĩa là làm ngược lại hành động đó.",
+      "topic": "DailyCommunication",
+      "words": [
+        {
+          "word": "unlock",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌʌnˈlɑk/",
+          "pronunciationHintVi": "ăn-LÁC",
+          "meaningVi": "mở khóa",
+          "breakdown": "un (ngược lại) + lock (khóa)",
+          "example": {
+            "english": "How do I unlock my phone?",
+            "vietnamese": "Làm sao để tôi mở khóa điện thoại?"
+          }
+        },
+        {
+          "word": "unusual",
+          "partOfSpeech": "adjective",
+          "ipa": "/ʌnˈjuʒuəl/",
+          "pronunciationHintVi": "ăn-IU-zhu-ồ",
+          "meaningVi": "bất thường",
+          "breakdown": "un (không) + usual (thông thường)",
+          "example": {
+            "english": "I heard an unusual noise.",
+            "vietnamese": "Tôi nghe thấy một tiếng động lạ."
+          }
+        },
+        {
+          "word": "unavailable",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˌʌnəˈveɪləbəl/",
+          "pronunciationHintVi": "ăn-nờ-VÊI-lờ-bồ",
+          "meaningVi": "không có sẵn, không rảnh",
+          "breakdown": "un (không) + available (có sẵn)",
+          "example": {
+            "english": "He is unavailable until Monday.",
+            "vietnamese": "Anh ấy bận đến thứ Hai."
+          }
+        },
+        {
+          "word": "unfair",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˌʌnˈfɛr/",
+          "pronunciationHintVi": "ăn-PHE(R)",
+          "meaningVi": "không công bằng",
+          "breakdown": "un (không) + fair (công bằng)",
+          "example": {
+            "english": "That rule seems unfair.",
+            "vietnamese": "Quy định đó có vẻ không công bằng."
+          }
+        },
+        {
+          "word": "uninstall",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌʌnɪnˈstɔl/",
+          "pronunciationHintVi": "ăn-in-XTO(L)",
+          "meaningVi": "gỡ cài đặt",
+          "breakdown": "un (ngược lại) + install (cài đặt)",
+          "example": {
+            "english": "Uninstall the old version first.",
+            "vietnamese": "Hãy gỡ phiên bản cũ trước."
+          }
+        }
+      ]
+    },
+    {
+      "part": "dis-",
+      "kind": "Prefix",
+      "meaningVi": "không, ngược lại",
+      "noteVi": "dis- tạo nghĩa trái ngược, giống un- nhưng đi với các từ khác. Cần nhớ theo từng từ.",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "disagree",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌdɪsəˈɡri/",
+          "pronunciationHintVi": "đi-xờ-GRI",
+          "meaningVi": "không đồng ý",
+          "breakdown": "dis (không) + agree (đồng ý)",
+          "example": {
+            "english": "I disagree with that estimate.",
+            "vietnamese": "Tôi không đồng ý với ước tính đó."
+          }
+        },
+        {
+          "word": "disable",
+          "partOfSpeech": "verb",
+          "ipa": "/dɪsˈeɪbəl/",
+          "pronunciationHintVi": "đi(x)-ÊI-bồ",
+          "meaningVi": "vô hiệu hóa",
+          "breakdown": "dis (ngược lại) + able (có khả năng)",
+          "example": {
+            "english": "Disable the account today.",
+            "vietnamese": "Hãy vô hiệu hóa tài khoản đó hôm nay."
+          }
+        },
+        {
+          "word": "disappear",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌdɪsəˈpɪr/",
+          "pronunciationHintVi": "đi-xờ-PIA(R)",
+          "meaningVi": "biến mất",
+          "breakdown": "dis (ngược lại) + appear (xuất hiện)",
+          "example": {
+            "english": "The file disappeared from the folder.",
+            "vietnamese": "Tệp đó đã biến mất khỏi thư mục."
+          }
+        },
+        {
+          "word": "disadvantage",
+          "partOfSpeech": "noun",
+          "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+          "pronunciationHintVi": "đi-xợt-VAN-tịch(j)",
+          "meaningVi": "bất lợi, nhược điểm",
+          "breakdown": "dis (ngược lại) + advantage (lợi thế)",
+          "example": {
+            "english": "The main disadvantage is the cost.",
+            "vietnamese": "Nhược điểm chính là chi phí."
+          }
+        }
+      ]
+    },
+    {
+      "part": "pre-",
+      "kind": "Prefix",
+      "meaningVi": "trước",
+      "noteVi": "pre- báo hiệu việc xảy ra trước một thời điểm hoặc một việc khác.",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "preview",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈpriˌvju/",
+          "pronunciationHintVi": "PRI-viu",
+          "meaningVi": "bản xem trước",
+          "breakdown": "pre (trước) + view (xem)",
+          "example": {
+            "english": "Check the preview before you print.",
+            "vietnamese": "Hãy xem trước rồi mới in."
+          }
+        },
+        {
+          "word": "prepaid",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˌpriˈpeɪd/",
+          "pronunciationHintVi": "pri-PÊI(Đ)",
+          "meaningVi": "trả trước",
+          "breakdown": "pre (trước) + paid (đã trả tiền)",
+          "example": {
+            "english": "I use a prepaid phone card.",
+            "vietnamese": "Tôi dùng thẻ điện thoại trả trước."
+          }
+        },
+        {
+          "word": "predict",
+          "partOfSpeech": "verb",
+          "ipa": "/prɪˈdɪkt/",
+          "pronunciationHintVi": "pri-ĐÍC(T)",
+          "meaningVi": "dự đoán",
+          "breakdown": "pre (trước) + dict (nói)",
+          "example": {
+            "english": "It is hard to predict the cost.",
+            "vietnamese": "Rất khó dự đoán chi phí."
+          }
+        },
+        {
+          "word": "prevent",
+          "partOfSpeech": "verb",
+          "ipa": "/prɪˈvɛnt/",
+          "pronunciationHintVi": "pri-VEN(T)",
+          "meaningVi": "ngăn chặn",
+          "breakdown": "pre (trước) + vent (đến)",
+          "example": {
+            "english": "Backups prevent data loss.",
+            "vietnamese": "Bản sao lưu giúp tránh mất dữ liệu."
+          }
+        }
+      ]
+    },
+    {
+      "part": "sub-",
+      "kind": "Prefix",
+      "meaningVi": "dưới, phụ",
+      "noteVi": "Nghĩa gốc là \"ở dưới\", từ đó có nghĩa \"phần nhỏ hơn\".",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "subway",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈsʌbˌweɪ/",
+          "pronunciationHintVi": "XẮP-uêi",
+          "meaningVi": "tàu điện ngầm",
+          "breakdown": "sub (dưới) + way (đường)",
+          "example": {
+            "english": "I take the subway to work.",
+            "vietnamese": "Tôi đi làm bằng tàu điện ngầm."
+          }
+        },
+        {
+          "word": "subtitle",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈsʌbˌtaɪtəl/",
+          "pronunciationHintVi": "XẮP-tai-tồ",
+          "meaningVi": "phụ đề",
+          "breakdown": "sub (dưới, phụ) + title (tiêu đề)",
+          "example": {
+            "english": "I watch movies with English subtitles.",
+            "vietnamese": "Tôi xem phim có phụ đề tiếng Anh."
+          }
+        },
+        {
+          "word": "subtotal",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈsʌbˌtoʊtəl/",
+          "pronunciationHintVi": "XẮP-tâu-tồ",
+          "meaningVi": "tổng phụ",
+          "breakdown": "sub (phụ) + total (tổng)",
+          "example": {
+            "english": "The subtotal does not include tax.",
+            "vietnamese": "Tổng phụ chưa bao gồm thuế."
+          }
+        },
+        {
+          "word": "subnet",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈsʌbˌnɛt/",
+          "pronunciationHintVi": "XẮP-nét",
+          "meaningVi": "mạng con",
+          "breakdown": "sub (phụ) + net (mạng)",
+          "example": {
+            "english": "Each office has its own subnet.",
+            "vietnamese": "Mỗi văn phòng có một mạng con riêng."
+          }
+        },
+        {
+          "word": "submit",
+          "partOfSpeech": "verb",
+          "ipa": "/səbˈmɪt/",
+          "pronunciationHintVi": "xợp-MÍT",
+          "meaningVi": "nộp, gửi",
+          "breakdown": "sub (dưới) + mit (gửi)",
+          "example": {
+            "english": "Please submit the report by noon.",
+            "vietnamese": "Vui lòng nộp báo cáo trước buổi trưa."
+          }
+        }
+      ]
+    },
+    {
+      "part": "trans-",
+      "kind": "Prefix",
+      "meaningVi": "xuyên qua, chuyển sang",
+      "noteVi": "trans- gợi ý sự di chuyển hoặc thay đổi từ trạng thái này sang trạng thái khác.",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "transfer",
+          "partOfSpeech": "verb",
+          "ipa": "/trænsˈfɝ/",
+          "pronunciationHintVi": "tran(x)-PHƠ",
+          "meaningVi": "chuyển",
+          "breakdown": "trans (chuyển sang) + fer (mang)",
+          "example": {
+            "english": "I'll transfer you to support.",
+            "vietnamese": "Tôi sẽ chuyển máy cho bạn sang bộ phận hỗ trợ."
+          }
+        },
+        {
+          "word": "translate",
+          "partOfSpeech": "verb",
+          "ipa": "/ˈtrænzˌleɪt/",
+          "pronunciationHintVi": "TRAN(Z)-lêi(t)",
+          "meaningVi": "dịch",
+          "breakdown": "trans (chuyển sang) + late (mang)",
+          "example": {
+            "english": "Can you translate this sentence?",
+            "vietnamese": "Bạn dịch câu này được không?"
+          }
+        },
+        {
+          "word": "transform",
+          "partOfSpeech": "verb",
+          "ipa": "/trænsˈfɔrm/",
+          "pronunciationHintVi": "tran(x)-PHO(R-M)",
+          "meaningVi": "biến đổi",
+          "breakdown": "trans (chuyển sang) + form (hình dạng)",
+          "example": {
+            "english": "The cloud transformed our business.",
+            "vietnamese": "Đám mây đã làm thay đổi công việc kinh doanh của chúng tôi."
+          }
+        },
+        {
+          "word": "transaction",
+          "partOfSpeech": "noun",
+          "ipa": "/trænˈzækʃən/",
+          "pronunciationHintVi": "tran-ZÁC-sần",
+          "meaningVi": "giao dịch",
+          "breakdown": "trans (xuyên qua) + action (hành động)",
+          "example": {
+            "english": "The transaction failed twice.",
+            "vietnamese": "Giao dịch đã thất bại hai lần."
+          }
+        }
+      ]
+    },
+    {
+      "part": "over-",
+      "kind": "Prefix",
+      "meaningVi": "quá mức; ở trên",
+      "noteVi": "over- thường có nghĩa \"quá nhiều\", đôi khi là \"bên trên\" hoặc \"qua\".",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "overtime",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈoʊvərˌtaɪm/",
+          "pronunciationHintVi": "ÂU-vờ-tai(m)",
+          "meaningVi": "giờ làm thêm",
+          "breakdown": "over (vượt quá) + time (thời gian)",
+          "example": {
+            "english": "We worked overtime last week.",
+            "vietnamese": "Tuần trước chúng tôi đã làm thêm giờ."
+          }
+        },
+        {
+          "word": "overload",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌoʊvərˈloʊd/",
+          "pronunciationHintVi": "âu-vờ-LÂU(Đ)",
+          "meaningVi": "làm quá tải",
+          "breakdown": "over (quá mức) + load (tải)",
+          "example": {
+            "english": "Too many users overloaded the system.",
+            "vietnamese": "Quá nhiều người dùng đã làm hệ thống quá tải."
+          }
+        },
+        {
+          "word": "overview",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈoʊvərˌvju/",
+          "pronunciationHintVi": "ÂU-vờ-viu",
+          "meaningVi": "cái nhìn tổng quan",
+          "breakdown": "over (ở trên) + view (nhìn)",
+          "example": {
+            "english": "Let me give you a quick overview.",
+            "vietnamese": "Để tôi trình bày tổng quan nhanh."
+          }
+        },
+        {
+          "word": "overcome",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌoʊvərˈkʌm/",
+          "pronunciationHintVi": "âu-vờ-CĂM",
+          "meaningVi": "vượt qua",
+          "breakdown": "over (qua) + come (đến)",
+          "example": {
+            "english": "How did you overcome that problem?",
+            "vietnamese": "Bạn đã vượt qua vấn đề đó như thế nào?"
+          }
+        },
+        {
+          "word": "overnight",
+          "partOfSpeech": "adverb",
+          "ipa": "/ˌoʊvərˈnaɪt/",
+          "pronunciationHintVi": "âu-vờ-NAI(T)",
+          "meaningVi": "qua đêm",
+          "breakdown": "over (qua) + night (đêm)",
+          "example": {
+            "english": "The backup runs overnight.",
+            "vietnamese": "Việc sao lưu chạy qua đêm."
+          }
+        }
+      ]
+    },
+    {
+      "part": "auto-",
+      "kind": "Prefix",
+      "meaningVi": "tự, tự động",
+      "noteVi": "auto- nghĩa gốc là \"tự mình\".",
+      "topic": "ItManagerInterview",
+      "words": [
+        {
+          "word": "automatic",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˌɔtəˈmætɪk/",
+          "pronunciationHintVi": "o-tờ-MA-tịc",
+          "meaningVi": "tự động",
+          "breakdown": "auto (tự) + matic (chuyển động)",
+          "example": {
+            "english": "Automatic updates are turned on.",
+            "vietnamese": "Tính năng cập nhật tự động đang bật."
+          }
+        },
+        {
+          "word": "automate",
+          "partOfSpeech": "verb",
+          "ipa": "/ˈɔtəˌmeɪt/",
+          "pronunciationHintVi": "O-tờ-mêi(t)",
+          "meaningVi": "tự động hóa",
+          "breakdown": "từ automatic (tự động), đổi đuôi thành -ate (động từ)",
+          "example": {
+            "english": "I automated the monthly report.",
+            "vietnamese": "Tôi đã tự động hóa báo cáo hằng tháng."
+          }
+        },
+        {
+          "word": "autosave",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɔtoʊˌseɪv/",
+          "pronunciationHintVi": "O-tâu-xêi(v)",
+          "meaningVi": "tính năng tự động lưu",
+          "breakdown": "auto (tự động) + save (lưu)",
+          "example": {
+            "english": "Autosave protected my work.",
+            "vietnamese": "Tính năng tự động lưu đã giữ được bài làm của tôi."
+          }
+        },
+        {
+          "word": "autopilot",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɔtoʊˌpaɪlət/",
+          "pronunciationHintVi": "O-tâu-pai-lợt",
+          "meaningVi": "chế độ lái tự động",
+          "breakdown": "auto (tự động) + pilot (phi công)",
+          "example": {
+            "english": "The plane is on autopilot.",
+            "vietnamese": "Máy bay đang ở chế độ lái tự động."
+          }
+        }
+      ]
+    },
+    {
+      "part": "port",
+      "kind": "Root",
+      "meaningVi": "mang, chuyển",
+      "noteVi": "Gốc port nghĩa là \"mang\". Tiền tố phía trước cho biết mang đi hướng nào.",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "import",
+          "partOfSpeech": "verb",
+          "ipa": "/ɪmˈpɔrt/",
+          "pronunciationHintVi": "im-PO(R-T)",
+          "meaningVi": "nhập khẩu; nhập dữ liệu",
+          "breakdown": "im (vào) + port (mang)",
+          "example": {
+            "english": "Import the contacts from this file.",
+            "vietnamese": "Hãy nhập danh bạ từ tệp này."
+          }
+        },
+        {
+          "word": "export",
+          "partOfSpeech": "verb",
+          "ipa": "/ɪkˈspɔrt/",
+          "pronunciationHintVi": "ịch-XPO(R-T)",
+          "meaningVi": "xuất khẩu; xuất dữ liệu",
+          "breakdown": "ex (ra) + port (mang)",
+          "example": {
+            "english": "You can export the report to Excel.",
+            "vietnamese": "Bạn có thể xuất báo cáo ra Excel."
+          }
+        },
+        {
+          "word": "portable",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈpɔrtəbəl/",
+          "pronunciationHintVi": "PO(R)-tờ-bồ",
+          "meaningVi": "dễ mang theo",
+          "breakdown": "port (mang) + able (có thể)",
+          "example": {
+            "english": "I carry a portable charger.",
+            "vietnamese": "Tôi mang theo sạc dự phòng."
+          }
+        },
+        {
+          "word": "support",
+          "partOfSpeech": "verb",
+          "ipa": "/səˈpɔrt/",
+          "pronunciationHintVi": "xờ-PO(R-T)",
+          "meaningVi": "hỗ trợ",
+          "breakdown": "sup (từ sub, dưới) + port (mang, đỡ)",
+          "example": {
+            "english": "We support two hundred users.",
+            "vietnamese": "Chúng tôi hỗ trợ hai trăm người dùng."
+          }
+        },
+        {
+          "word": "transport",
+          "partOfSpeech": "verb",
+          "ipa": "/trænˈspɔrt/",
+          "pronunciationHintVi": "tran-XPO(R-T)",
+          "meaningVi": "vận chuyển",
+          "breakdown": "trans (xuyên qua) + port (mang)",
+          "example": {
+            "english": "Trucks transport the equipment.",
+            "vietnamese": "Xe tải vận chuyển thiết bị."
+          }
+        }
+      ]
+    },
+    {
+      "part": "spect",
+      "kind": "Root",
+      "meaningVi": "nhìn",
+      "noteVi": "Gốc spect nghĩa là \"nhìn\". Khi đứng sau ex-, chữ s bị lược: expect.",
+      "topic": "ItManagerInterview",
+      "words": [
+        {
+          "word": "inspect",
+          "partOfSpeech": "verb",
+          "ipa": "/ɪnˈspɛkt/",
+          "pronunciationHintVi": "in-XPÉC(T)",
+          "meaningVi": "kiểm tra kỹ",
+          "breakdown": "in (vào trong) + spect (nhìn)",
+          "example": {
+            "english": "They inspect the data center every year.",
+            "vietnamese": "Họ kiểm tra trung tâm dữ liệu mỗi năm."
+          }
+        },
+        {
+          "word": "respect",
+          "partOfSpeech": "verb",
+          "ipa": "/rɪˈspɛkt/",
+          "pronunciationHintVi": "ri-XPÉC(T)",
+          "meaningVi": "tôn trọng",
+          "breakdown": "re (lại) + spect (nhìn)",
+          "example": {
+            "english": "I respect different opinions.",
+            "vietnamese": "Tôi tôn trọng những ý kiến khác nhau."
+          }
+        },
+        {
+          "word": "expect",
+          "partOfSpeech": "verb",
+          "ipa": "/ɪkˈspɛkt/",
+          "pronunciationHintVi": "ịch-XPÉC(T)",
+          "meaningVi": "mong đợi, dự kiến",
+          "breakdown": "ex (ra) + spect (nhìn)",
+          "example": {
+            "english": "We expect results next month.",
+            "vietnamese": "Chúng tôi dự kiến có kết quả vào tháng sau."
+          }
+        },
+        {
+          "word": "perspective",
+          "partOfSpeech": "noun",
+          "ipa": "/pərˈspɛktɪv/",
+          "pronunciationHintVi": "pờ-XPÉC-tịv",
+          "meaningVi": "góc nhìn",
+          "breakdown": "per (xuyên qua) + spect (nhìn) + ive",
+          "example": {
+            "english": "That is a helpful perspective.",
+            "vietnamese": "Đó là một góc nhìn hữu ích."
+          }
+        }
+      ]
+    },
+    {
+      "part": "struct",
+      "kind": "Root",
+      "meaningVi": "xây dựng",
+      "noteVi": "Gốc struct nghĩa là \"xây, sắp đặt\".",
+      "topic": "ItManagerInterview",
+      "words": [
+        {
+          "word": "structure",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈstrʌktʃər/",
+          "pronunciationHintVi": "XTRẮC-chờ",
+          "meaningVi": "cấu trúc, cơ cấu",
+          "breakdown": "struct (xây) + ure (danh từ)",
+          "example": {
+            "english": "The team structure is simple.",
+            "vietnamese": "Cơ cấu của đội khá đơn giản."
+          }
+        },
+        {
+          "word": "construct",
+          "partOfSpeech": "verb",
+          "ipa": "/kənˈstrʌkt/",
+          "pronunciationHintVi": "cần-XTRẮC(T)",
+          "meaningVi": "xây dựng",
+          "breakdown": "con (cùng nhau) + struct (xây)",
+          "example": {
+            "english": "They are constructing a new office.",
+            "vietnamese": "Họ đang xây một văn phòng mới."
+          }
+        },
+        {
+          "word": "instruct",
+          "partOfSpeech": "verb",
+          "ipa": "/ɪnˈstrʌkt/",
+          "pronunciationHintVi": "in-XTRẮC(T)",
+          "meaningVi": "hướng dẫn, chỉ thị",
+          "breakdown": "in (vào) + struct (xây)",
+          "example": {
+            "english": "I instructed the team to stop the update.",
+            "vietnamese": "Tôi đã yêu cầu đội dừng việc cập nhật."
+          }
+        },
+        {
+          "word": "restructure",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌriˈstrʌktʃər/",
+          "pronunciationHintVi": "ri-XTRẮC-chờ",
+          "meaningVi": "tái cơ cấu",
+          "breakdown": "re (lại) + structure (cơ cấu)",
+          "example": {
+            "english": "We restructured the IT department.",
+            "vietnamese": "Chúng tôi đã tái cơ cấu phòng IT."
+          }
+        }
+      ]
+    },
+    {
+      "part": "-ship",
+      "kind": "Suffix",
+      "meaningVi": "vị trí, mối quan hệ",
+      "noteVi": "Thêm -ship sau danh từ chỉ người để nói về vai trò, giai đoạn hoặc mối quan hệ.",
+      "topic": "ItManagerInterview",
+      "words": [
+        {
+          "word": "internship",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɪntɝnˌʃɪp/",
+          "pronunciationHintVi": "IN-tơn-síp",
+          "meaningVi": "kỳ thực tập",
+          "breakdown": "intern (thực tập sinh) + ship (vị trí, giai đoạn)",
+          "example": {
+            "english": "My internship lasted six months.",
+            "vietnamese": "Kỳ thực tập của tôi kéo dài sáu tháng."
+          }
+        },
+        {
+          "word": "leadership",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈlidərˌʃɪp/",
+          "pronunciationHintVi": "LI-đờ-síp",
+          "meaningVi": "khả năng lãnh đạo",
+          "breakdown": "leader (người lãnh đạo) + ship (vai trò)",
+          "example": {
+            "english": "Tell me about your leadership style.",
+            "vietnamese": "Hãy nói về phong cách lãnh đạo của bạn."
+          }
+        },
+        {
+          "word": "ownership",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈoʊnərˌʃɪp/",
+          "pronunciationHintVi": "ÂU-nờ-síp",
+          "meaningVi": "quyền sở hữu; tinh thần chịu trách nhiệm",
+          "breakdown": "owner (chủ sở hữu) + ship (vai trò)",
+          "example": {
+            "english": "I took ownership of the problem.",
+            "vietnamese": "Tôi đã nhận trách nhiệm giải quyết vấn đề."
+          }
+        },
+        {
+          "word": "relationship",
+          "partOfSpeech": "noun",
+          "ipa": "/rɪˈleɪʃənˌʃɪp/",
+          "pronunciationHintVi": "ri-LÊI-sần-síp",
+          "meaningVi": "mối quan hệ",
+          "breakdown": "relation (quan hệ) + ship (tình trạng)",
+          "example": {
+            "english": "We have a good relationship with vendors.",
+            "vietnamese": "Chúng tôi có quan hệ tốt với các nhà cung cấp."
+          }
+        },
+        {
+          "word": "partnership",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈpɑrtnərˌʃɪp/",
+          "pronunciationHintVi": "PA(R-T)-nờ-síp",
+          "meaningVi": "quan hệ đối tác",
+          "breakdown": "partner (đối tác) + ship (mối quan hệ)",
+          "example": {
+            "english": "The partnership started in 2020.",
+            "vietnamese": "Quan hệ đối tác bắt đầu từ năm 2020."
+          }
+        }
+      ]
+    },
+    {
+      "part": "-able",
+      "kind": "Suffix",
+      "meaningVi": "có thể, đáng",
+      "noteVi": "Động từ + -able tạo thành tính từ \"có thể được làm gì\". Đuôi này đọc nhẹ là /əbəl/.",
+      "topic": "ItManagerInterview",
+      "words": [
+        {
+          "word": "reliable",
+          "partOfSpeech": "adjective",
+          "ipa": "/rɪˈlaɪəbəl/",
+          "pronunciationHintVi": "ri-LAI-ờ-bồ",
+          "meaningVi": "đáng tin cậy",
+          "breakdown": "rely (dựa vào) + able (có thể)",
+          "example": {
+            "english": "We need a reliable backup system.",
+            "vietnamese": "Chúng tôi cần một hệ thống sao lưu đáng tin cậy."
+          }
+        },
+        {
+          "word": "scalable",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈskeɪləbəl/",
+          "pronunciationHintVi": "XKÊI-lờ-bồ",
+          "meaningVi": "có thể mở rộng",
+          "breakdown": "scale (mở rộng) + able (có thể)",
+          "example": {
+            "english": "The design is simple and scalable.",
+            "vietnamese": "Thiết kế này đơn giản và dễ mở rộng."
+          }
+        },
+        {
+          "word": "affordable",
+          "partOfSpeech": "adjective",
+          "ipa": "/əˈfɔrdəbəl/",
+          "pronunciationHintVi": "ờ-PHO(R)-đờ-bồ",
+          "meaningVi": "giá phải chăng",
+          "breakdown": "afford (đủ tiền mua) + able (có thể)",
+          "example": {
+            "english": "It's an affordable solution.",
+            "vietnamese": "Đó là một giải pháp có giá phải chăng."
+          }
+        },
+        {
+          "word": "reasonable",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈrizənəbəl/",
+          "pronunciationHintVi": "RI-zần-nờ-bồ",
+          "meaningVi": "hợp lý",
+          "breakdown": "reason (lý lẽ) + able (có thể)",
+          "example": {
+            "english": "That sounds like a reasonable price.",
+            "vietnamese": "Giá đó nghe có vẻ hợp lý."
+          }
+        }
+      ]
+    },
+    {
+      "part": "-ment",
+      "kind": "Suffix",
+      "meaningVi": "kết quả hoặc hành động (danh từ)",
+      "noteVi": "Động từ + -ment tạo thành danh từ. Trọng âm thường giữ như động từ gốc.",
+      "topic": "OfficeEnglish",
+      "words": [
+        {
+          "word": "agreement",
+          "partOfSpeech": "noun",
+          "ipa": "/əˈɡrimənt/",
+          "pronunciationHintVi": "ờ-GRI-mần(t)",
+          "meaningVi": "thỏa thuận",
+          "breakdown": "agree (đồng ý) + ment (kết quả)",
+          "example": {
+            "english": "We signed the agreement yesterday.",
+            "vietnamese": "Chúng tôi đã ký thỏa thuận hôm qua."
+          }
+        },
+        {
+          "word": "payment",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈpeɪmənt/",
+          "pronunciationHintVi": "PÊI-mần(t)",
+          "meaningVi": "khoản thanh toán",
+          "breakdown": "pay (trả tiền) + ment (hành động)",
+          "example": {
+            "english": "The payment is due on Friday.",
+            "vietnamese": "Khoản thanh toán đến hạn vào thứ Sáu."
+          }
+        },
+        {
+          "word": "equipment",
+          "partOfSpeech": "noun",
+          "ipa": "/ɪˈkwɪpmənt/",
+          "pronunciationHintVi": "i-QUÍP-mần(t)",
+          "meaningVi": "thiết bị",
+          "breakdown": "equip (trang bị) + ment (kết quả)",
+          "example": {
+            "english": "We ordered new network equipment.",
+            "vietnamese": "Chúng tôi đã đặt mua thiết bị mạng mới."
+          }
+        },
+        {
+          "word": "investment",
+          "partOfSpeech": "noun",
+          "ipa": "/ɪnˈvɛstmənt/",
+          "pronunciationHintVi": "in-VÉT(X)-mần(t)",
+          "meaningVi": "khoản đầu tư",
+          "breakdown": "invest (đầu tư) + ment (kết quả)",
+          "example": {
+            "english": "Training is a good investment.",
+            "vietnamese": "Đào tạo là một khoản đầu tư tốt."
+          }
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "title": "Chào hỏi và làm quen",
+      "focusVi": "Đọc to từ được in đậm, lướt nhẹ các từ còn lại.",
+      "sentences": [
+        {
+          "marked": "*Nice* to *meet* you.",
+          "vietnamese": "Rất vui được gặp bạn."
+        },
+        {
+          "marked": "*How's* it *going*?",
+          "vietnamese": "Dạo này thế nào?"
+        },
+        {
+          "marked": "I'm *doing great*, *thanks* for *asking*.",
+          "vietnamese": "Tôi rất ổn, cảm ơn bạn đã hỏi."
+        },
+        {
+          "marked": "*What* do you *do* for a *living*?",
+          "vietnamese": "Bạn làm nghề gì?"
+        },
+        {
+          "marked": "I *work* in *IT*.",
+          "vietnamese": "Tôi làm trong ngành IT."
+        },
+        {
+          "marked": "It was *great talking* to you.",
+          "vietnamese": "Nói chuyện với bạn rất vui."
+        }
+      ]
+    },
+    {
+      "title": "Câu ngắn dùng hằng ngày",
+      "focusVi": "Đọc liền thành một khối, không ngắt giữa câu.",
+      "sentences": [
+        {
+          "marked": "*No problem* at *all*.",
+          "vietnamese": "Không vấn đề gì cả."
+        },
+        {
+          "marked": "*Take* your *time*.",
+          "vietnamese": "Cứ từ từ nhé."
+        },
+        {
+          "marked": "*Let* me *think* about it.",
+          "vietnamese": "Để tôi suy nghĩ đã."
+        },
+        {
+          "marked": "*Could* you *say* that *again*, *please*?",
+          "vietnamese": "Bạn nói lại được không?"
+        },
+        {
+          "marked": "I'll be *right back*.",
+          "vietnamese": "Tôi quay lại ngay."
+        },
+        {
+          "marked": "It's *up* to *you*.",
+          "vietnamese": "Tùy bạn quyết định."
+        }
+      ]
+    },
+    {
+      "title": "Giới thiệu bản thân khi phỏng vấn",
+      "focusVi": "Giọng chắc, chậm vừa phải, nhấn vào con số và động từ.",
+      "sentences": [
+        {
+          "marked": "I have *ten years* of *experience* in *IT*.",
+          "vietnamese": "Tôi có mười năm kinh nghiệm trong ngành IT."
+        },
+        {
+          "marked": "I *currently lead* a *team* of *eight people*.",
+          "vietnamese": "Hiện tôi đang dẫn dắt một nhóm tám người."
+        },
+        {
+          "marked": "I'm *responsible* for *infrastructure* and *security*.",
+          "vietnamese": "Tôi phụ trách hạ tầng và bảo mật."
+        },
+        {
+          "marked": "My *greatest strength* is *problem solving*.",
+          "vietnamese": "Điểm mạnh nhất của tôi là giải quyết vấn đề."
+        },
+        {
+          "marked": "I *stay calm* under *pressure*.",
+          "vietnamese": "Tôi giữ bình tĩnh khi chịu áp lực."
+        },
+        {
+          "marked": "I'm *looking* for a *new challenge*.",
+          "vietnamese": "Tôi đang tìm một thử thách mới."
+        }
+      ]
+    },
+    {
+      "title": "Trong cuộc họp",
+      "focusVi": "Lên giọng ở câu hỏi có/không, xuống giọng ở câu kể.",
+      "sentences": [
+        {
+          "marked": "*Let's* get *started*.",
+          "vietnamese": "Chúng ta bắt đầu nhé."
+        },
+        {
+          "marked": "*Can everyone hear* me?",
+          "vietnamese": "Mọi người nghe tôi rõ không?"
+        },
+        {
+          "marked": "*Let's move* on to the *next item*.",
+          "vietnamese": "Chúng ta chuyển sang mục tiếp theo."
+        },
+        {
+          "marked": "I *see* your *point*, but I *disagree*.",
+          "vietnamese": "Tôi hiểu ý bạn, nhưng tôi không đồng ý."
+        },
+        {
+          "marked": "*Who's* going to *take care* of this?",
+          "vietnamese": "Ai sẽ lo việc này?"
+        },
+        {
+          "marked": "*Let's wrap* it *up*.",
+          "vietnamese": "Chúng ta kết thúc nhé."
+        }
+      ]
+    },
+    {
+      "title": "Xử lý sự cố IT",
+      "focusVi": "Nói ngắn, rõ, dứt khoát như khi báo cáo sự cố.",
+      "sentences": [
+        {
+          "marked": "The *server* is *down*.",
+          "vietnamese": "Máy chủ đang ngừng hoạt động."
+        },
+        {
+          "marked": "We're *looking* into it *right now*.",
+          "vietnamese": "Chúng tôi đang tìm hiểu ngay bây giờ."
+        },
+        {
+          "marked": "*When* did the *problem start*?",
+          "vietnamese": "Sự cố bắt đầu từ khi nào?"
+        },
+        {
+          "marked": "*Have* you *tried restarting* it?",
+          "vietnamese": "Bạn đã thử khởi động lại chưa?"
+        },
+        {
+          "marked": "We *found* the *root cause*.",
+          "vietnamese": "Chúng tôi đã tìm ra nguyên nhân gốc."
+        },
+        {
+          "marked": "*Everything* is *back* to *normal*.",
+          "vietnamese": "Mọi thứ đã trở lại bình thường."
+        }
+      ]
+    },
+    {
+      "title": "Âm th: /θ/ và /ð/",
+      "focusVi": "Đưa đầu lưỡi ra giữa hai hàm răng ở mỗi chữ th.",
+      "sentences": [
+        {
+          "marked": "*Thanks* for *everything*.",
+          "vietnamese": "Cảm ơn vì mọi thứ."
+        },
+        {
+          "marked": "I *think* that's the *third* one.",
+          "vietnamese": "Tôi nghĩ đó là cái thứ ba."
+        },
+        {
+          "marked": "*Both* of them are *there*.",
+          "vietnamese": "Cả hai đều ở đó."
+        },
+        {
+          "marked": "*This* is *better* than *that*.",
+          "vietnamese": "Cái này tốt hơn cái kia."
+        },
+        {
+          "marked": "The *weather* is *worse* this *month*.",
+          "vietnamese": "Tháng này thời tiết tệ hơn."
+        },
+        {
+          "marked": "*Three thousand* and *thirty-three*.",
+          "vietnamese": "Ba nghìn không trăm ba mươi ba."
+        }
+      ]
+    },
+    {
+      "title": "/i/ dài và /ɪ/ ngắn",
+      "focusVi": "Kéo dài và căng môi với /i/, đọc ngắn và thả lỏng với /ɪ/.",
+      "sentences": [
+        {
+          "marked": "*Please sit* in this *seat*.",
+          "vietnamese": "Mời bạn ngồi vào ghế này."
+        },
+        {
+          "marked": "He *leaves* this *week*.",
+          "vietnamese": "Anh ấy rời đi trong tuần này."
+        },
+        {
+          "marked": "I *need* to *fill* in the *list*.",
+          "vietnamese": "Tôi cần điền vào danh sách."
+        },
+        {
+          "marked": "*Did* you *eat* the *cheese*?",
+          "vietnamese": "Bạn đã ăn phô mai chưa?"
+        },
+        {
+          "marked": "The *team* will *meet* at *six*.",
+          "vietnamese": "Đội sẽ họp lúc sáu giờ."
+        },
+        {
+          "marked": "*Keep* it *simple*.",
+          "vietnamese": "Hãy giữ cho đơn giản."
+        }
+      ]
+    },
+    {
+      "title": "Âm r và l",
+      "focusVi": "Với r, lưỡi cong và không chạm. Với l, đầu lưỡi chạm lợi trên.",
+      "sentences": [
+        {
+          "marked": "*Really*? That's *right*!",
+          "vietnamese": "Thật à? Đúng rồi!"
+        },
+        {
+          "marked": "*Turn left* at the *red light*.",
+          "vietnamese": "Rẽ trái ở chỗ đèn đỏ."
+        },
+        {
+          "marked": "The *report* is *already late*.",
+          "vietnamese": "Báo cáo đã bị trễ rồi."
+        },
+        {
+          "marked": "*Read* the *rules* out *loud*.",
+          "vietnamese": "Hãy đọc to các quy định."
+        },
+        {
+          "marked": "*Larry* will *arrive* a *little early*.",
+          "vietnamese": "Larry sẽ đến sớm một chút."
+        },
+        {
+          "marked": "*Please reply* to all *related emails*.",
+          "vietnamese": "Vui lòng trả lời tất cả email liên quan."
+        }
+      ]
+    },
+    {
+      "title": "Giữ âm cuối",
+      "focusVi": "Người Việt hay bỏ âm cuối. Hãy bật rõ t, d, k, s, z ở cuối từ.",
+      "sentences": [
+        {
+          "marked": "I *worked late last night*.",
+          "vietnamese": "Tối qua tôi làm việc muộn."
+        },
+        {
+          "marked": "She *asked* for *five desks*.",
+          "vietnamese": "Cô ấy yêu cầu năm cái bàn."
+        },
+        {
+          "marked": "He *fixed* the *old website*.",
+          "vietnamese": "Anh ấy đã sửa trang web cũ."
+        },
+        {
+          "marked": "We *need* more *tests* and *results*.",
+          "vietnamese": "Chúng tôi cần thêm các bài kiểm thử và kết quả."
+        },
+        {
+          "marked": "*Most clients liked* it.",
+          "vietnamese": "Hầu hết khách hàng đều thích nó."
+        },
+        {
+          "marked": "*Next month's costs* look *good*.",
+          "vietnamese": "Chi phí tháng sau trông ổn."
+        }
+      ]
+    },
+    {
+      "title": "Nối âm",
+      "focusVi": "Nối phụ âm cuối vào nguyên âm đầu của từ sau: check it out đọc như che-ki-taut.",
+      "sentences": [
+        {
+          "marked": "*Check* it *out*.",
+          "vietnamese": "Xem thử đi."
+        },
+        {
+          "marked": "*Pick* it *up*.",
+          "vietnamese": "Nhặt nó lên."
+        },
+        {
+          "marked": "*Turn* it *off* and *on again*.",
+          "vietnamese": "Tắt rồi bật lại."
+        },
+        {
+          "marked": "*What* are you *up* to?",
+          "vietnamese": "Bạn đang làm gì thế?"
+        },
+        {
+          "marked": "*Come* on *in*.",
+          "vietnamese": "Mời vào."
+        },
+        {
+          "marked": "*Not* at *all*.",
+          "vietnamese": "Không có gì đâu."
+        }
+      ]
+    }
+  ]
+}

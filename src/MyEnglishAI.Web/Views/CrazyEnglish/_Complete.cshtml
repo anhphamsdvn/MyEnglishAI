@@ -1,0 +1,5 @@
+@model MyEnglishAI.Application.Pronunciation.DrillSession
+<form asp-action="Complete" method="post" hidden>
+    <input type="hidden" name="drillId" value="@Model.DrillId" />
+    <button class="btn btn-primary">Hoàn thành bài luyện</button>
+</form>

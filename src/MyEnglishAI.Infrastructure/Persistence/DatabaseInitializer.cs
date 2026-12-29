@@ -12,6 +12,8 @@ public class DatabaseInitializer(IDbContextFactory<AppDbContext> factory, TimePr
     private const string FirstBatch = "starter-vocabulary.json";
     private static readonly string[] Batches = [FirstBatch, "starter-vocabulary-2.json"];
     private const string PronunciationBatch = "pronunciation.json";
+    private const string SpeakingBatch = "word-parts-and-drills.json";
+    private const string SecondSpeakingBatch = "speaking-drills-2.json";
 
     private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
     {
@@ -49,11 +51,45 @@ public class DatabaseInitializer(IDbContextFactory<AppDbContext> factory, TimePr
             db.AddRange(lessons.Families);
             db.Add(new SeedBatch { Name = PronunciationBatch });
         }
+        if (!loaded.Contains(SpeakingBatch))
+        {
+            var lessons = await ReadAsync<SpeakingLessons>(SpeakingBatch, ct);
+            db.AddRange(lessons.WordParts);
+            db.AddRange(lessons.Drills);
+            db.Add(new SeedBatch { Name = SpeakingBatch });
+        }
         await db.SaveChangesAsync(ct);
+
+        // Runs after the save above because it also completes drills from the earlier file.
+        if (!loaded.Contains(SecondSpeakingBatch))
+        {
+            var lessons = await ReadAsync<MoreDrills>(SecondSpeakingBatch, ct);
+            var existing = await db.SpeakingDrills.ToListAsync(ct);
+            foreach (var guide in lessons.Guides)
+            {
+                if (existing.Find(d => d.Title == guide.Title) is { } drill)
+                    (drill.Kind, drill.GuideVi) = (DrillKind.Sound, guide.GuideVi);
+            }
+            db.AddRange(lessons.Drills);
+            db.Add(new SpeakingDrill
+            {
+                Kind = DrillKind.Custom,
+                Title = "Câu của tôi",
+                FocusVi = "Những câu bạn tự thêm từ công việc và cuộc sống của mình.",
+            });
+            db.Add(new SeedBatch { Name = SecondSpeakingBatch });
+            await db.SaveChangesAsync(ct);
+        }
     }
 
     private record PronunciationLessons(
         List<AlphabetLetter> Letters, List<SpellingPattern> Patterns, List<WordFamily> Families);
+
+    private record SpeakingLessons(List<WordPart> WordParts, List<SpeakingDrill> Drills);
+
+    private record DrillGuide(string Title, string GuideVi);
+
+    private record MoreDrills(List<DrillGuide> Guides, List<SpeakingDrill> Drills);
 
     private static async Task<T> ReadAsync<T>(string name, CancellationToken ct)
     {

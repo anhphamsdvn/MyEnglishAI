@@ -1,0 +1,42 @@
+@model MyEnglishAI.Application.Pronunciation.DrillSession
+@{ ViewData["Title"] = "Crazy English"; }
+<h1>@Model.Title</h1>
+<p class="muted">@Model.FocusVi</p>
+@if (Model.GuideVi is not null)
+{
+    <section class="panel"><h2>Khẩu hình và tay</h2><p>@Model.GuideVi</p></section>
+}
+<section class="panel drill" id="drill">
+    <p class="muted" data-position>Câu 1/@Model.Lines.Count</p>
+    @for (var i = 0; i < Model.Lines.Count; i++)
+    {
+        var line = Model.Lines[i];
+        <div class="drill-line" data-text="@line.English" hidden="@(i > 0)">
+            <p class="drill-text" lang="en"><partial name="_DrillText" model="line" /></p>
+            @if (line.Ipa is not null)
+            {
+                <p class="ipa">@line.Ipa</p>
+            }
+            <p class="muted">@line.Vietnamese</p>
+        </div>
+    }
+    <ol class="rounds">
+        <li>Chậm</li>
+        <li>Tự nhiên</li>
+        <li>Nhanh</li>
+        <li>Một hơi x3</li>
+    </ol>
+    <p class="drill-status" role="status">Bấm "Bắt đầu" rồi đọc theo thật to.</p>
+    <div class="drill-actions">
+        <button type="button" class="btn btn-outline-secondary" data-previous disabled>Câu trước</button>
+        <button type="button" class="btn btn-primary btn-lg" data-start>Bắt đầu</button>
+        <button type="button" class="btn btn-outline-secondary" data-next disabled="@(Model.Lines.Count == 1)">Câu sau</button>
+    </div>
+    <partial name="_Recorder" />
+    <partial name="_Complete" />
+</section>
+<a asp-action="Index">Chọn bài khác</a>
+@section Scripts {
+    <script src="~/recorder.js"></script>
+    <script src="~/drill.js"></script>
+}

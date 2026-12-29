@@ -24,6 +24,27 @@ public static class Labels
         _ => group.ToString(),
     };
 
+    public static string Vi(this WordPartKind kind) => kind switch
+    {
+        WordPartKind.Prefix => "Tiền tố (đứng đầu từ)",
+        WordPartKind.Root => "Gốc từ",
+        WordPartKind.Suffix => "Hậu tố (đứng cuối từ)",
+        _ => kind.ToString(),
+    };
+
+    public static string Vi(this DrillKind kind) => kind switch
+    {
+        DrillKind.Sound => "Luyện âm khó",
+        DrillKind.Sentence => "Câu theo tình huống",
+        DrillKind.Passage => "Đoạn văn học thuộc",
+        DrillKind.Custom => "Câu của tôi",
+        _ => kind.ToString(),
+    };
+
+    public static string Progress(this SpeakingDrill drill) => drill.LastCompletedOn is { } day
+        ? $"Đã luyện {drill.CompletedCount} lần, gần nhất {day:dd/MM/yyyy}"
+        : "Chưa luyện";
+
     public static string Interval(int days) => days switch
     {
         0 => "hôm nay",
