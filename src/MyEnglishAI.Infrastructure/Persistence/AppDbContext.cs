@@ -11,6 +11,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
     public DbSet<WritingSubmission> WritingSubmissions => Set<WritingSubmission>();
     public DbSet<ConversationSession> ConversationSessions => Set<ConversationSession>();
     public DbSet<ConversationMessage> ConversationMessages => Set<ConversationMessage>();
+    public DbSet<AlphabetLetter> AlphabetLetters => Set<AlphabetLetter>();
+    public DbSet<SpellingPattern> SpellingPatterns => Set<SpellingPattern>();
+    public DbSet<WordFamily> WordFamilies => Set<WordFamily>();
     public DbSet<SeedBatch> SeedBatches => Set<SeedBatch>();
 
     protected override void OnModelCreating(ModelBuilder model)
@@ -35,5 +38,21 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
         model.Entity<WritingSubmission>().OwnsMany(w => w.Corrections, x => x.ToJson());
         model.Entity<ConversationSession>()
             .HasMany(s => s.Messages).WithOne().HasForeignKey(m => m.ConversationSessionId);
+        model.Entity<AlphabetLetter>(e =>
+        {
+            e.HasIndex(l => l.Letter).IsUnique();
+            e.OwnsMany(l => l.Sounds, x => x.ToJson());
+        });
+        model.Entity<SpellingPattern>().OwnsMany(p => p.Words, x => x.ToJson());
+        model.Entity<WordFamily>(e =>
+        {
+            e.HasIndex(f => f.Root).IsUnique();
+            e.OwnsMany(f => f.Members, x =>
+            {
+                x.ToJson();
+                x.OwnsOne(m => m.Example);
+            });
+            e.OwnsMany(f => f.Related, x => x.ToJson());
+        });
     }
 }

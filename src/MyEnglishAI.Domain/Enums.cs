@@ -22,6 +22,7 @@ public enum StudyActivity
     Quiz = 1,
     Writing = 2,
     Conversation = 3,
+    Spelling = 4,
 }
 
 public enum MessageRole

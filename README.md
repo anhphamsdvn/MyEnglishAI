@@ -17,6 +17,9 @@ Mở http://localhost:5076. Nhấn `Ctrl+C` để dừng. Script dùng .NET 10 S
 | Tổng quan | Chuỗi ngày học, từ cần học hôm nay, tiến độ theo chủ đề | Không |
 | Ôn tập | Flashcard lặp lại ngắt quãng, tối đa 10 từ mới mỗi ngày | Không |
 | Từ vựng | IPA Mỹ, nghĩa, gợi ý phát âm, collocation, ví dụ, nghe phát âm | Không |
+| Bảng chữ cái | Tên và âm của 26 chữ cái, công cụ đánh vần tên/email từng chữ | Không |
+| Đánh vần | 36 quy tắc ghép âm, tách từ thành từng âm, bài nghe và viết | Không |
+| Nhóm từ | 16 họ từ, từ đồng nghĩa/trái nghĩa, thêm từ vào ôn tập | Không |
 | Kiểm tra | Chọn nghĩa, chọn từ, gõ từ | Không |
 | Hội thoại AI | 9 tình huống nhập vai, góp ý từng câu | Có, mặc định tắt |
 | Luyện viết AI | Chấm điểm, sửa lỗi, giải thích bằng tiếng Việt | Có, mặc định tắt |

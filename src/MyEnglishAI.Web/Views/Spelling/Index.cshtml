@@ -1,0 +1,41 @@
+@model IReadOnlyList<SpellingPattern>
+@{ ViewData["Title"] = "Đánh vần"; }
+<h1>Đánh vần</h1>
+<section class="panel today">
+    <div>
+        <h2>Nghe và viết lại từ</h2>
+        <p class="muted">Luyện xen kẽ tất cả các quy tắc bên dưới.</p>
+    </div>
+    <a class="btn btn-primary" asp-action="Practice">Luyện tập</a>
+</section>
+<section class="panel">
+    <h2>Cách đánh vần một từ</h2>
+    <ol>
+        <li>Tách từ thành từng cụm chữ. Các chữ như sh, ee, igh đi liền nhau và chỉ tạo một âm.</li>
+        <li>Đọc âm của từng cụm từ trái sang phải, không đọc tên chữ cái.</li>
+        <li>Đọc nối các âm nhanh dần thành cả từ. Bấm 🐢 để nghe chậm rồi 🔊 để so sánh.</li>
+    </ol>
+</section>
+
+@foreach (var group in Model.GroupBy(p => p.Group))
+{
+    <h2 class="group-title">@group.Key.Vi()</h2>
+    @foreach (var pattern in group)
+    {
+        <details class="panel word-row">
+            <summary><strong lang="en">@pattern.Pattern</strong> <span class="ipa">@pattern.Ipa</span> <span class="row-meaning">@pattern.HintVi</span></summary>
+            <p>@pattern.RuleVi</p>
+            @foreach (var word in pattern.Words)
+            {
+                <div class="split-word">
+                    <partial name="_SplitWord" model="word" />
+                    <div>
+                        <strong lang="en">@word.Word</strong> <partial name="_Speak" model="new SpeakModel(word.Word, true)" />
+                        <span class="ipa">@word.Ipa</span> @word.MeaningVi
+                    </div>
+                </div>
+            }
+            <a class="btn btn-outline-primary btn-sm" asp-action="Practice" asp-route-only="@pattern.Id">Luyện quy tắc này</a>
+        </details>
+    }
+}

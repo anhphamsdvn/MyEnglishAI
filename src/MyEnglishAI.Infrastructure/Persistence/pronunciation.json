@@ -1,0 +1,2463 @@
+{
+  "letters": [
+    {
+      "letter": "A",
+      "nameIpa": "/eɪ/",
+      "nameHintVi": "êi",
+      "tipVi": "Miệng mở vừa rồi khép dần. Đừng nhầm với tên chữ E (i) và I (ai).",
+      "sounds": [
+        {
+          "ipa": "/æ/",
+          "hintVi": "a bẹt, miệng mở rộng",
+          "word": "apple",
+          "wordIpa": "/ˈæpəl/",
+          "meaningVi": "quả táo"
+        },
+        {
+          "ipa": "/eɪ/",
+          "hintVi": "êi",
+          "word": "name",
+          "wordIpa": "/neɪm/",
+          "meaningVi": "tên"
+        },
+        {
+          "ipa": "/ə/",
+          "hintVi": "ơ rất nhẹ",
+          "word": "about",
+          "wordIpa": "/əˈbaʊt/",
+          "meaningVi": "về, khoảng"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "nameIpa": "/bi/",
+      "nameHintVi": "bi",
+      "tipVi": "Hai môi mím rồi bật, có rung cổ họng.",
+      "sounds": [
+        {
+          "ipa": "/b/",
+          "hintVi": "bờ",
+          "word": "book",
+          "wordIpa": "/bʊk/",
+          "meaningVi": "quyển sách"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "nameIpa": "/si/",
+      "nameHintVi": "xi",
+      "tipVi": "Trước e, i, y thường đọc /s/; còn lại thường đọc /k/.",
+      "sounds": [
+        {
+          "ipa": "/k/",
+          "hintVi": "cờ, bật hơi",
+          "word": "cat",
+          "wordIpa": "/kæt/",
+          "meaningVi": "con mèo"
+        },
+        {
+          "ipa": "/s/",
+          "hintVi": "xờ",
+          "word": "city",
+          "wordIpa": "/ˈsɪti/",
+          "meaningVi": "thành phố"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "nameIpa": "/di/",
+      "nameHintVi": "đi",
+      "tipVi": "Đầu lưỡi chạm lợi trên, gần âm đ. Cuối từ vẫn phải giữ âm.",
+      "sounds": [
+        {
+          "ipa": "/d/",
+          "hintVi": "đờ",
+          "word": "desk",
+          "wordIpa": "/dɛsk/",
+          "meaningVi": "bàn làm việc"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "nameIpa": "/i/",
+      "nameHintVi": "i",
+      "tipVi": "Tên chữ E đọc là \"i\", không phải \"e\".",
+      "sounds": [
+        {
+          "ipa": "/ɛ/",
+          "hintVi": "e",
+          "word": "pen",
+          "wordIpa": "/pɛn/",
+          "meaningVi": "bút mực"
+        },
+        {
+          "ipa": "/i/",
+          "hintVi": "i dài",
+          "word": "me",
+          "wordIpa": "/mi/",
+          "meaningVi": "tôi (tân ngữ)"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "nameIpa": "/ɛf/",
+      "nameHintVi": "ép(ph)",
+      "tipVi": "Răng trên chạm môi dưới và thổi hơi.",
+      "sounds": [
+        {
+          "ipa": "/f/",
+          "hintVi": "phờ",
+          "word": "fine",
+          "wordIpa": "/faɪn/",
+          "meaningVi": "ổn, tốt"
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "nameIpa": "/dʒi/",
+      "nameHintVi": "ji",
+      "tipVi": "Tên chữ G bắt đầu bằng /dʒ/. Đừng nhầm với J (jêi).",
+      "sounds": [
+        {
+          "ipa": "/ɡ/",
+          "hintVi": "gờ",
+          "word": "go",
+          "wordIpa": "/ɡoʊ/",
+          "meaningVi": "đi"
+        },
+        {
+          "ipa": "/dʒ/",
+          "hintVi": "j, bật mạnh",
+          "word": "page",
+          "wordIpa": "/peɪdʒ/",
+          "meaningVi": "trang"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "nameIpa": "/eɪtʃ/",
+      "nameHintVi": "êi(ch)",
+      "tipVi": "Tên chữ kết thúc bằng /tʃ/, không đọc là \"hát\".",
+      "sounds": [
+        {
+          "ipa": "/h/",
+          "hintVi": "hờ",
+          "word": "help",
+          "wordIpa": "/hɛlp/",
+          "meaningVi": "giúp đỡ"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "nameIpa": "/aɪ/",
+      "nameHintVi": "ai",
+      "tipVi": "Tên chữ I đọc là \"ai\".",
+      "sounds": [
+        {
+          "ipa": "/ɪ/",
+          "hintVi": "i ngắn, gần giữa i và ê",
+          "word": "sit",
+          "wordIpa": "/sɪt/",
+          "meaningVi": "ngồi"
+        },
+        {
+          "ipa": "/aɪ/",
+          "hintVi": "ai",
+          "word": "time",
+          "wordIpa": "/taɪm/",
+          "meaningVi": "thời gian"
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "nameIpa": "/dʒeɪ/",
+      "nameHintVi": "jêi",
+      "tipVi": "Môi tròn, bật hơi có rung.",
+      "sounds": [
+        {
+          "ipa": "/dʒ/",
+          "hintVi": "j, bật mạnh",
+          "word": "job",
+          "wordIpa": "/dʒɑb/",
+          "meaningVi": "công việc"
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "nameIpa": "/keɪ/",
+      "nameHintVi": "kêi",
+      "tipVi": "Đứng trước n ở đầu từ thì câm: know, knee.",
+      "sounds": [
+        {
+          "ipa": "/k/",
+          "hintVi": "cờ, bật hơi",
+          "word": "key",
+          "wordIpa": "/ki/",
+          "meaningVi": "chìa khóa"
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "nameIpa": "/ɛl/",
+      "nameHintVi": "eo(l)",
+      "tipVi": "Đầu lưỡi chạm lợi trên. Cuối từ vẫn cong lưỡi lên.",
+      "sounds": [
+        {
+          "ipa": "/l/",
+          "hintVi": "lờ",
+          "word": "late",
+          "wordIpa": "/leɪt/",
+          "meaningVi": "muộn"
+        },
+        {
+          "ipa": "/l/",
+          "hintVi": "ồ(l), ở cuối từ",
+          "word": "call",
+          "wordIpa": "/kɔl/",
+          "meaningVi": "gọi"
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "nameIpa": "/ɛm/",
+      "nameHintVi": "em",
+      "tipVi": "Mím hai môi, hơi ra đường mũi.",
+      "sounds": [
+        {
+          "ipa": "/m/",
+          "hintVi": "mờ",
+          "word": "meet",
+          "wordIpa": "/mit/",
+          "meaningVi": "gặp"
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "nameIpa": "/ɛn/",
+      "nameHintVi": "en",
+      "tipVi": "Đầu lưỡi chạm lợi trên, hơi ra đường mũi.",
+      "sounds": [
+        {
+          "ipa": "/n/",
+          "hintVi": "nờ",
+          "word": "need",
+          "wordIpa": "/nid/",
+          "meaningVi": "cần"
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "nameIpa": "/oʊ/",
+      "nameHintVi": "âu",
+      "tipVi": "Môi tròn dần khi đọc tên chữ.",
+      "sounds": [
+        {
+          "ipa": "/ɑ/",
+          "hintVi": "a, miệng mở to",
+          "word": "hot",
+          "wordIpa": "/hɑt/",
+          "meaningVi": "nóng"
+        },
+        {
+          "ipa": "/oʊ/",
+          "hintVi": "âu",
+          "word": "home",
+          "wordIpa": "/hoʊm/",
+          "meaningVi": "nhà"
+        },
+        {
+          "ipa": "/ʌ/",
+          "hintVi": "ă/â ngắn",
+          "word": "come",
+          "wordIpa": "/kʌm/",
+          "meaningVi": "đến"
+        }
+      ]
+    },
+    {
+      "letter": "P",
+      "nameIpa": "/pi/",
+      "nameHintVi": "pi, bật hơi",
+      "tipVi": "Bật hơi mạnh, không rung cổ họng. Khác với B.",
+      "sounds": [
+        {
+          "ipa": "/p/",
+          "hintVi": "pờ, bật hơi",
+          "word": "plan",
+          "wordIpa": "/plæn/",
+          "meaningVi": "kế hoạch"
+        }
+      ]
+    },
+    {
+      "letter": "Q",
+      "nameIpa": "/kju/",
+      "nameHintVi": "kiu",
+      "tipVi": "Hầu như luôn đi với u: qu đọc là /kw/.",
+      "sounds": [
+        {
+          "ipa": "/kw/",
+          "hintVi": "quờ",
+          "word": "quick",
+          "wordIpa": "/kwɪk/",
+          "meaningVi": "nhanh"
+        }
+      ]
+    },
+    {
+      "letter": "R",
+      "nameIpa": "/ɑr/",
+      "nameHintVi": "a(r)",
+      "tipVi": "Cong lưỡi về sau, lưỡi không chạm vòm miệng và không rung như r tiếng Việt.",
+      "sounds": [
+        {
+          "ipa": "/r/",
+          "hintVi": "rờ, cong lưỡi",
+          "word": "read",
+          "wordIpa": "/rid/",
+          "meaningVi": "đọc"
+        }
+      ]
+    },
+    {
+      "letter": "S",
+      "nameIpa": "/ɛs/",
+      "nameHintVi": "é(x)",
+      "tipVi": "Ở cuối từ có thể là /s/ hoặc /z/.",
+      "sounds": [
+        {
+          "ipa": "/s/",
+          "hintVi": "xờ",
+          "word": "send",
+          "wordIpa": "/sɛnd/",
+          "meaningVi": "gửi"
+        },
+        {
+          "ipa": "/z/",
+          "hintVi": "zờ, có rung",
+          "word": "busy",
+          "wordIpa": "/ˈbɪzi/",
+          "meaningVi": "bận"
+        }
+      ]
+    },
+    {
+      "letter": "T",
+      "nameIpa": "/ti/",
+      "nameHintVi": "ti, bật hơi",
+      "tipVi": "Bật hơi ở đầu từ. Giữa hai nguyên âm, người Mỹ thường đọc nhẹ gần như đ: water.",
+      "sounds": [
+        {
+          "ipa": "/t/",
+          "hintVi": "thờ, bật hơi",
+          "word": "team",
+          "wordIpa": "/tim/",
+          "meaningVi": "đội, nhóm"
+        }
+      ]
+    },
+    {
+      "letter": "U",
+      "nameIpa": "/ju/",
+      "nameHintVi": "iu",
+      "tipVi": "Tên chữ U đọc giống từ \"you\".",
+      "sounds": [
+        {
+          "ipa": "/ʌ/",
+          "hintVi": "ă/â ngắn",
+          "word": "cup",
+          "wordIpa": "/kʌp/",
+          "meaningVi": "cái cốc"
+        },
+        {
+          "ipa": "/ju/",
+          "hintVi": "iu",
+          "word": "use",
+          "wordIpa": "/juz/",
+          "meaningVi": "sử dụng"
+        },
+        {
+          "ipa": "/ʊ/",
+          "hintVi": "u ngắn",
+          "word": "put",
+          "wordIpa": "/pʊt/",
+          "meaningVi": "đặt, để"
+        }
+      ]
+    },
+    {
+      "letter": "V",
+      "nameIpa": "/vi/",
+      "nameHintVi": "vi",
+      "tipVi": "Răng trên chạm môi dưới, có rung. Đừng nhầm với B.",
+      "sounds": [
+        {
+          "ipa": "/v/",
+          "hintVi": "vờ",
+          "word": "very",
+          "wordIpa": "/ˈvɛri/",
+          "meaningVi": "rất"
+        }
+      ]
+    },
+    {
+      "letter": "W",
+      "nameIpa": "/ˈdʌbəlˌju/",
+      "nameHintVi": "ĐĂ-bồ-iu",
+      "tipVi": "Tên chữ nghĩa là \"hai chữ U\". Âm /w/ phải tròn môi.",
+      "sounds": [
+        {
+          "ipa": "/w/",
+          "hintVi": "quờ, tròn môi",
+          "word": "work",
+          "wordIpa": "/wɝk/",
+          "meaningVi": "làm việc"
+        }
+      ]
+    },
+    {
+      "letter": "X",
+      "nameIpa": "/ɛks/",
+      "nameHintVi": "éc(x)",
+      "tipVi": "Cuối từ thường đọc /ks/.",
+      "sounds": [
+        {
+          "ipa": "/ks/",
+          "hintVi": "k + x",
+          "word": "fix",
+          "wordIpa": "/fɪks/",
+          "meaningVi": "sửa"
+        }
+      ]
+    },
+    {
+      "letter": "Y",
+      "nameIpa": "/waɪ/",
+      "nameHintVi": "quai",
+      "tipVi": "Đầu từ là phụ âm, cuối từ là nguyên âm.",
+      "sounds": [
+        {
+          "ipa": "/j/",
+          "hintVi": "i lướt nhanh",
+          "word": "yes",
+          "wordIpa": "/jɛs/",
+          "meaningVi": "vâng, có"
+        },
+        {
+          "ipa": "/aɪ/",
+          "hintVi": "ai",
+          "word": "my",
+          "wordIpa": "/maɪ/",
+          "meaningVi": "của tôi"
+        },
+        {
+          "ipa": "/i/",
+          "hintVi": "i",
+          "word": "city",
+          "wordIpa": "/ˈsɪti/",
+          "meaningVi": "thành phố"
+        }
+      ]
+    },
+    {
+      "letter": "Z",
+      "nameIpa": "/zi/",
+      "nameHintVi": "zi, có rung",
+      "tipVi": "Người Mỹ đọc là \"zi\", người Anh đọc là \"zét\".",
+      "sounds": [
+        {
+          "ipa": "/z/",
+          "hintVi": "zờ, có rung",
+          "word": "zero",
+          "wordIpa": "/ˈzɪroʊ/",
+          "meaningVi": "số không"
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "group": "ShortVowel",
+      "pattern": "a",
+      "ipa": "/æ/",
+      "hintVi": "a bẹt",
+      "ruleVi": "Chữ a nằm giữa hai phụ âm thường đọc /æ/: miệng mở rộng sang hai bên.",
+      "words": [
+        {
+          "parts": "m-a-p",
+          "sounds": "m-æ-p",
+          "meaningVi": "bản đồ"
+        },
+        {
+          "parts": "b-a-g",
+          "sounds": "b-æ-ɡ",
+          "meaningVi": "cái túi"
+        },
+        {
+          "parts": "p-l-a-n",
+          "sounds": "p-l-æ-n",
+          "meaningVi": "kế hoạch"
+        },
+        {
+          "parts": "b-a-ck",
+          "sounds": "b-æ-k",
+          "meaningVi": "phía sau"
+        }
+      ]
+    },
+    {
+      "group": "ShortVowel",
+      "pattern": "e",
+      "ipa": "/ɛ/",
+      "hintVi": "e",
+      "ruleVi": "Chữ e nằm giữa hai phụ âm thường đọc /ɛ/, gần giống \"e\" tiếng Việt.",
+      "words": [
+        {
+          "parts": "t-e-n",
+          "sounds": "t-ɛ-n",
+          "meaningVi": "số mười"
+        },
+        {
+          "parts": "d-e-s-k",
+          "sounds": "d-ɛ-s-k",
+          "meaningVi": "bàn làm việc"
+        },
+        {
+          "parts": "n-e-x-t",
+          "sounds": "n-ɛ-ks-t",
+          "meaningVi": "tiếp theo"
+        },
+        {
+          "parts": "t-e-s-t",
+          "sounds": "t-ɛ-s-t",
+          "meaningVi": "kiểm tra"
+        }
+      ]
+    },
+    {
+      "group": "ShortVowel",
+      "pattern": "i",
+      "ipa": "/ɪ/",
+      "hintVi": "i ngắn",
+      "ruleVi": "Đọc ngắn và thả lỏng, gần giữa \"i\" và \"ê\". Đừng kéo dài thành /i/.",
+      "words": [
+        {
+          "parts": "s-i-t",
+          "sounds": "s-ɪ-t",
+          "meaningVi": "ngồi"
+        },
+        {
+          "parts": "b-i-g",
+          "sounds": "b-ɪ-ɡ",
+          "meaningVi": "to, lớn"
+        },
+        {
+          "parts": "l-i-s-t",
+          "sounds": "l-ɪ-s-t",
+          "meaningVi": "danh sách"
+        },
+        {
+          "parts": "f-i-x",
+          "sounds": "f-ɪ-ks",
+          "meaningVi": "sửa"
+        }
+      ]
+    },
+    {
+      "group": "ShortVowel",
+      "pattern": "o",
+      "ipa": "/ɑ/",
+      "hintVi": "a, miệng mở to",
+      "ruleVi": "Giọng Mỹ đọc o ngắn là /ɑ/, nghe gần như \"a\", không phải \"o\".",
+      "words": [
+        {
+          "parts": "h-o-t",
+          "sounds": "h-ɑ-t",
+          "meaningVi": "nóng"
+        },
+        {
+          "parts": "j-o-b",
+          "sounds": "dʒ-ɑ-b",
+          "meaningVi": "công việc"
+        },
+        {
+          "parts": "s-t-o-p",
+          "sounds": "s-t-ɑ-p",
+          "meaningVi": "dừng lại"
+        },
+        {
+          "parts": "b-o-x",
+          "sounds": "b-ɑ-ks",
+          "meaningVi": "cái hộp"
+        }
+      ]
+    },
+    {
+      "group": "ShortVowel",
+      "pattern": "u",
+      "ipa": "/ʌ/",
+      "hintVi": "ă/â ngắn",
+      "ruleVi": "Miệng mở nhẹ, đọc ngắn và dứt khoát.",
+      "words": [
+        {
+          "parts": "c-u-p",
+          "sounds": "k-ʌ-p",
+          "meaningVi": "cái cốc"
+        },
+        {
+          "parts": "r-u-n",
+          "sounds": "r-ʌ-n",
+          "meaningVi": "chạy"
+        },
+        {
+          "parts": "l-u-n-ch",
+          "sounds": "l-ʌ-n-tʃ",
+          "meaningVi": "bữa trưa"
+        },
+        {
+          "parts": "m-u-s-t",
+          "sounds": "m-ʌ-s-t",
+          "meaningVi": "phải"
+        }
+      ]
+    },
+    {
+      "group": "SilentE",
+      "pattern": "a_e",
+      "ipa": "/eɪ/",
+      "hintVi": "êi",
+      "ruleVi": "Chữ e ở cuối bị câm và làm a đọc đúng như tên chữ A: êi.",
+      "words": [
+        {
+          "parts": "n-a-m-e",
+          "sounds": "n-eɪ-m-_",
+          "meaningVi": "tên"
+        },
+        {
+          "parts": "d-a-t-e",
+          "sounds": "d-eɪ-t-_",
+          "meaningVi": "ngày"
+        },
+        {
+          "parts": "m-a-k-e",
+          "sounds": "m-eɪ-k-_",
+          "meaningVi": "làm, tạo ra"
+        },
+        {
+          "parts": "s-a-v-e",
+          "sounds": "s-eɪ-v-_",
+          "meaningVi": "lưu, tiết kiệm"
+        }
+      ]
+    },
+    {
+      "group": "SilentE",
+      "pattern": "i_e",
+      "ipa": "/aɪ/",
+      "hintVi": "ai",
+      "ruleVi": "Chữ e câm làm i đọc như tên chữ I: ai. So sánh: sit /sɪt/ và site /saɪt/.",
+      "words": [
+        {
+          "parts": "t-i-m-e",
+          "sounds": "t-aɪ-m-_",
+          "meaningVi": "thời gian"
+        },
+        {
+          "parts": "f-i-l-e",
+          "sounds": "f-aɪ-l-_",
+          "meaningVi": "tệp, hồ sơ"
+        },
+        {
+          "parts": "l-i-n-e",
+          "sounds": "l-aɪ-n-_",
+          "meaningVi": "dòng, đường kẻ"
+        },
+        {
+          "parts": "s-i-t-e",
+          "sounds": "s-aɪ-t-_",
+          "meaningVi": "địa điểm, trang web"
+        }
+      ]
+    },
+    {
+      "group": "SilentE",
+      "pattern": "o_e",
+      "ipa": "/oʊ/",
+      "hintVi": "âu",
+      "ruleVi": "Chữ e câm làm o đọc như tên chữ O: âu.",
+      "words": [
+        {
+          "parts": "h-o-m-e",
+          "sounds": "h-oʊ-m-_",
+          "meaningVi": "nhà"
+        },
+        {
+          "parts": "n-o-t-e",
+          "sounds": "n-oʊ-t-_",
+          "meaningVi": "ghi chú"
+        },
+        {
+          "parts": "c-o-d-e",
+          "sounds": "k-oʊ-d-_",
+          "meaningVi": "mã, mã nguồn"
+        },
+        {
+          "parts": "ph-o-n-e",
+          "sounds": "f-oʊ-n-_",
+          "meaningVi": "điện thoại"
+        }
+      ]
+    },
+    {
+      "group": "SilentE",
+      "pattern": "u_e",
+      "ipa": "/ju/, /u/",
+      "hintVi": "iu hoặc u",
+      "ruleVi": "Chữ e câm làm u đọc là /ju/, hoặc /u/ sau r, l, t...",
+      "words": [
+        {
+          "parts": "c-u-t-e",
+          "sounds": "k-ju-t-_",
+          "meaningVi": "dễ thương"
+        },
+        {
+          "parts": "h-u-g-e",
+          "sounds": "h-ju-dʒ-_",
+          "meaningVi": "khổng lồ"
+        },
+        {
+          "parts": "r-u-l-e",
+          "sounds": "r-u-l-_",
+          "meaningVi": "quy tắc"
+        },
+        {
+          "parts": "t-u-n-e",
+          "sounds": "t-u-n-_",
+          "meaningVi": "giai điệu"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "ee",
+      "ipa": "/i/",
+      "hintVi": "i dài",
+      "ruleVi": "Hai chữ e đi liền gần như luôn đọc /i/ dài, môi kéo sang hai bên.",
+      "words": [
+        {
+          "parts": "s-ee",
+          "sounds": "s-i",
+          "meaningVi": "nhìn thấy"
+        },
+        {
+          "parts": "m-ee-t",
+          "sounds": "m-i-t",
+          "meaningVi": "gặp, họp"
+        },
+        {
+          "parts": "w-ee-k",
+          "sounds": "w-i-k",
+          "meaningVi": "tuần"
+        },
+        {
+          "parts": "n-ee-d",
+          "sounds": "n-i-d",
+          "meaningVi": "cần"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "ea",
+      "ipa": "/i/",
+      "hintVi": "i dài",
+      "ruleVi": "Thường đọc /i/. Ngoại lệ hay gặp: head, bread đọc /ɛ/ và great đọc /eɪ/.",
+      "words": [
+        {
+          "parts": "t-ea-m",
+          "sounds": "t-i-m",
+          "meaningVi": "đội, nhóm"
+        },
+        {
+          "parts": "r-ea-d",
+          "sounds": "r-i-d",
+          "meaningVi": "đọc"
+        },
+        {
+          "parts": "l-ea-d",
+          "sounds": "l-i-d",
+          "meaningVi": "dẫn dắt"
+        },
+        {
+          "parts": "s-p-ea-k",
+          "sounds": "s-p-i-k",
+          "meaningVi": "nói"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "ai, ay",
+      "ipa": "/eɪ/",
+      "hintVi": "êi",
+      "ruleVi": "ai thường nằm giữa từ, ay thường nằm cuối từ. Cả hai đọc /eɪ/.",
+      "words": [
+        {
+          "parts": "m-ai-l",
+          "sounds": "m-eɪ-l",
+          "meaningVi": "thư"
+        },
+        {
+          "parts": "w-ai-t",
+          "sounds": "w-eɪ-t",
+          "meaningVi": "chờ đợi"
+        },
+        {
+          "parts": "d-ay",
+          "sounds": "d-eɪ",
+          "meaningVi": "ngày"
+        },
+        {
+          "parts": "p-l-ay",
+          "sounds": "p-l-eɪ",
+          "meaningVi": "chơi"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "oa, ow",
+      "ipa": "/oʊ/",
+      "hintVi": "âu",
+      "ruleVi": "oa và ow có thể đọc /oʊ/. Riêng ow còn cách đọc /aʊ/ như trong now.",
+      "words": [
+        {
+          "parts": "r-oa-d",
+          "sounds": "r-oʊ-d",
+          "meaningVi": "con đường"
+        },
+        {
+          "parts": "l-oa-d",
+          "sounds": "l-oʊ-d",
+          "meaningVi": "tải, tải trọng"
+        },
+        {
+          "parts": "sh-ow",
+          "sounds": "ʃ-oʊ",
+          "meaningVi": "cho xem"
+        },
+        {
+          "parts": "g-r-ow",
+          "sounds": "ɡ-r-oʊ",
+          "meaningVi": "phát triển"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "ou, ow",
+      "ipa": "/aʊ/",
+      "hintVi": "ao",
+      "ruleVi": "Miệng mở to rồi tròn môi lại, gần giống \"ao\".",
+      "words": [
+        {
+          "parts": "h-ou-s-e",
+          "sounds": "h-aʊ-s-_",
+          "meaningVi": "ngôi nhà"
+        },
+        {
+          "parts": "l-ou-d",
+          "sounds": "l-aʊ-d",
+          "meaningVi": "to tiếng"
+        },
+        {
+          "parts": "n-ow",
+          "sounds": "n-aʊ",
+          "meaningVi": "bây giờ"
+        },
+        {
+          "parts": "d-ow-n",
+          "sounds": "d-aʊ-n",
+          "meaningVi": "xuống, ngừng hoạt động"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "oo",
+      "ipa": "/u/, /ʊ/",
+      "hintVi": "u dài hoặc u ngắn",
+      "ruleVi": "oo có hai cách đọc: /u/ dài (tool) và /ʊ/ ngắn (book). Trước k thường đọc ngắn.",
+      "words": [
+        {
+          "parts": "t-oo-l",
+          "sounds": "t-u-l",
+          "meaningVi": "công cụ"
+        },
+        {
+          "parts": "r-oo-m",
+          "sounds": "r-u-m",
+          "meaningVi": "căn phòng"
+        },
+        {
+          "parts": "b-oo-k",
+          "sounds": "b-ʊ-k",
+          "meaningVi": "quyển sách"
+        },
+        {
+          "parts": "l-oo-k",
+          "sounds": "l-ʊ-k",
+          "meaningVi": "nhìn"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "oi, oy",
+      "ipa": "/ɔɪ/",
+      "hintVi": "oi",
+      "ruleVi": "oi nằm giữa từ, oy nằm cuối từ.",
+      "words": [
+        {
+          "parts": "p-oi-n-t",
+          "sounds": "p-ɔɪ-n-t",
+          "meaningVi": "điểm, ý chính"
+        },
+        {
+          "parts": "j-oi-n",
+          "sounds": "dʒ-ɔɪ-n",
+          "meaningVi": "tham gia"
+        },
+        {
+          "parts": "b-oy",
+          "sounds": "b-ɔɪ",
+          "meaningVi": "cậu bé"
+        },
+        {
+          "parts": "t-oy",
+          "sounds": "t-ɔɪ",
+          "meaningVi": "đồ chơi"
+        }
+      ]
+    },
+    {
+      "group": "VowelTeam",
+      "pattern": "igh",
+      "ipa": "/aɪ/",
+      "hintVi": "ai",
+      "ruleVi": "Cụm igh đọc là /aɪ/, gh bị câm.",
+      "words": [
+        {
+          "parts": "r-igh-t",
+          "sounds": "r-aɪ-t",
+          "meaningVi": "đúng, bên phải"
+        },
+        {
+          "parts": "h-igh",
+          "sounds": "h-aɪ",
+          "meaningVi": "cao"
+        },
+        {
+          "parts": "l-igh-t",
+          "sounds": "l-aɪ-t",
+          "meaningVi": "ánh sáng"
+        },
+        {
+          "parts": "n-igh-t",
+          "sounds": "n-aɪ-t",
+          "meaningVi": "ban đêm"
+        }
+      ]
+    },
+    {
+      "group": "RControlled",
+      "pattern": "ar",
+      "ipa": "/ɑr/",
+      "hintVi": "a(r), cong lưỡi",
+      "ruleVi": "Đọc \"a\" mở to rồi cong lưỡi về sau.",
+      "words": [
+        {
+          "parts": "c-ar",
+          "sounds": "k-ɑr",
+          "meaningVi": "xe hơi"
+        },
+        {
+          "parts": "s-t-ar-t",
+          "sounds": "s-t-ɑr-t",
+          "meaningVi": "bắt đầu"
+        },
+        {
+          "parts": "p-ar-t",
+          "sounds": "p-ɑr-t",
+          "meaningVi": "phần"
+        },
+        {
+          "parts": "ch-ar-t",
+          "sounds": "tʃ-ɑr-t",
+          "meaningVi": "biểu đồ"
+        }
+      ]
+    },
+    {
+      "group": "RControlled",
+      "pattern": "er, ir, ur",
+      "ipa": "/ɝ/",
+      "hintVi": "ơ(r), cong lưỡi",
+      "ruleVi": "Ba cách viết này đọc giống nhau khi có trọng âm.",
+      "words": [
+        {
+          "parts": "h-er",
+          "sounds": "h-ɝ",
+          "meaningVi": "cô ấy (tân ngữ)"
+        },
+        {
+          "parts": "t-er-m",
+          "sounds": "t-ɝ-m",
+          "meaningVi": "thuật ngữ, kỳ hạn"
+        },
+        {
+          "parts": "f-ir-s-t",
+          "sounds": "f-ɝ-s-t",
+          "meaningVi": "đầu tiên"
+        },
+        {
+          "parts": "t-ur-n",
+          "sounds": "t-ɝ-n",
+          "meaningVi": "rẽ, lượt"
+        }
+      ]
+    },
+    {
+      "group": "RControlled",
+      "pattern": "or",
+      "ipa": "/ɔr/",
+      "hintVi": "o(r), cong lưỡi",
+      "ruleVi": "Tròn môi đọc \"o\" rồi cong lưỡi. Ngoại lệ: sau w thường đọc /ɝ/ như work, word.",
+      "words": [
+        {
+          "parts": "sh-or-t",
+          "sounds": "ʃ-ɔr-t",
+          "meaningVi": "ngắn"
+        },
+        {
+          "parts": "r-e-p-or-t",
+          "sounds": "r-ɪ-ˈp-ɔr-t",
+          "meaningVi": "báo cáo"
+        },
+        {
+          "parts": "f-or-m",
+          "sounds": "f-ɔr-m",
+          "meaningVi": "biểu mẫu"
+        },
+        {
+          "parts": "s-or-t",
+          "sounds": "s-ɔr-t",
+          "meaningVi": "sắp xếp"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "sh",
+      "ipa": "/ʃ/",
+      "hintVi": "s, tròn môi",
+      "ruleVi": "Chu môi và thổi hơi như khi ra hiệu im lặng: \"suỵt\".",
+      "words": [
+        {
+          "parts": "sh-i-p",
+          "sounds": "ʃ-ɪ-p",
+          "meaningVi": "con tàu"
+        },
+        {
+          "parts": "sh-o-p",
+          "sounds": "ʃ-ɑ-p",
+          "meaningVi": "cửa hàng"
+        },
+        {
+          "parts": "sh-a-r-e",
+          "sounds": "ʃ-ɛ-r-_",
+          "meaningVi": "chia sẻ"
+        },
+        {
+          "parts": "f-i-n-i-sh",
+          "sounds": "ˈf-ɪ-n-ɪ-ʃ",
+          "meaningVi": "hoàn thành"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "ch, tch",
+      "ipa": "/tʃ/",
+      "hintVi": "ch, bật hơi mạnh",
+      "ruleVi": "Gần \"ch\" tiếng Việt nhưng tròn môi và bật hơi mạnh hơn.",
+      "words": [
+        {
+          "parts": "ch-a-t",
+          "sounds": "tʃ-æ-t",
+          "meaningVi": "trò chuyện"
+        },
+        {
+          "parts": "ch-e-ck",
+          "sounds": "tʃ-ɛ-k",
+          "meaningVi": "kiểm tra"
+        },
+        {
+          "parts": "w-a-tch",
+          "sounds": "w-ɑ-tʃ",
+          "meaningVi": "xem, đồng hồ đeo tay"
+        },
+        {
+          "parts": "m-a-tch",
+          "sounds": "m-æ-tʃ",
+          "meaningVi": "khớp, trận đấu"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "th (không rung)",
+      "ipa": "/θ/",
+      "hintVi": "đặt lưỡi giữa hai răng, thổi hơi",
+      "ruleVi": "Đầu lưỡi ló nhẹ giữa hai hàm răng và thổi hơi, cổ họng không rung. Không đọc thành \"th\" tiếng Việt.",
+      "words": [
+        {
+          "parts": "th-i-n-k",
+          "sounds": "θ-ɪ-ŋ-k",
+          "meaningVi": "suy nghĩ"
+        },
+        {
+          "parts": "th-a-n-k",
+          "sounds": "θ-æ-ŋ-k",
+          "meaningVi": "cảm ơn"
+        },
+        {
+          "parts": "m-o-n-th",
+          "sounds": "m-ʌ-n-θ",
+          "meaningVi": "tháng"
+        },
+        {
+          "parts": "b-o-th",
+          "sounds": "b-oʊ-θ",
+          "meaningVi": "cả hai"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "th (có rung)",
+      "ipa": "/ð/",
+      "hintVi": "đặt lưỡi giữa hai răng, có rung",
+      "ruleVi": "Vị trí lưỡi như trên nhưng cổ họng rung. Hay gặp trong các từ ngắn.",
+      "words": [
+        {
+          "parts": "th-i-s",
+          "sounds": "ð-ɪ-s",
+          "meaningVi": "cái này"
+        },
+        {
+          "parts": "th-a-t",
+          "sounds": "ð-æ-t",
+          "meaningVi": "cái kia"
+        },
+        {
+          "parts": "th-e-n",
+          "sounds": "ð-ɛ-n",
+          "meaningVi": "sau đó"
+        },
+        {
+          "parts": "th-e-m",
+          "sounds": "ð-ɛ-m",
+          "meaningVi": "họ (tân ngữ)"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "ph",
+      "ipa": "/f/",
+      "hintVi": "phờ",
+      "ruleVi": "ph đọc giống f: răng trên chạm môi dưới.",
+      "words": [
+        {
+          "parts": "ph-o-t-o",
+          "sounds": "ˈf-oʊ-t-oʊ",
+          "meaningVi": "tấm ảnh"
+        },
+        {
+          "parts": "g-r-a-ph",
+          "sounds": "ɡ-r-æ-f",
+          "meaningVi": "đồ thị"
+        },
+        {
+          "parts": "ph-r-a-s-e",
+          "sounds": "f-r-eɪ-z-_",
+          "meaningVi": "cụm từ"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "ng",
+      "ipa": "/ŋ/",
+      "hintVi": "ng",
+      "ruleVi": "Giống \"ng\" cuối từ tiếng Việt, không thêm âm \"g\" phía sau.",
+      "words": [
+        {
+          "parts": "l-o-ng",
+          "sounds": "l-ɔ-ŋ",
+          "meaningVi": "dài"
+        },
+        {
+          "parts": "s-t-r-o-ng",
+          "sounds": "s-t-r-ɔ-ŋ",
+          "meaningVi": "mạnh"
+        },
+        {
+          "parts": "b-r-i-ng",
+          "sounds": "b-r-ɪ-ŋ",
+          "meaningVi": "mang đến"
+        },
+        {
+          "parts": "th-i-ng",
+          "sounds": "θ-ɪ-ŋ",
+          "meaningVi": "đồ vật, điều"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "ck",
+      "ipa": "/k/",
+      "hintVi": "c(k)",
+      "ruleVi": "ck nằm sau nguyên âm ngắn và chỉ đọc một âm /k/.",
+      "words": [
+        {
+          "parts": "c-l-i-ck",
+          "sounds": "k-l-ɪ-k",
+          "meaningVi": "nhấp chuột"
+        },
+        {
+          "parts": "ch-e-ck",
+          "sounds": "tʃ-ɛ-k",
+          "meaningVi": "kiểm tra"
+        },
+        {
+          "parts": "l-o-ck",
+          "sounds": "l-ɑ-k",
+          "meaningVi": "khóa"
+        },
+        {
+          "parts": "t-r-a-ck",
+          "sounds": "t-r-æ-k",
+          "meaningVi": "theo dõi"
+        }
+      ]
+    },
+    {
+      "group": "ConsonantDigraph",
+      "pattern": "qu",
+      "ipa": "/kw/",
+      "hintVi": "quờ",
+      "ruleVi": "q luôn đi với u và đọc thành /kw/.",
+      "words": [
+        {
+          "parts": "qu-i-ck",
+          "sounds": "kw-ɪ-k",
+          "meaningVi": "nhanh"
+        },
+        {
+          "parts": "qu-i-t",
+          "sounds": "kw-ɪ-t",
+          "meaningVi": "thoát, bỏ"
+        },
+        {
+          "parts": "qu-i-t-e",
+          "sounds": "kw-aɪ-t-_",
+          "meaningVi": "khá là"
+        }
+      ]
+    },
+    {
+      "group": "SilentLetter",
+      "pattern": "kn",
+      "ipa": "/n/",
+      "hintVi": "n (k câm)",
+      "ruleVi": "Ở đầu từ, k đứng trước n bị câm.",
+      "words": [
+        {
+          "parts": "kn-ow",
+          "sounds": "n-oʊ",
+          "meaningVi": "biết"
+        },
+        {
+          "parts": "kn-ee",
+          "sounds": "n-i",
+          "meaningVi": "đầu gối"
+        },
+        {
+          "parts": "kn-o-ck",
+          "sounds": "n-ɑ-k",
+          "meaningVi": "gõ cửa"
+        },
+        {
+          "parts": "kn-i-f-e",
+          "sounds": "n-aɪ-f-_",
+          "meaningVi": "con dao"
+        }
+      ]
+    },
+    {
+      "group": "SilentLetter",
+      "pattern": "wr",
+      "ipa": "/r/",
+      "hintVi": "r (w câm)",
+      "ruleVi": "Ở đầu từ, w đứng trước r bị câm.",
+      "words": [
+        {
+          "parts": "wr-i-t-e",
+          "sounds": "r-aɪ-t-_",
+          "meaningVi": "viết"
+        },
+        {
+          "parts": "wr-o-ng",
+          "sounds": "r-ɔ-ŋ",
+          "meaningVi": "sai"
+        },
+        {
+          "parts": "wr-a-p",
+          "sounds": "r-æ-p",
+          "meaningVi": "gói, bọc"
+        },
+        {
+          "parts": "wr-i-s-t",
+          "sounds": "r-ɪ-s-t",
+          "meaningVi": "cổ tay"
+        }
+      ]
+    },
+    {
+      "group": "SilentLetter",
+      "pattern": "mb",
+      "ipa": "/m/",
+      "hintVi": "m (b câm)",
+      "ruleVi": "Ở cuối từ, b đứng sau m bị câm.",
+      "words": [
+        {
+          "parts": "c-l-i-mb",
+          "sounds": "k-l-aɪ-m",
+          "meaningVi": "leo"
+        },
+        {
+          "parts": "th-u-mb",
+          "sounds": "θ-ʌ-m",
+          "meaningVi": "ngón tay cái"
+        },
+        {
+          "parts": "l-a-mb",
+          "sounds": "l-æ-m",
+          "meaningVi": "cừu non"
+        }
+      ]
+    },
+    {
+      "group": "Ending",
+      "pattern": "-ed đọc /t/",
+      "ipa": "/t/",
+      "hintVi": "(t) nhẹ",
+      "ruleVi": "Sau các âm không rung như p, k, f, s, ʃ, tʃ thì -ed đọc /t/, không thêm âm tiết.",
+      "words": [
+        {
+          "parts": "w-or-k-ed",
+          "sounds": "w-ɝ-k-t",
+          "meaningVi": "đã làm việc"
+        },
+        {
+          "parts": "h-e-l-p-ed",
+          "sounds": "h-ɛ-l-p-t",
+          "meaningVi": "đã giúp"
+        },
+        {
+          "parts": "f-i-x-ed",
+          "sounds": "f-ɪ-ks-t",
+          "meaningVi": "đã sửa"
+        }
+      ]
+    },
+    {
+      "group": "Ending",
+      "pattern": "-ed đọc /d/",
+      "ipa": "/d/",
+      "hintVi": "(đ) nhẹ",
+      "ruleVi": "Sau nguyên âm và các phụ âm có rung thì -ed đọc /d/, không thêm âm tiết.",
+      "words": [
+        {
+          "parts": "p-l-ay-ed",
+          "sounds": "p-l-eɪ-d",
+          "meaningVi": "đã chơi"
+        },
+        {
+          "parts": "c-a-ll-ed",
+          "sounds": "k-ɔ-l-d",
+          "meaningVi": "đã gọi"
+        },
+        {
+          "parts": "j-oi-n-ed",
+          "sounds": "dʒ-ɔɪ-n-d",
+          "meaningVi": "đã tham gia"
+        }
+      ]
+    },
+    {
+      "group": "Ending",
+      "pattern": "-ed đọc /ɪd/",
+      "ipa": "/ɪd/",
+      "hintVi": "ịt/ịđ",
+      "ruleVi": "Chỉ khi động từ kết thúc bằng âm /t/ hoặc /d/, -ed mới đọc thành một âm tiết riêng.",
+      "words": [
+        {
+          "parts": "n-ee-d-ed",
+          "sounds": "ˈn-i-d-ɪd",
+          "meaningVi": "đã cần"
+        },
+        {
+          "parts": "w-ai-t-ed",
+          "sounds": "ˈw-eɪ-t-ɪd",
+          "meaningVi": "đã chờ"
+        },
+        {
+          "parts": "s-t-ar-t-ed",
+          "sounds": "ˈs-t-ɑr-t-ɪd",
+          "meaningVi": "đã bắt đầu"
+        }
+      ]
+    },
+    {
+      "group": "Ending",
+      "pattern": "-s, -es",
+      "ipa": "/s/, /z/, /ɪz/",
+      "hintVi": "x, z hoặc ịz",
+      "ruleVi": "Sau âm không rung đọc /s/, sau âm có rung đọc /z/, sau s, z, ʃ, tʃ, dʒ đọc /ɪz/.",
+      "words": [
+        {
+          "parts": "b-oo-k-s",
+          "sounds": "b-ʊ-k-s",
+          "meaningVi": "những quyển sách"
+        },
+        {
+          "parts": "c-a-ll-s",
+          "sounds": "k-ɔ-l-z",
+          "meaningVi": "những cuộc gọi"
+        },
+        {
+          "parts": "b-o-x-es",
+          "sounds": "ˈb-ɑ-ks-ɪz",
+          "meaningVi": "những cái hộp"
+        }
+      ]
+    },
+    {
+      "group": "Ending",
+      "pattern": "-tion",
+      "ipa": "/ʃən/",
+      "hintVi": "sần",
+      "ruleVi": "Đuôi -tion đọc là /ʃən/, trọng âm rơi ngay trước nó.",
+      "words": [
+        {
+          "parts": "s-t-a-tion",
+          "sounds": "ˈs-t-eɪ-ʃən",
+          "meaningVi": "nhà ga, trạm"
+        },
+        {
+          "parts": "a-c-tion",
+          "sounds": "ˈæ-k-ʃən",
+          "meaningVi": "hành động"
+        },
+        {
+          "parts": "o-p-tion",
+          "sounds": "ˈɑ-p-ʃən",
+          "meaningVi": "lựa chọn"
+        }
+      ]
+    }
+  ],
+  "families": [
+    {
+      "root": "manage",
+      "meaningVi": "quản lý",
+      "topic": "ItManagerInterview",
+      "noteVi": "Trọng âm giữ nguyên ở âm tiết đầu trong cả họ từ: MA-nage.",
+      "members": [
+        {
+          "word": "manage",
+          "partOfSpeech": "verb",
+          "ipa": "/ˈmænɪdʒ/",
+          "pronunciationHintVi": "MA-nịch(j)",
+          "meaningVi": "quản lý; xoay xở được",
+          "example": {
+            "english": "I manage a team of eight engineers.",
+            "vietnamese": "Tôi quản lý một nhóm tám kỹ sư."
+          }
+        },
+        {
+          "word": "manager",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈmænɪdʒər/",
+          "pronunciationHintVi": "MA-nị-jờ",
+          "meaningVi": "người quản lý",
+          "example": {
+            "english": "My manager approved the plan.",
+            "vietnamese": "Quản lý của tôi đã duyệt kế hoạch."
+          }
+        },
+        {
+          "word": "management",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈmænɪdʒmənt/",
+          "pronunciationHintVi": "MA-nịch-mần(t)",
+          "meaningVi": "sự quản lý; ban quản lý",
+          "example": {
+            "english": "Good management builds trust.",
+            "vietnamese": "Quản lý tốt tạo dựng niềm tin."
+          }
+        },
+        {
+          "word": "manageable",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈmænɪdʒəbəl/",
+          "pronunciationHintVi": "MA-nị-jờ-bồ",
+          "meaningVi": "có thể xoay xở được",
+          "example": {
+            "english": "The workload is manageable.",
+            "vietnamese": "Khối lượng công việc này vẫn xoay xở được."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "supervise",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/ˈsupərˌvaɪz/",
+          "meaningVi": "giám sát"
+        },
+        {
+          "word": "lead",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/lid/",
+          "meaningVi": "dẫn dắt"
+        }
+      ]
+    },
+    {
+      "root": "decide",
+      "meaningVi": "quyết định",
+      "topic": "ItManagerInterview",
+      "noteVi": "Âm /d/ cuối của decide đổi thành /ʒ/ trong decision và /s/ trong decisive.",
+      "members": [
+        {
+          "word": "decide",
+          "partOfSpeech": "verb",
+          "ipa": "/dɪˈsaɪd/",
+          "pronunciationHintVi": "đi-XAI(D)",
+          "meaningVi": "quyết định",
+          "example": {
+            "english": "We decided to move to the cloud.",
+            "vietnamese": "Chúng tôi quyết định chuyển lên đám mây."
+          }
+        },
+        {
+          "word": "decision",
+          "partOfSpeech": "noun",
+          "ipa": "/dɪˈsɪʒən/",
+          "pronunciationHintVi": "đi-XI-zhần",
+          "meaningVi": "quyết định",
+          "example": {
+            "english": "It was a difficult decision.",
+            "vietnamese": "Đó là một quyết định khó khăn."
+          }
+        },
+        {
+          "word": "decisive",
+          "partOfSpeech": "adjective",
+          "ipa": "/dɪˈsaɪsɪv/",
+          "pronunciationHintVi": "đi-XAI-xịv",
+          "meaningVi": "quyết đoán",
+          "example": {
+            "english": "A leader must be decisive in a crisis.",
+            "vietnamese": "Người lãnh đạo phải quyết đoán khi có khủng hoảng."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "choose",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/tʃuz/",
+          "meaningVi": "lựa chọn"
+        },
+        {
+          "word": "hesitate",
+          "relationVi": "trái nghĩa",
+          "ipa": "/ˈhɛzəˌteɪt/",
+          "meaningVi": "do dự"
+        }
+      ]
+    },
+    {
+      "root": "communicate",
+      "meaningVi": "giao tiếp",
+      "topic": "ItManagerInterview",
+      "noteVi": "Đuôi -tion kéo trọng âm về âm tiết ngay trước nó: communi-CA-tion.",
+      "members": [
+        {
+          "word": "communicate",
+          "partOfSpeech": "verb",
+          "ipa": "/kəˈmjunəˌkeɪt/",
+          "pronunciationHintVi": "cờ-MIU-nờ-kêi(t)",
+          "meaningVi": "giao tiếp, truyền đạt",
+          "example": {
+            "english": "We communicate by email every day.",
+            "vietnamese": "Chúng tôi trao đổi qua email mỗi ngày."
+          }
+        },
+        {
+          "word": "communication",
+          "partOfSpeech": "noun",
+          "ipa": "/kəˌmjunəˈkeɪʃən/",
+          "pronunciationHintVi": "cờ-miu-nờ-KÊI-sần",
+          "meaningVi": "sự giao tiếp",
+          "example": {
+            "english": "Clear communication saves time.",
+            "vietnamese": "Giao tiếp rõ ràng giúp tiết kiệm thời gian."
+          }
+        },
+        {
+          "word": "communicative",
+          "partOfSpeech": "adjective",
+          "ipa": "/kəˈmjunəkətɪv/",
+          "pronunciationHintVi": "cờ-MIU-nờ-cờ-tịv",
+          "meaningVi": "cởi mở, thích trao đổi",
+          "example": {
+            "english": "She is friendly and communicative.",
+            "vietnamese": "Cô ấy thân thiện và cởi mở."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "explain",
+          "relationVi": "liên quan",
+          "ipa": "/ɪkˈspleɪn/",
+          "meaningVi": "giải thích"
+        },
+        {
+          "word": "share",
+          "relationVi": "liên quan",
+          "ipa": "/ʃɛr/",
+          "meaningVi": "chia sẻ"
+        }
+      ]
+    },
+    {
+      "root": "apply",
+      "meaningVi": "ứng tuyển; áp dụng",
+      "topic": "ItManagerInterview",
+      "noteVi": "Chữ y đổi thành i trước các đuôi: apply, applied, application.",
+      "members": [
+        {
+          "word": "apply",
+          "partOfSpeech": "verb",
+          "ipa": "/əˈplaɪ/",
+          "pronunciationHintVi": "ờ-PLAI",
+          "meaningVi": "ứng tuyển; áp dụng",
+          "example": {
+            "english": "I'd like to apply for this position.",
+            "vietnamese": "Tôi muốn ứng tuyển vị trí này."
+          }
+        },
+        {
+          "word": "applicant",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈæplɪkənt/",
+          "pronunciationHintVi": "A-pli-cần(t)",
+          "meaningVi": "người ứng tuyển",
+          "example": {
+            "english": "We interviewed five applicants.",
+            "vietnamese": "Chúng tôi đã phỏng vấn năm ứng viên."
+          }
+        },
+        {
+          "word": "application",
+          "partOfSpeech": "noun",
+          "ipa": "/ˌæplɪˈkeɪʃən/",
+          "pronunciationHintVi": "a-pli-KÊI-sần",
+          "meaningVi": "đơn ứng tuyển; ứng dụng",
+          "example": {
+            "english": "The application runs on two servers.",
+            "vietnamese": "Ứng dụng chạy trên hai máy chủ."
+          }
+        },
+        {
+          "word": "applicable",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈæplɪkəbəl/",
+          "pronunciationHintVi": "A-pli-cờ-bồ",
+          "meaningVi": "có thể áp dụng",
+          "example": {
+            "english": "This rule is not applicable to contractors.",
+            "vietnamese": "Quy định này không áp dụng cho nhân viên hợp đồng."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "candidate",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/ˈkændəˌdeɪt/",
+          "meaningVi": "ứng viên"
+        },
+        {
+          "word": "résumé",
+          "relationVi": "liên quan",
+          "ipa": "/ˈrɛzəˌmeɪ/",
+          "meaningVi": "sơ yếu lý lịch"
+        }
+      ]
+    },
+    {
+      "root": "lead",
+      "meaningVi": "dẫn dắt",
+      "topic": "ItManagerInterview",
+      "noteVi": "ea đọc /i/ dài. Đừng nhầm với lead /lɛd/ nghĩa là chì.",
+      "members": [
+        {
+          "word": "lead",
+          "partOfSpeech": "verb",
+          "ipa": "/lid/",
+          "pronunciationHintVi": "li(d)",
+          "meaningVi": "dẫn dắt, lãnh đạo",
+          "example": {
+            "english": "I led the migration project.",
+            "vietnamese": "Tôi đã dẫn dắt dự án chuyển đổi."
+          }
+        },
+        {
+          "word": "leader",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈlidər/",
+          "pronunciationHintVi": "LI-đờ",
+          "meaningVi": "người lãnh đạo",
+          "example": {
+            "english": "A good leader listens first.",
+            "vietnamese": "Người lãnh đạo giỏi biết lắng nghe trước."
+          }
+        },
+        {
+          "word": "leading",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈlidɪŋ/",
+          "pronunciationHintVi": "LI-đing",
+          "meaningVi": "hàng đầu",
+          "example": {
+            "english": "They are a leading software company.",
+            "vietnamese": "Họ là một công ty phần mềm hàng đầu."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "guide",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/ɡaɪd/",
+          "meaningVi": "hướng dẫn"
+        },
+        {
+          "word": "follow",
+          "relationVi": "trái nghĩa",
+          "ipa": "/ˈfɑloʊ/",
+          "meaningVi": "đi theo"
+        }
+      ]
+    },
+    {
+      "root": "improve",
+      "meaningVi": "cải thiện",
+      "topic": "ItManagerInterview",
+      "noteVi": "Chữ o trong improve đọc /u/ dài: im-PRUV. Trọng âm giữ nguyên trong cả họ từ.",
+      "members": [
+        {
+          "word": "improve",
+          "partOfSpeech": "verb",
+          "ipa": "/ɪmˈpruv/",
+          "pronunciationHintVi": "im-PRU(V)",
+          "meaningVi": "cải thiện",
+          "example": {
+            "english": "We improved response time by 30 percent.",
+            "vietnamese": "Chúng tôi đã cải thiện thời gian phản hồi 30 phần trăm."
+          }
+        },
+        {
+          "word": "improvement",
+          "partOfSpeech": "noun",
+          "ipa": "/ɪmˈpruvmənt/",
+          "pronunciationHintVi": "im-PRU(V)-mần(t)",
+          "meaningVi": "sự cải thiện",
+          "example": {
+            "english": "I see a big improvement in quality.",
+            "vietnamese": "Tôi thấy chất lượng cải thiện rõ rệt."
+          }
+        },
+        {
+          "word": "improved",
+          "partOfSpeech": "adjective",
+          "ipa": "/ɪmˈpruvd/",
+          "pronunciationHintVi": "im-PRU(V-Đ)",
+          "meaningVi": "đã được cải thiện",
+          "example": {
+            "english": "The improved version is much faster.",
+            "vietnamese": "Phiên bản cải tiến nhanh hơn nhiều."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "enhance",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/ɪnˈhæns/",
+          "meaningVi": "nâng cao"
+        },
+        {
+          "word": "worsen",
+          "relationVi": "trái nghĩa",
+          "ipa": "/ˈwɝsən/",
+          "meaningVi": "làm xấu đi"
+        }
+      ]
+    },
+    {
+      "root": "analyze",
+      "meaningVi": "phân tích",
+      "topic": "ItManagerInterview",
+      "noteVi": "Trọng âm di chuyển: A-na-lyze, a-NA-ly-sis, ana-LY-ti-cal.",
+      "members": [
+        {
+          "word": "analyze",
+          "partOfSpeech": "verb",
+          "ipa": "/ˈænəˌlaɪz/",
+          "pronunciationHintVi": "A-nờ-lai(z)",
+          "meaningVi": "phân tích",
+          "example": {
+            "english": "We analyze the logs every morning.",
+            "vietnamese": "Chúng tôi phân tích nhật ký hệ thống mỗi sáng."
+          }
+        },
+        {
+          "word": "analysis",
+          "partOfSpeech": "noun",
+          "ipa": "/əˈnæləsɪs/",
+          "pronunciationHintVi": "ờ-NA-lờ-xịt(x)",
+          "meaningVi": "sự phân tích",
+          "example": {
+            "english": "The analysis shows a memory problem.",
+            "vietnamese": "Bản phân tích cho thấy có vấn đề về bộ nhớ."
+          }
+        },
+        {
+          "word": "analyst",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈænəlɪst/",
+          "pronunciationHintVi": "A-nờ-lịt(xt)",
+          "meaningVi": "chuyên viên phân tích",
+          "example": {
+            "english": "She works as a data analyst.",
+            "vietnamese": "Cô ấy làm chuyên viên phân tích dữ liệu."
+          }
+        },
+        {
+          "word": "analytical",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˌænəˈlɪtɪkəl/",
+          "pronunciationHintVi": "a-nờ-LI-ti-cồ",
+          "meaningVi": "có tư duy phân tích",
+          "example": {
+            "english": "This job requires analytical skills.",
+            "vietnamese": "Công việc này đòi hỏi kỹ năng phân tích."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "examine",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/ɪɡˈzæmən/",
+          "meaningVi": "xem xét kỹ"
+        },
+        {
+          "word": "data",
+          "relationVi": "liên quan",
+          "ipa": "/ˈdeɪtə/",
+          "meaningVi": "dữ liệu"
+        }
+      ]
+    },
+    {
+      "root": "secure",
+      "meaningVi": "bảo mật, an toàn",
+      "topic": "OfficeEnglish",
+      "noteVi": "Thêm in- để tạo nghĩa trái ngược: secure, insecure.",
+      "members": [
+        {
+          "word": "secure",
+          "partOfSpeech": "adjective",
+          "ipa": "/sɪˈkjʊr/",
+          "pronunciationHintVi": "xi-KIU(R)",
+          "meaningVi": "an toàn, bảo mật",
+          "example": {
+            "english": "Please use a secure password.",
+            "vietnamese": "Vui lòng dùng mật khẩu an toàn."
+          }
+        },
+        {
+          "word": "security",
+          "partOfSpeech": "noun",
+          "ipa": "/sɪˈkjʊrəti/",
+          "pronunciationHintVi": "xi-KIU-rờ-ti",
+          "meaningVi": "an ninh, bảo mật",
+          "example": {
+            "english": "Security is everyone's job.",
+            "vietnamese": "Bảo mật là việc của tất cả mọi người."
+          }
+        },
+        {
+          "word": "securely",
+          "partOfSpeech": "adverb",
+          "ipa": "/sɪˈkjʊrli/",
+          "pronunciationHintVi": "xi-KIU(R)-li",
+          "meaningVi": "một cách an toàn",
+          "example": {
+            "english": "Store the backup securely.",
+            "vietnamese": "Hãy cất giữ bản sao lưu một cách an toàn."
+          }
+        },
+        {
+          "word": "insecure",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˌɪnsɪˈkjʊr/",
+          "pronunciationHintVi": "in-xi-KIU(R)",
+          "meaningVi": "không an toàn; thiếu tự tin",
+          "example": {
+            "english": "Public Wi-Fi is often insecure.",
+            "vietnamese": "Wi-Fi công cộng thường không an toàn."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "protect",
+          "relationVi": "liên quan",
+          "ipa": "/prəˈtɛkt/",
+          "meaningVi": "bảo vệ"
+        },
+        {
+          "word": "threat",
+          "relationVi": "liên quan",
+          "ipa": "/θrɛt/",
+          "meaningVi": "mối đe dọa"
+        }
+      ]
+    },
+    {
+      "root": "develop",
+      "meaningVi": "phát triển",
+      "topic": "OfficeEnglish",
+      "noteVi": "Trọng âm luôn ở âm tiết thứ hai: de-VE-lop.",
+      "members": [
+        {
+          "word": "develop",
+          "partOfSpeech": "verb",
+          "ipa": "/dɪˈvɛləp/",
+          "pronunciationHintVi": "đi-VE-lợp",
+          "meaningVi": "phát triển",
+          "example": {
+            "english": "We develop software for hospitals.",
+            "vietnamese": "Chúng tôi phát triển phần mềm cho bệnh viện."
+          }
+        },
+        {
+          "word": "developer",
+          "partOfSpeech": "noun",
+          "ipa": "/dɪˈvɛləpər/",
+          "pronunciationHintVi": "đi-VE-lờ-pờ",
+          "meaningVi": "lập trình viên",
+          "example": {
+            "english": "The developer fixed the bug.",
+            "vietnamese": "Lập trình viên đã sửa lỗi."
+          }
+        },
+        {
+          "word": "development",
+          "partOfSpeech": "noun",
+          "ipa": "/dɪˈvɛləpmənt/",
+          "pronunciationHintVi": "đi-VE-lợp-mần(t)",
+          "meaningVi": "sự phát triển",
+          "example": {
+            "english": "The new feature is still in development.",
+            "vietnamese": "Tính năng mới vẫn đang được phát triển."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "build",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/bɪld/",
+          "meaningVi": "xây dựng"
+        },
+        {
+          "word": "grow",
+          "relationVi": "liên quan",
+          "ipa": "/ɡroʊ/",
+          "meaningVi": "lớn lên, tăng trưởng"
+        }
+      ]
+    },
+    {
+      "root": "organize",
+      "meaningVi": "tổ chức",
+      "topic": "OfficeEnglish",
+      "noteVi": "Trọng âm chuyển khi thêm -tion: OR-ga-nize, or-ga-ni-ZA-tion.",
+      "members": [
+        {
+          "word": "organize",
+          "partOfSpeech": "verb",
+          "ipa": "/ˈɔrɡəˌnaɪz/",
+          "pronunciationHintVi": "O(R)-gờ-nai(z)",
+          "meaningVi": "tổ chức, sắp xếp",
+          "example": {
+            "english": "Can you organize the meeting?",
+            "vietnamese": "Bạn tổ chức cuộc họp được không?"
+          }
+        },
+        {
+          "word": "organization",
+          "partOfSpeech": "noun",
+          "ipa": "/ˌɔrɡənəˈzeɪʃən/",
+          "pronunciationHintVi": "o(r)-gờ-nờ-ZÊI-sần",
+          "meaningVi": "tổ chức",
+          "example": {
+            "english": "Our organization has three offices.",
+            "vietnamese": "Tổ chức của chúng tôi có ba văn phòng."
+          }
+        },
+        {
+          "word": "organized",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈɔrɡəˌnaɪzd/",
+          "pronunciationHintVi": "O(R)-gờ-nai(z-đ)",
+          "meaningVi": "ngăn nắp, có tổ chức",
+          "example": {
+            "english": "She is very organized.",
+            "vietnamese": "Cô ấy làm việc rất ngăn nắp."
+          }
+        },
+        {
+          "word": "organizer",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈɔrɡəˌnaɪzər/",
+          "pronunciationHintVi": "O(R)-gờ-nai-zờ",
+          "meaningVi": "người tổ chức",
+          "example": {
+            "english": "Ask the organizer for the link.",
+            "vietnamese": "Hãy hỏi người tổ chức để lấy đường link."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "arrange",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/əˈreɪndʒ/",
+          "meaningVi": "sắp xếp"
+        },
+        {
+          "word": "messy",
+          "relationVi": "trái nghĩa",
+          "ipa": "/ˈmɛsi/",
+          "meaningVi": "bừa bộn"
+        }
+      ]
+    },
+    {
+      "root": "connect",
+      "meaningVi": "kết nối",
+      "topic": "OfficeEnglish",
+      "noteVi": "Thêm dis- để tạo nghĩa ngược lại: connect, disconnect.",
+      "members": [
+        {
+          "word": "connect",
+          "partOfSpeech": "verb",
+          "ipa": "/kəˈnɛkt/",
+          "pronunciationHintVi": "cờ-NÉC(T)",
+          "meaningVi": "kết nối",
+          "example": {
+            "english": "I can't connect to the network.",
+            "vietnamese": "Tôi không kết nối được vào mạng."
+          }
+        },
+        {
+          "word": "connection",
+          "partOfSpeech": "noun",
+          "ipa": "/kəˈnɛkʃən/",
+          "pronunciationHintVi": "cờ-NÉC-sần",
+          "meaningVi": "sự kết nối",
+          "example": {
+            "english": "The connection is very slow today.",
+            "vietnamese": "Hôm nay kết nối rất chậm."
+          }
+        },
+        {
+          "word": "connected",
+          "partOfSpeech": "adjective",
+          "ipa": "/kəˈnɛktɪd/",
+          "pronunciationHintVi": "cờ-NÉC-tịđ",
+          "meaningVi": "đã kết nối",
+          "example": {
+            "english": "Are you connected to the VPN?",
+            "vietnamese": "Bạn đã kết nối VPN chưa?"
+          }
+        },
+        {
+          "word": "disconnect",
+          "partOfSpeech": "verb",
+          "ipa": "/ˌdɪskəˈnɛkt/",
+          "pronunciationHintVi": "đi(x)-cờ-NÉC(T)",
+          "meaningVi": "ngắt kết nối",
+          "example": {
+            "english": "Disconnect the cable first.",
+            "vietnamese": "Hãy rút cáp ra trước."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "link",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/lɪŋk/",
+          "meaningVi": "liên kết"
+        },
+        {
+          "word": "network",
+          "relationVi": "liên quan",
+          "ipa": "/ˈnɛtˌwɝk/",
+          "meaningVi": "mạng"
+        }
+      ]
+    },
+    {
+      "root": "reply",
+      "meaningVi": "trả lời",
+      "topic": "OfficeEnglish",
+      "noteVi": "Các từ dùng khi viết email và phản hồi công việc; respond trang trọng hơn reply.",
+      "members": [
+        {
+          "word": "reply",
+          "partOfSpeech": "verb",
+          "ipa": "/rɪˈplaɪ/",
+          "pronunciationHintVi": "ri-PLAI",
+          "meaningVi": "trả lời",
+          "example": {
+            "english": "Please reply by Friday.",
+            "vietnamese": "Vui lòng trả lời trước thứ Sáu."
+          }
+        },
+        {
+          "word": "respond",
+          "partOfSpeech": "verb",
+          "ipa": "/rɪˈspɑnd/",
+          "pronunciationHintVi": "ri-XPAN(Đ)",
+          "meaningVi": "phản hồi",
+          "example": {
+            "english": "They responded within an hour.",
+            "vietnamese": "Họ đã phản hồi trong vòng một giờ."
+          }
+        },
+        {
+          "word": "response",
+          "partOfSpeech": "noun",
+          "ipa": "/rɪˈspɑns/",
+          "pronunciationHintVi": "ri-XPAN(X)",
+          "meaningVi": "sự phản hồi",
+          "example": {
+            "english": "Thank you for your quick response.",
+            "vietnamese": "Cảm ơn bạn đã phản hồi nhanh."
+          }
+        },
+        {
+          "word": "responsive",
+          "partOfSpeech": "adjective",
+          "ipa": "/rɪˈspɑnsɪv/",
+          "pronunciationHintVi": "ri-XPAN-xịv",
+          "meaningVi": "phản hồi nhanh",
+          "example": {
+            "english": "The support team is very responsive.",
+            "vietnamese": "Đội hỗ trợ phản hồi rất nhanh."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "answer",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/ˈænsər/",
+          "meaningVi": "trả lời"
+        },
+        {
+          "word": "ignore",
+          "relationVi": "trái nghĩa",
+          "ipa": "/ɪɡˈnɔr/",
+          "meaningVi": "phớt lờ"
+        }
+      ]
+    },
+    {
+      "root": "help",
+      "meaningVi": "giúp đỡ",
+      "topic": "DailyCommunication",
+      "noteVi": "Đuôi -ful nghĩa là \"có\", đuôi -less nghĩa là \"không có\": helpful, helpless.",
+      "members": [
+        {
+          "word": "help",
+          "partOfSpeech": "verb",
+          "ipa": "/hɛlp/",
+          "pronunciationHintVi": "heo(p)",
+          "meaningVi": "giúp đỡ",
+          "example": {
+            "english": "Can you help me with this form?",
+            "vietnamese": "Bạn giúp tôi điền mẫu đơn này được không?"
+          }
+        },
+        {
+          "word": "helpful",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈhɛlpfəl/",
+          "pronunciationHintVi": "HEO(P)-phồ",
+          "meaningVi": "hữu ích, hay giúp đỡ",
+          "example": {
+            "english": "Your advice was really helpful.",
+            "vietnamese": "Lời khuyên của bạn thật sự hữu ích."
+          }
+        },
+        {
+          "word": "helpless",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈhɛlpləs/",
+          "pronunciationHintVi": "HEO(P)-lợ(x)",
+          "meaningVi": "bất lực",
+          "example": {
+            "english": "I felt helpless without my phone.",
+            "vietnamese": "Tôi thấy bất lực khi không có điện thoại."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "support",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/səˈpɔrt/",
+          "meaningVi": "hỗ trợ"
+        },
+        {
+          "word": "assist",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/əˈsɪst/",
+          "meaningVi": "trợ giúp"
+        }
+      ]
+    },
+    {
+      "root": "use",
+      "meaningVi": "sử dụng",
+      "topic": "DailyCommunication",
+      "noteVi": "Động từ use đọc /juz/ (có rung), danh từ use đọc /jus/ (không rung).",
+      "members": [
+        {
+          "word": "use",
+          "partOfSpeech": "verb",
+          "ipa": "/juz/",
+          "pronunciationHintVi": "iu(z)",
+          "meaningVi": "sử dụng",
+          "example": {
+            "english": "I use this app every day.",
+            "vietnamese": "Tôi dùng ứng dụng này mỗi ngày."
+          }
+        },
+        {
+          "word": "user",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈjuzər/",
+          "pronunciationHintVi": "IU-zờ",
+          "meaningVi": "người dùng",
+          "example": {
+            "english": "The user forgot her password.",
+            "vietnamese": "Người dùng đó quên mật khẩu."
+          }
+        },
+        {
+          "word": "useful",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈjusfəl/",
+          "pronunciationHintVi": "IU(X)-phồ",
+          "meaningVi": "hữu ích",
+          "example": {
+            "english": "This is a useful phrase.",
+            "vietnamese": "Đây là một cụm từ hữu ích."
+          }
+        },
+        {
+          "word": "useless",
+          "partOfSpeech": "adjective",
+          "ipa": "/ˈjusləs/",
+          "pronunciationHintVi": "IU(X)-lợ(x)",
+          "meaningVi": "vô dụng",
+          "example": {
+            "english": "The old map is useless now.",
+            "vietnamese": "Tấm bản đồ cũ giờ vô dụng rồi."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "practical",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/ˈpræktɪkəl/",
+          "meaningVi": "thực tế, thiết thực"
+        },
+        {
+          "word": "waste",
+          "relationVi": "liên quan",
+          "ipa": "/weɪst/",
+          "meaningVi": "lãng phí"
+        }
+      ]
+    },
+    {
+      "root": "invite",
+      "meaningVi": "mời",
+      "topic": "DailyCommunication",
+      "noteVi": "Chữ i thứ hai đổi âm: in-VITE đọc /aɪ/, in-vi-TA-tion đọc /ə/.",
+      "members": [
+        {
+          "word": "invite",
+          "partOfSpeech": "verb",
+          "ipa": "/ɪnˈvaɪt/",
+          "pronunciationHintVi": "in-VAI(T)",
+          "meaningVi": "mời",
+          "example": {
+            "english": "Thanks for inviting me to dinner.",
+            "vietnamese": "Cảm ơn bạn đã mời tôi ăn tối."
+          }
+        },
+        {
+          "word": "invitation",
+          "partOfSpeech": "noun",
+          "ipa": "/ˌɪnvəˈteɪʃən/",
+          "pronunciationHintVi": "in-vờ-TÊI-sần",
+          "meaningVi": "lời mời",
+          "example": {
+            "english": "I got an invitation to the wedding.",
+            "vietnamese": "Tôi nhận được lời mời dự đám cưới."
+          }
+        },
+        {
+          "word": "inviting",
+          "partOfSpeech": "adjective",
+          "ipa": "/ɪnˈvaɪtɪŋ/",
+          "pronunciationHintVi": "in-VAI-ting",
+          "meaningVi": "hấp dẫn, lôi cuốn",
+          "example": {
+            "english": "The cafe looks warm and inviting.",
+            "vietnamese": "Quán cà phê trông ấm cúng và lôi cuốn."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "guest",
+          "relationVi": "liên quan",
+          "ipa": "/ɡɛst/",
+          "meaningVi": "khách mời"
+        },
+        {
+          "word": "decline",
+          "relationVi": "trái nghĩa",
+          "ipa": "/dɪˈklaɪn/",
+          "meaningVi": "từ chối"
+        }
+      ]
+    },
+    {
+      "root": "travel",
+      "meaningVi": "đi lại, du lịch",
+      "topic": "DailyCommunication",
+      "noteVi": "Tiếng Anh Mỹ viết một chữ l: traveler, traveling.",
+      "members": [
+        {
+          "word": "travel",
+          "partOfSpeech": "verb",
+          "ipa": "/ˈtrævəl/",
+          "pronunciationHintVi": "TRA-vồ",
+          "meaningVi": "đi lại, du lịch",
+          "example": {
+            "english": "I travel for work twice a year.",
+            "vietnamese": "Tôi đi công tác hai lần mỗi năm."
+          }
+        },
+        {
+          "word": "traveler",
+          "partOfSpeech": "noun",
+          "ipa": "/ˈtrævələr/",
+          "pronunciationHintVi": "TRA-vờ-lờ",
+          "meaningVi": "người đi du lịch",
+          "example": {
+            "english": "Travelers must show a passport.",
+            "vietnamese": "Khách du lịch phải xuất trình hộ chiếu."
+          }
+        }
+      ],
+      "related": [
+        {
+          "word": "trip",
+          "relationVi": "đồng nghĩa",
+          "ipa": "/trɪp/",
+          "meaningVi": "chuyến đi"
+        },
+        {
+          "word": "luggage",
+          "relationVi": "liên quan",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "meaningVi": "hành lý"
+        },
+        {
+          "word": "flight",
+          "relationVi": "liên quan",
+          "ipa": "/flaɪt/",
+          "meaningVi": "chuyến bay"
+        }
+      ]
+    }
+  ]
+}

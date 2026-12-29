@@ -1,3 +1,4 @@
+using MyEnglishAI.Application.Pronunciation;
 using MyEnglishAI.Application.Quizzes;
 using MyEnglishAI.Application.Vocabulary;
 using MyEnglishAI.Domain;
@@ -8,8 +9,18 @@ public record ReviewViewModel(VocabularyItem? Current, int Remaining);
 
 public record VocabularyIndexViewModel(IReadOnlyList<VocabularyItem> Items, string? Search, Topic? Topic, bool AiEnabled);
 
-/// <summary>A speaker button; Slow adds a second button that reads slowly.</summary>
-public record SpeakModel(string Text, bool Slow = false);
+/// <summary>A speaker button; Slow adds a second button that reads slowly. Hidden keeps the text out of the label.</summary>
+public record SpeakModel(string Text, bool Slow = false, bool Hidden = false);
+
+/// <param name="Only">The pattern being practised, or null when patterns are mixed.</param>
+/// <param name="Response">The learner's answer, once given.</param>
+public record SpellingExerciseViewModel(SpellingExercise Exercise, int? Only, string? Response)
+{
+    public bool Answered => Response is not null;
+    public bool Correct => Response is not null && Exercise.IsCorrect(Response);
+}
+
+public record WordFamilyViewModel(WordFamilyList List, string? Search);
 
 /// <summary>One word on the add form. Validation happens in the Application layer.</summary>
 public class WordForm

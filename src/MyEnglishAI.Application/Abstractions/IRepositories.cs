@@ -45,3 +45,13 @@ public interface IConversationRepository
     Task<IReadOnlyList<ConversationSession>> GetRecentAsync(int count, CancellationToken ct = default);
     Task AddTurnAsync(ConversationMessage learner, ConversationMessage coach, StudyLog log, CancellationToken ct = default);
 }
+
+/// <summary>Built-in pronunciation lessons. They are read-only for the learner.</summary>
+public interface IPronunciationRepository
+{
+    Task<IReadOnlyList<AlphabetLetter>> GetLettersAsync(CancellationToken ct = default);
+    Task<IReadOnlyList<SpellingPattern>> GetPatternsAsync(CancellationToken ct = default);
+    Task<SpellingPattern?> GetPatternAsync(int id, CancellationToken ct = default);
+    Task<IReadOnlyList<WordFamily>> GetFamiliesAsync(CancellationToken ct = default);
+    Task<WordFamily?> GetFamilyAsync(int id, CancellationToken ct = default);
+}

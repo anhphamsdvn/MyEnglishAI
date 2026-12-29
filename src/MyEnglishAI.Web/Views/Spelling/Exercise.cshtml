@@ -1,0 +1,37 @@
+@model SpellingExerciseViewModel
+@using MyEnglishAI.Application.Pronunciation
+@{
+    ViewData["Title"] = "Luyện đánh vần";
+    var word = Model.Exercise.Word;
+}
+<h1>Luyện đánh vần</h1>
+<section class="panel">
+    <p class="muted">Bấm loa để nghe, rồi gõ lại từ tiếng Anh.</p>
+    <p class="quiz-prompt"><partial name="_Speak" model="new SpeakModel(word.Word, true, Hidden: !Model.Answered)" /> @word.MeaningVi</p>
+    @if (!Model.Answered)
+    {
+        <form class="form-row" asp-action="Answer" method="post">
+            <input type="hidden" name="id" value="@Model.Exercise.Pattern.Id" />
+            <input type="hidden" name="word" value="@Model.Exercise.WordIndex" />
+            <input type="hidden" name="only" value="@Model.Only" />
+            <input class="form-control grow" name="response" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false"
+                   maxlength="@SpellingService.MaxResponseLength" required autofocus aria-label="Từ bạn nghe được" />
+            <button class="btn btn-primary">Trả lời</button>
+        </form>
+        <details class="import">
+            <summary>Gợi ý phiên âm</summary>
+            <p class="ipa">@word.Ipa</p>
+        </details>
+    }
+    else
+    {
+        <div class="alert @(Model.Correct ? "alert-success" : "alert-danger")" role="status">
+            @(Model.Correct ? "Chính xác!" : $"Chưa đúng. Bạn viết: {Model.Response}. Đáp án: {word.Word}")
+        </div>
+        <partial name="_SplitWord" model="word" />
+        <p><strong lang="en">@word.Word</strong> <span class="ipa">@word.Ipa</span></p>
+        <p>Quy tắc <strong>@Model.Exercise.Pattern.Pattern</strong>: @Model.Exercise.Pattern.RuleVi</p>
+        <a class="btn btn-primary" asp-action="Practice" asp-route-only="@Model.Only" asp-route-previous="@word.Word" autofocus>Từ tiếp theo</a>
+    }
+</section>
+<a asp-action="Index">Xem lại các quy tắc</a>

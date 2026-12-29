@@ -22,6 +22,7 @@ public static class DependencyInjection
             .AddSingleton<IEnglishCoach, ClaudeEnglishCoach>()
             .AddSingleton<DatabaseInitializer>()
             .AddScoped<IVocabularyRepository, VocabularyRepository>()
+            .AddScoped<IPronunciationRepository, PronunciationRepository>()
             .AddScoped<IReviewRepository, ReviewRepository>()
             .AddScoped<IStudyLogRepository, StudyLogRepository>()
             .AddScoped<IWritingRepository, WritingRepository>()

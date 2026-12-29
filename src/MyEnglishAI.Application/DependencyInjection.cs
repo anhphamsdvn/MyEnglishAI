@@ -1,6 +1,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using MyEnglishAI.Application.Conversations;
 using MyEnglishAI.Application.Dashboard;
+using MyEnglishAI.Application.Pronunciation;
 using MyEnglishAI.Application.Quizzes;
 using MyEnglishAI.Application.Reviews;
 using MyEnglishAI.Application.Vocabulary;
@@ -15,6 +16,8 @@ public static class DependencyInjection
         .AddScoped<VocabularyService>()
         .AddScoped<ReviewService>()
         .AddScoped<QuizService>()
+        .AddScoped<SpellingService>()
+        .AddScoped<WordFamilyService>()
         .AddScoped<WritingService>()
         .AddScoped<ConversationService>()
         .AddScoped<DashboardService>();

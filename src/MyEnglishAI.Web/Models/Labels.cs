@@ -12,6 +12,18 @@ public static class Labels
         _ => topic.ToString(),
     };
 
+    public static string Vi(this PatternGroup group) => group switch
+    {
+        PatternGroup.ShortVowel => "Nguyên âm ngắn",
+        PatternGroup.SilentE => "Chữ e câm ở cuối từ",
+        PatternGroup.VowelTeam => "Cặp nguyên âm",
+        PatternGroup.RControlled => "Nguyên âm đi với r",
+        PatternGroup.ConsonantDigraph => "Phụ âm ghép",
+        PatternGroup.SilentLetter => "Phụ âm câm",
+        PatternGroup.Ending => "Đuôi từ",
+        _ => group.ToString(),
+    };
+
     public static string Interval(int days) => days switch
     {
         0 => "hôm nay",

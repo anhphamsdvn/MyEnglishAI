@@ -1,0 +1,7 @@
+@model SpellingWord
+<ol class="sounds" aria-label="Tách âm">
+    @foreach (var (letters, sound) in Model.Split())
+    {
+        <li class="@(sound is null ? "silent" : null)"><strong lang="en">@letters</strong><span class="ipa">@(sound is null ? "câm" : $"/{sound}/")</span></li>
+    }
+</ol>

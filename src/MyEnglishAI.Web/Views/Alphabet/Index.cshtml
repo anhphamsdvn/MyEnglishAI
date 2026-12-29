@@ -1,0 +1,36 @@
+@model IReadOnlyList<AlphabetLetter>
+@{ ViewData["Title"] = "Bảng chữ cái"; }
+<h1>Bảng chữ cái</h1>
+<p>Mỗi chữ cái có một <strong>tên</strong>, dùng khi đánh vần tên riêng hoặc email, và một hoặc nhiều <strong>âm</strong>, dùng khi đọc từ. Ví dụ, chữ A có tên là "êi" nhưng trong <span lang="en">apple</span> nó đọc là /æ/.</p>
+
+<section class="panel" id="spell-out">
+    <h2>Đánh vần từng chữ</h2>
+    <p class="muted">Nhập tên, từ hoặc email để luyện trả lời câu <span lang="en">"Could you spell that, please?"</span></p>
+    <form class="form-row">
+        <input class="form-control grow" maxlength="60" lang="en" autocomplete="off" spellcheck="false" required
+               placeholder="ví dụ: Nguyen" aria-label="Tên, từ hoặc email cần đánh vần" />
+        <button class="btn btn-primary">Đọc từng chữ</button>
+    </form>
+    <ol class="sounds" aria-live="polite"></ol>
+</section>
+
+<div class="letters">
+    @foreach (var letter in Model)
+    {
+        <section class="panel letter" data-letter="@letter.Letter" data-ipa="@letter.NameIpa">
+            <h2><span lang="en">@letter.Letter@letter.Letter.ToLowerInvariant()</span> <partial name="_Speak" model="new SpeakModel(letter.Letter)" /></h2>
+            <p>Tên chữ: <span class="ipa">@letter.NameIpa</span> <span class="muted">(@letter.NameHintVi)</span></p>
+            <ul>
+                @foreach (var sound in letter.Sounds)
+                {
+                    <li>
+                        <span class="ipa">@sound.Ipa</span> <span class="muted">@sound.HintVi</span><br />
+                        <strong lang="en">@sound.Word</strong> <partial name="_Speak" model="new SpeakModel(sound.Word)" />
+                        <span class="ipa">@sound.WordIpa</span> @sound.MeaningVi
+                    </li>
+                }
+            </ul>
+            <p class="muted">@letter.TipVi</p>
+        </section>
+    }
+</div>
